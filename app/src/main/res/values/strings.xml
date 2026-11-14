@@ -109,7 +109,7 @@
     <string name="no_internet">This app has no internet permission and never contacts the network.</string>
     <string name="all_sources">All sources</string>
     <string name="license_text">License: GPL-3.0-or-later</string>
-    <string name="github_link">github.com/…/fallback</string>
+    <string name="github_link">https://github.com/notoriouzz/fallback</string>
     <string name="works_offline">Works completely offline.</string>
 
     <string name="disclaimer_title">Before you continue</string>

@@ -109,7 +109,7 @@
     <string name="no_internet">Deze app heeft geen internettoegang en maakt nooit verbinding met het netwerk.</string>
     <string name="all_sources">Alle bronnen</string>
     <string name="license_text">Licentie: GPL-3.0-or-later</string>
-    <string name="github_link">github.com/…/fallback</string>
+    <string name="github_link">https://github.com/notoriouzz/fallback</string>
     <string name="works_offline">Werkt volledig offline.</string>
 
     <string name="disclaimer_title">Voordat je verdergaat</string>

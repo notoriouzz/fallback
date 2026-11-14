@@ -1,17 +1,28 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.kotlin.serialization)
 }
 
+// Release signing is read from keystore.properties (gitignored), so a fresh
+// clone still builds; only a release APK signed by the owner is produced when
+// the keystore is present.
+val keystoreProperties = Properties()
+val keystorePropertiesFile = rootProject.file("keystore.properties")
+if (keystorePropertiesFile.exists()) {
+    keystorePropertiesFile.inputStream().use { keystoreProperties.load(it) }
+}
+
 android {
-    namespace = "nl.tartaruzz.fallback"
+    namespace = "io.github.notoriouzz.fallback"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "nl.tartaruzz.fallback"
+        applicationId = "io.github.notoriouzz.fallback"
         minSdk = 26
         targetSdk = 37
         versionCode = 1
@@ -20,8 +31,22 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    signingConfigs {
+        create("release") {
+            if (keystorePropertiesFile.exists()) {
+                keyAlias = keystoreProperties["keyAlias"] as String
+                keyPassword = keystoreProperties["keyPassword"] as String
+                storeFile = file(keystoreProperties["storeFile"] as String)
+                storePassword = keystoreProperties["storePassword"] as String
+            }
+        }
+    }
+
     buildTypes {
         release {
+            if (keystorePropertiesFile.exists()) {
+                signingConfig = signingConfigs.getByName("release")
+            }
             // R8 minification / optimization is enabled via the optimization block below.
             isShrinkResources = true
             optimization {
