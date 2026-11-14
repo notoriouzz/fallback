@@ -110,6 +110,90 @@
       ],
       "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "Thuisarts.nl", "url": "https://www.thuisarts.nl"}],
       "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "stroke",
+      "category": "first-aid",
+      "title": "Beroerte",
+      "summary": "Herken een beroerte met de FAST-test en bel direct 112.",
+      "acute": true,
+      "keywords": ["beroerte", "herseninfarct", "fast", "uitval", "verlamming", "spraak"],
+      "steps": [
+        {"title": "Bel 112", "body": "Bel 112 bij een plotselinge uitval van gezicht, arm of spraak."},
+        {"title": "Doe de FAST-test", "body": "Gezicht: hangt een mondhoek? Arm: kan iemand beide armen optillen? Spraak: klinkt spraak vreemd? Tijd: noteer wanneer de klachten begonnen."},
+        {"title": "Laat rustig liggen", "body": "Laat het slachtoffer rustig liggen of zitten en stel hem gerust."},
+        {"title": "Geef niets te eten of drinken", "body": "Geef geen eten of drinken; slikken kan verstoord zijn.", "warning": "Geef geen eten, drinken of medicijnen."},
+        {"title": "Blijf erbij", "body": "Blijf bij het slachtoffer tot de ambulance er is."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "Hersenstichting", "url": "https://www.hersenstichting.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "heart-attack",
+      "category": "first-aid",
+      "title": "Hartinfarct",
+      "summary": "Bel 112 bij pijn op de borst en laat iemand half zittend rusten.",
+      "acute": true,
+      "keywords": ["hartinfarct", "hartaanval", "borstpijn", "hart", "pijn"],
+      "steps": [
+        {"title": "Bel 112", "body": "Bel 112 bij pijn of druk op de borst die langer dan 5 minuten duurt."},
+        {"title": "Herken de klachten", "body": "Pijn of druk op de borst, uitstraling naar arm, kaak of rug, zweten en misselijkheid."},
+        {"title": "Laat half zitten", "body": "Laat het slachtoffer half zittend rusten en maak knellende kleding los."},
+        {"title": "Laat rustig ademen", "body": "Stel gerust en laat rustig ademen."},
+        {"title": "Geef niets", "body": "Geef geen eten, drinken of medicijnen.", "warning": "Geef alleen de eigen voorgeschreven medicijnen van het slachtoffer."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "Hartstichting", "url": "https://www.hartstichting.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "seizure",
+      "category": "first-aid",
+      "title": "Epileptische aanval",
+      "summary": "Bescherm het hoofd, houd niet vast en bel 112 bij een eerste aanval.",
+      "acute": true,
+      "keywords": ["epilepsie", "aanval", "insult", "toeval", "stuipen", "schokken"],
+      "steps": [
+        {"title": "Bel 112 als nodig", "body": "Bel 112 als dit de eerste aanval is, langer dan 5 minuten duurt of iemand gewond raakt."},
+        {"title": "Maak ruimte", "body": "Verwijder scherpe of harde voorwerpen rond het slachtoffer."},
+        {"title": "Bescherm het hoofd", "body": "Leg iets zachts onder het hoofd, bijvoorbeeld een jas."},
+        {"title": "Houd niet vast", "body": "Houd het slachtoffer niet tegen en stop niets in de mond.", "warning": "Stop nooit iets in de mond en houd niet tegen."},
+        {"title": "Leg op de zij", "body": "Leg het slachtoffer na de aanval in de stabiele zijligging en controleer de ademhaling."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "poisoning",
+      "category": "first-aid",
+      "title": "Vergiftiging",
+      "summary": "Bel 112, laat niet braken en bewaar de verpakking.",
+      "acute": true,
+      "keywords": ["vergiftiging", "gif", "ingenomen", "chemicaliën", "schoonmaakmiddel"],
+      "steps": [
+        {"title": "Bel 112", "body": "Bel 112 bij (dreigende) bewusteloosheid, ernstige klachten of twijfel."},
+        {"title": "Zoek uit wat er is ingenomen", "body": "Kijk welke stof het is, hoeveel en wanneer. Bewaar de verpakking."},
+        {"title": "Laat niet braken", "body": "Laat het slachtoffer niet braken.", "warning": "Laat nooit braken en geef geen water of melk, tenzij 112 of de arts dit zegt."},
+        {"title": "Spoel bij huid of ogen", "body": "Spoel bij contact met huid of ogen lang met lauw water."},
+        {"title": "Ventileer bij dampen", "body": "Breng het slachtoffer bij giftige dampen in de frisse lucht."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "RIVM", "url": "https://www.rivm.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "nosebleed",
+      "category": "first-aid",
+      "title": "Neusbloeding",
+      "summary": "Buig voorover en knijp de neus 10 minuten dicht.",
+      "acute": false,
+      "keywords": ["neusbloeding", "neus", "bloeden", "bloedneus"],
+      "steps": [
+        {"title": "Buig voorover", "body": "Laat het slachtoffer zitten en licht voorover buigen."},
+        {"title": "Knijp de neus dicht", "body": "Knijp de neusvleugels 10 minuten dicht, net onder het neusbeen."},
+        {"title": "Adem door de mond", "body": "Laat door de mond ademen en houd het hoofd niet achterover.", "warning": "Houd het hoofd niet achterover; het bloed loopt dan naar de keel."},
+        {"title": "Neem contact op bij twijfel", "body": "Stopt het bloeden niet na 20 minuten of is er veel bloed, neem dan contact op met de huisarts."}
+      ],
+      "sources": [{"name": "Thuisarts.nl", "url": "https://www.thuisarts.nl"}, {"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}],
+      "lastReviewed": "2026-11-14"
     }
   ]
 }

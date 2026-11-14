@@ -84,6 +84,23 @@
       ],
       "sources": [{"name": "Politie", "url": "https://www.politie.nl"}],
       "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "tick-bite",
+      "category": "outdoors",
+      "title": "Tekenbeet",
+      "summary": "Verwijder de teek snel met een tekentang en let op een rode kring.",
+      "acute": false,
+      "keywords": ["teek", "tekenbeet", "lyme", "natuur", "verwijderen"],
+      "steps": [
+        {"title": "Verwijder de teek snel", "body": "Verwijder de teek zo snel mogelijk met een puntig pincet of tekentang."},
+        {"title": "Pak dicht op de huid", "body": "Pak de teek zo dicht mogelijk op de huid bij de kop vast."},
+        {"title": "Trek recht omhoog", "body": "Trek de teek langzaam recht omhoog, zonder te draaien."},
+        {"title": "Ontsmet en noteer", "body": "Ontsmet het wondje en noteer datum en plaats van de beet."},
+        {"title": "Let op klachten", "body": "Let 3 weken op een rode vlek of ring en griepachtige klachten; raadpleeg dan de huisarts."}
+      ],
+      "sources": [{"name": "RIVM", "url": "https://www.rivm.nl"}],
+      "lastReviewed": "2026-11-14"
     }
   ]
 }

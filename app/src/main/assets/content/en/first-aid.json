@@ -110,6 +110,90 @@
       ],
       "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "Thuisarts.nl", "url": "https://www.thuisarts.nl"}],
       "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "stroke",
+      "category": "first-aid",
+      "title": "Stroke",
+      "summary": "Recognise a stroke with the FAST test and call 112 immediately.",
+      "acute": true,
+      "keywords": ["stroke", "brain", "fast", "weakness", "paralysis", "speech"],
+      "steps": [
+        {"title": "Call 112", "body": "Call 112 for sudden weakness of the face, arm or speech."},
+        {"title": "Do the FAST test", "body": "Face: does one side droop? Arms: can they raise both arms? Speech: does it sound strange? Time: note when the symptoms started."},
+        {"title": "Let them rest", "body": "Let the person rest lying or sitting down and reassure them."},
+        {"title": "Give nothing to eat or drink", "body": "Give no food or drink; swallowing may be affected.", "warning": "Do not give food, drink or medication."},
+        {"title": "Stay with them", "body": "Stay with the person until the ambulance arrives."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "Hersenstichting", "url": "https://www.hersenstichting.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "heart-attack",
+      "category": "first-aid",
+      "title": "Heart attack",
+      "summary": "Call 112 for chest pain and let the person rest half-sitting.",
+      "acute": true,
+      "keywords": ["heart attack", "chest pain", "heart", "pain"],
+      "steps": [
+        {"title": "Call 112", "body": "Call 112 for chest pain or pressure that lasts longer than 5 minutes."},
+        {"title": "Recognise the symptoms", "body": "Pain or pressure in the chest, spreading to the arm, jaw or back, sweating and nausea."},
+        {"title": "Let them sit half-upright", "body": "Let the person rest half-sitting and loosen tight clothing."},
+        {"title": "Let them breathe calmly", "body": "Reassure them and let them breathe calmly."},
+        {"title": "Give nothing", "body": "Do not give food, drink or medication.", "warning": "Only give the person their own prescribed medication."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "Hartstichting", "url": "https://www.hartstichting.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "seizure",
+      "category": "first-aid",
+      "title": "Seizure",
+      "summary": "Protect the head, do not hold them down, and call 112 for a first seizure.",
+      "acute": true,
+      "keywords": ["epilepsy", "seizure", "fit", "convulsion", "shaking"],
+      "steps": [
+        {"title": "Call 112 when needed", "body": "Call 112 if this is the first seizure, it lasts longer than 5 minutes, or the person is injured."},
+        {"title": "Make space", "body": "Remove sharp or hard objects around the person."},
+        {"title": "Protect the head", "body": "Put something soft under the head, such as a coat."},
+        {"title": "Do not hold them down", "body": "Do not hold the person down and do not put anything in their mouth.", "warning": "Never put anything in their mouth or hold them down."},
+        {"title": "Place them on their side", "body": "After the seizure, place the person in the recovery position and check their breathing."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "poisoning",
+      "category": "first-aid",
+      "title": "Poisoning",
+      "summary": "Call 112, do not make them vomit and keep the packaging.",
+      "acute": true,
+      "keywords": ["poisoning", "poison", "ingested", "chemicals", "cleaning product"],
+      "steps": [
+        {"title": "Call 112", "body": "Call 112 for (imminent) unconsciousness, serious symptoms or when in doubt."},
+        {"title": "Find out what was taken", "body": "Find out which substance it is, how much and when. Keep the packaging."},
+        {"title": "Do not make them vomit", "body": "Do not make the person vomit.", "warning": "Never make them vomit or give water or milk, unless 112 or a doctor says so."},
+        {"title": "Rinse skin or eyes", "body": "Rinse skin or eyes with plenty of lukewarm water after contact."},
+        {"title": "Ventilate for fumes", "body": "Bring the person into fresh air after exposure to toxic fumes."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "RIVM", "url": "https://www.rivm.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "nosebleed",
+      "category": "first-aid",
+      "title": "Nosebleed",
+      "summary": "Lean forward and pinch the nose closed for 10 minutes.",
+      "acute": false,
+      "keywords": ["nosebleed", "nose", "bleeding", "blood"],
+      "steps": [
+        {"title": "Lean forward", "body": "Have the person sit down and lean slightly forward."},
+        {"title": "Pinch the nose closed", "body": "Pinch the nostrils closed for 10 minutes, just below the bridge."},
+        {"title": "Breathe through the mouth", "body": "Let them breathe through the mouth and keep the head from tilting back.", "warning": "Do not tilt the head back; the blood then runs into the throat."},
+        {"title": "Get help when in doubt", "body": "If the bleeding does not stop after 20 minutes or there is a lot of blood, contact the GP."}
+      ],
+      "sources": [{"name": "Thuisarts.nl", "url": "https://www.thuisarts.nl"}, {"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}],
+      "lastReviewed": "2026-11-14"
     }
   ]
 }

@@ -71,6 +71,23 @@
       ],
       "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "Thuisarts.nl", "url": "https://www.thuisarts.nl"}],
       "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "febrile-convulsion",
+      "category": "children",
+      "title": "Febrile convulsion",
+      "summary": "Lay the child on their side, do not hold them, and call 112 for a first convulsion.",
+      "acute": true,
+      "keywords": ["febrile convulsion", "fever", "child", "fit", "seizure", "shaking"],
+      "steps": [
+        {"title": "Call 112 for a first convulsion", "body": "Call 112 for a first febrile convulsion or if it lasts longer than 5 minutes."},
+        {"title": "Lay on their side", "body": "Lay the child on their side with the head slightly tilted back."},
+        {"title": "Do not hold them", "body": "Do not hold the child and do not put anything in their mouth.", "warning": "Do not put anything in their mouth or hold them down."},
+        {"title": "Do not cool them down", "body": "Do not put the child in cold water and give nothing to drink during the convulsion."},
+        {"title": "Watch their breathing", "body": "Stay with them and watch their breathing until the convulsion stops."}
+      ],
+      "sources": [{"name": "Thuisarts.nl", "url": "https://www.thuisarts.nl"}],
+      "lastReviewed": "2026-11-14"
     }
   ]
 }

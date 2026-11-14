@@ -6,6 +6,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -17,11 +18,12 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import io.github.notoriouzz.fallback.R
 
-/** App top bar: optional back button, title and the always-visible 112 button. */
+/** App top bar: optional back button, title, optional settings button and the always-visible 112 button. */
 @Composable
 fun FallbackTopBar(
     title: String,
     onBack: (() -> Unit)? = null,
+    onSettings: (() -> Unit)? = null,
     modifier: Modifier = Modifier
 ) {
     Row(
@@ -46,6 +48,15 @@ fun FallbackTopBar(
                 .weight(1f)
                 .padding(horizontal = 8.dp)
         )
+        if (onSettings != null) {
+            IconButton(onClick = onSettings, modifier = Modifier.size(56.dp)) {
+                Icon(
+                    Icons.Filled.Settings,
+                    contentDescription = stringResource(R.string.settings),
+                    modifier = Modifier.size(28.dp)
+                )
+            }
+        }
         EmergencyCallButton()
     }
 }

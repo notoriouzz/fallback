@@ -24,6 +24,9 @@ data object SearchRoute
 data object AboutRoute
 
 @Serializable
+data object SettingsRoute
+
+@Serializable
 data object DisclaimerRoute
 
 @Serializable

@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <style name="Theme.Fallback" parent="android:Theme.Material.Light.NoActionBar" />
+    <!-- DayNight so the window background matches the in-app light/dark choice. -->
+    <style name="Theme.Fallback" parent="Theme.AppCompat.DayNight.NoActionBar" />
 </resources>

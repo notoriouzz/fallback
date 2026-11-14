@@ -1,9 +1,10 @@
 package io.github.notoriouzz.fallback
 
 import android.os.Bundle
-import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.appcompat.app.AppCompatActivity
+import androidx.appcompat.app.AppCompatDelegate
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.CircularProgressIndicator
@@ -21,6 +22,8 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.toRoute
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.runBlocking
+import io.github.notoriouzz.fallback.data.ThemeMode
 import io.github.notoriouzz.fallback.navigation.AboutRoute
 import io.github.notoriouzz.fallback.navigation.CardRoute
 import io.github.notoriouzz.fallback.navigation.CategoryRoute
@@ -33,6 +36,7 @@ import io.github.notoriouzz.fallback.navigation.LocationRoute
 import io.github.notoriouzz.fallback.navigation.MetronomeRoute
 import io.github.notoriouzz.fallback.navigation.PreparednessRoute
 import io.github.notoriouzz.fallback.navigation.SearchRoute
+import io.github.notoriouzz.fallback.navigation.SettingsRoute
 import io.github.notoriouzz.fallback.ui.about.AboutScreen
 import io.github.notoriouzz.fallback.ui.card.CardScreen
 import io.github.notoriouzz.fallback.ui.category.CategoryScreen
@@ -45,16 +49,31 @@ import io.github.notoriouzz.fallback.ui.preparedness.ChecklistScreen
 import io.github.notoriouzz.fallback.ui.preparedness.InfoCardScreen
 import io.github.notoriouzz.fallback.ui.preparedness.PreparednessScreen
 import io.github.notoriouzz.fallback.ui.search.SearchScreen
+import io.github.notoriouzz.fallback.ui.settings.SettingsScreen
 import io.github.notoriouzz.fallback.ui.theme.FallbackTheme
 
-class MainActivity : ComponentActivity() {
+class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        val container = (application as FallbackApp).container
+        applyStoredThemeMode(container)
         enableEdgeToEdge()
         setContent {
             FallbackTheme {
                 FallbackNavHost()
             }
+        }
+    }
+
+    private fun applyStoredThemeMode(container: AppContainer) {
+        val mode = runBlocking { container.settingsRepository.themeMode.first() }
+        val nightMode = when (mode) {
+            ThemeMode.LIGHT -> AppCompatDelegate.MODE_NIGHT_NO
+            ThemeMode.DARK -> AppCompatDelegate.MODE_NIGHT_YES
+            ThemeMode.SYSTEM -> AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM
+        }
+        if (AppCompatDelegate.getDefaultNightMode() != nightMode) {
+            AppCompatDelegate.setDefaultNightMode(nightMode)
         }
     }
 }
@@ -100,7 +119,8 @@ fun FallbackNavHost() {
                 onMyLocation = { navController.navigate(LocationRoute) },
                 onMetronome = { navController.navigate(MetronomeRoute) },
                 onFlashlight = { navController.navigate(FlashlightRoute) },
-                onAbout = { navController.navigate(AboutRoute) }
+                onAbout = { navController.navigate(AboutRoute) },
+                onSettings = { navController.navigate(SettingsRoute) }
             )
         }
 
@@ -186,6 +206,10 @@ fun FallbackNavHost() {
 
         composable<AboutRoute> {
             AboutScreen(onBack = { navController.popBackStack() })
+        }
+
+        composable<SettingsRoute> {
+            SettingsScreen(onBack = { navController.popBackStack() })
         }
     }
 }

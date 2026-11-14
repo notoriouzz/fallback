@@ -15,11 +15,12 @@ Fallback is a calm, clean, fully offline app that helps you in an emergency or
 survival situation without any internet connection.
 
 ### 🆘 Step-by-step instruction cards
-- **First aid** — CPR &amp; AED, choking, severe bleeding, burns, recovery position, severe allergic reactions.
-- **Children** — choking, fever, swallowed objects, falls &amp; head injuries.
+- **First aid** — CPR &amp; AED, choking, severe bleeding, burns, stroke, heart attack, seizures, poisoning, recovery position, allergic reactions, nosebleeds.
+- **Children** — choking, fever, febrile convulsions, swallowed objects, falls &amp; head injuries.
 - **Home** — power outage, gas leak, house fire, flooding, carbon monoxide.
-- **Outdoors** — hypothermia, heat illness, thunderstorms, traffic accidents, missing people.
-- **Survival** — making fire, shelter, water, navigation, signalling.
+- **Outdoors** — hypothermia, heat illness, thunderstorms, tick bites, traffic accidents, missing people.
+- **Survival** — fire, shelter, water, storing water, navigation, signalling, communicating without a network.
+- **Disasters** — radiation &amp; chemical incidents, wildfire, earthquake, attack or violence, evacuation.
 - Every acute card starts with **"Call 112"**. Every card names its official sources.
 
 ### 🧰 Quick tools
@@ -34,6 +35,12 @@ survival situation without any internet connection.
 ### 🔎 Search
 - Accent- and case-insensitive search across all cards.
 
+### ⚙️ Settings
+- **Appearance** — light, dark or follow the system, applied instantly and remembered.
+- **Language** — Dutch or English, applied instantly and remembered.
+- **About** — developed by Notoriouzz.
+- **Support** — buy me a coffee on Ko-fi.
+
 ### 🔒 Privacy
 - **No `INTERNET` permission** — verifiable in the merged manifest.
 - No analytics, ads, crash reporting, Firebase or Google Play Services.
@@ -41,7 +48,7 @@ survival situation without any internet connection.
 - No personal data. Only checklist state is stored on-device (DataStore).
 
 ### 🌍 Languages
-- Dutch and English, following your device language.
+- Dutch and English — set it in Settings, or follow your device language.
 
 ## ❓ Install
 
@@ -61,6 +68,10 @@ Requires the Android SDK and a JDK.
 ```
 
 On Windows use `gradlew.bat`.
+
+## ❤️ Support
+
+Enjoying Fallback? ☕ Buy me a coffee on [Ko-fi](https://ko-fi.com/tartaruzz) — your support helps me keep improving the app and bringing new features to the community.
 
 ## ⚠️ Disclaimer
 

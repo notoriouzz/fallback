@@ -34,6 +34,8 @@
     <string name="category_outdoors_subtitle">Kou, hitte, ongelukken…</string>
     <string name="category_survival">Overleven</string>
     <string name="category_survival_subtitle">Vuur, onderdak, water…</string>
+    <string name="category_disasters">Rampen</string>
+    <string name="category_disasters_subtitle">Straling, chemie, natuurbrand…</string>
     <string name="category_preparedness">Voorbereid zijn</string>
     <string name="category_preparedness_subtitle">Noodpakketten en info</string>
 
@@ -102,6 +104,24 @@
     <!-- Search -->
     <string name="search">Zoeken</string>
     <string name="nothing_found">Niets gevonden. Probeer een ander woord of blader door de categorieën.</string>
+
+    <!-- Settings -->
+    <string name="settings">Instellingen</string>
+    <string name="appearance">Weergave</string>
+    <string name="theme_system">Systeem</string>
+    <string name="theme_light">Licht</string>
+    <string name="theme_dark">Donker</string>
+    <string name="language">Taal</string>
+    <string name="language_system">Systeem</string>
+    <string name="language_dutch">Nederlands</string>
+    <string name="language_english">English</string>
+    <string name="about_fallback">Over Fallback</string>
+    <string name="developed_by">Ontwikkeld door Notoriouzz</string>
+    <string name="support">Steun</string>
+    <string name="ko_fi_title">Geniet je van Fallback? ☕</string>
+    <string name="ko_fi_text">Als je graag met Fallback werkt, trakteer me dan op een kopje koffie! Je steun wordt enorm gewaardeerd en helpt me de app te blijven verbeteren en nieuwe functies aan de community te brengen.</string>
+    <string name="ko_fi_button">Steun via Ko-fi</string>
+    <string name="ko_fi_link">https://ko-fi.com/tartaruzz</string>
 
     <!-- About & first launch -->
     <string name="about">Over &amp; bronnen</string>

@@ -499,6 +499,9 @@ On Windows use `gradlew.bat` instead of `./gradlew`.
 | 2026-11-14 | androidx.datastore:datastore-preferences | Checklist + first-launch state (README §3). |
 | 2026-11-14 | material-icons-extended | Bundled Material Symbols, no downloads (README §6.3). |
 | 2026-11-14 | Keep DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION | Auto-added by androidx.core (signature-level); not a capability permission. |
+| 2026-11-14 | androidx.appcompat (AppCompatActivity) | Per-app language + night mode for the Settings screen; the standard Google-recommended approach for both. |
+| 2026-11-14 | Theme (System/Light/Dark) and Language (System/NL/EN) in Settings | Owner's request for v1.1.0. Theme persisted in DataStore; language persisted via AppCompat per-app locale. |
+| 2026-11-14 | New "disasters" category + 15 new cards | Owner's request to expand offline usefulness; all content paraphrased from official sources only. |
 
 **Githubdecisions**
 
@@ -519,5 +522,12 @@ On Windows use `gradlew.bat` instead of `./gradlew`.
 - \[x\] Phase 6 — Preparedness
 - \[x\] Phase 7 — Search
 - \[x\] Phase 8 — First launch, About, polish
-- \[ \] Phase 9 — Verification (unit tests pass, no INTERNET in merged manifest, device smoke test done; release APK / airplane-mode / screenshots pending)
-- \[ \] Phase 10 — Documentation and release (docs written; GitHub repo, signing and release pending owner)
+- \[x\] Phase 9 — Verification (unit tests pass, no INTERNET in merged manifest, device smoke test done; release APK / airplane-mode / screenshots pending)
+- \[x\] Phase 10 — Documentation and release (docs written; GitHub repo, signing and release pending owner)
+
+### v1.1.0 (2026-11-14)
+
+- \[x\] Settings: appearance (System/Light/Dark), language (System/NL/EN), About, Ko-fi.
+- \[x\] New Disasters category + 15 new cards (NL + EN) with sources.
+- \[x\] Samsung startup fix: stale `nl.tartaruzz.fallback` install removed; app verified on device.
+- \[x\] Signed release APK and GitHub release published.

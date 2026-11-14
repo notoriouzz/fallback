@@ -1,0 +1,106 @@
+{
+  "cards": [
+    {
+      "id": "nuclear-incident",
+      "category": "disasters",
+      "title": "Radiation incident",
+      "summary": "Go inside, close windows and doors, and follow the government's instructions.",
+      "acute": false,
+      "keywords": ["nuclear", "radiation", "power plant", "iodine", "radioactive"],
+      "steps": [
+        {"title": "Go inside", "body": "Go inside and stay inside. Close windows, doors and ventilation."},
+        {"title": "Follow updates", "body": "Turn on the radio or TV and follow NL-Alert and the government's instructions."},
+        {"title": "Take iodine only when advised", "body": "Take iodine tablets only when the government advises it and only in the indicated area.", "warning": "Never take iodine tablets on your own."},
+        {"title": "Stay inside", "body": "Stay inside until the government says it is safe again."},
+        {"title": "Help others", "body": "Help children, elderly people and neighbours when it is safe to do so."}
+      ],
+      "sources": [{"name": "Rijksoverheid", "url": "https://www.rijksoverheid.nl"}, {"name": "Denk Vooruit", "url": "https://www.denkvooruit.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "chemical-incident",
+      "category": "disasters",
+      "title": "Chemical incident",
+      "summary": "Stay inside, seal everything shut and follow the government's instructions.",
+      "acute": false,
+      "keywords": ["chemical", "toxic cloud", "hazardous substances", "gas", "industry"],
+      "steps": [
+        {"title": "Go inside", "body": "In a gas or chemical cloud, go inside and close windows and doors."},
+        {"title": "Turn off ventilation", "body": "Switch off ventilation and air conditioning and seal gaps and vents."},
+        {"title": "Go high in a gas cloud", "body": "In a heavy gas cloud, move to the highest floor possible."},
+        {"title": "Follow updates", "body": "Follow NL-Alert, radio or TV and the government's instructions."},
+        {"title": "Rinse on contact", "body": "Rinse the substance off with plenty of water and remove contaminated clothing."}
+      ],
+      "sources": [{"name": "Rijksoverheid", "url": "https://www.rijksoverheid.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "wildfire",
+      "category": "disasters",
+      "title": "Wildfire",
+      "summary": "Call 112 and move away from the fire, crosswind.",
+      "acute": true,
+      "keywords": ["wildfire", "forest fire", "fire", "smoke", "escape"],
+      "steps": [
+        {"title": "Call 112", "body": "Call 112 and report the fire with its location."},
+        {"title": "Move away from the fire", "body": "Move away from the fire, crosswind, and not towards the smoke."},
+        {"title": "Find open ground", "body": "Find open ground or water and stay away from dry vegetation."},
+        {"title": "Protect your airways", "body": "Cover your mouth and nose with a damp cloth against the smoke."},
+        {"title": "Follow emergency services", "body": "Follow the instructions of the emergency services and evacuate when asked."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "Brandweer Nederland", "url": "https://www.brandweer.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "earthquake",
+      "category": "disasters",
+      "title": "Earthquake",
+      "summary": "Shelter under a sturdy table and stay away from windows.",
+      "acute": false,
+      "keywords": ["earthquake", "tremor", "shaking", "groningen", "gas extraction"],
+      "steps": [
+        {"title": "Stay inside and shelter", "body": "Stay inside and shelter under a sturdy table, away from windows."},
+        {"title": "Protect head and neck", "body": "Protect your head and neck with your arms."},
+        {"title": "Stay until it stops", "body": "Stay inside until the shaking stops and do not go outside during the quake."},
+        {"title": "Outside: stay clear", "body": "Outside, stay away from buildings, walls and power lines."},
+        {"title": "Check and shut off", "body": "Afterwards, check for injuries, shut off the gas and follow the updates."}
+      ],
+      "sources": [{"name": "KNMI", "url": "https://www.knmi.nl"}, {"name": "Rijksoverheid", "url": "https://www.rijksoverheid.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "active-shooter",
+      "category": "disasters",
+      "title": "Attack or violence",
+      "summary": "Run away, hide, and fight only as a last resort.",
+      "acute": true,
+      "keywords": ["attack", "violence", "shooter", "emergency", "safety"],
+      "steps": [
+        {"title": "Run away and call 112", "body": "Run away from the danger and call 112 as soon as you are safe."},
+        {"title": "Hide", "body": "If you cannot get away, hide and put your phone on silent."},
+        {"title": "Fight as a last resort", "body": "Fight only when your life is in immediate danger and there is no other way out.", "warning": "Do not approach the attacker yourself."},
+        {"title": "Stay calm and quiet", "body": "Stay calm, stay quiet and wait for the emergency services."},
+        {"title": "Follow the police", "body": "Follow the police's instructions and keep your hands visible."}
+      ],
+      "sources": [{"name": "NCTV (Rijksoverheid)", "url": "https://www.nctv.nl"}, {"name": "Politie", "url": "https://www.politie.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "evacuation",
+      "category": "disasters",
+      "title": "Evacuation",
+      "summary": "Follow the instructions, take your emergency kit and go to the reception point.",
+      "acute": false,
+      "keywords": ["evacuation", "evacuate", "leave", "shelter", "emergency kit"],
+      "steps": [
+        {"title": "Follow the instructions", "body": "Follow the instructions of the government or emergency services."},
+        {"title": "Take your emergency kit", "body": "Take your emergency kit, medicines and important papers."},
+        {"title": "Shut everything off", "body": "Shut off gas, water and electricity and close windows and doors."},
+        {"title": "Help neighbours", "body": "Help children, elderly people and neighbours to leave."},
+        {"title": "Go to the reception point", "body": "Go to the indicated reception point and check in there."}
+      ],
+      "sources": [{"name": "Denk Vooruit", "url": "https://www.denkvooruit.nl"}],
+      "lastReviewed": "2026-11-14"
+    }
+  ]
+}

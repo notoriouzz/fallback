@@ -16,7 +16,7 @@ import java.io.File
 class ContentQualityTest {
 
     private val json = Json { ignoreUnknownKeys = true }
-    private val categories = listOf("first-aid", "children", "home", "outdoors", "survival")
+    private val categories = listOf("first-aid", "children", "home", "outdoors", "survival", "disasters")
 
     private fun readCards(lang: String): List<Card> =
         categories.flatMap { category ->

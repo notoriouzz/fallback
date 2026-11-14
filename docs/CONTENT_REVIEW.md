@@ -19,6 +19,11 @@ and recorded here with status "needs human review".
 | burns | needs human review | 10 min lukewarm cooling per Brandwondenstichting / Rode Kruis. |
 | unconscious-breathing | needs human review | Recovery position per Rode Kruis / NRR. |
 | allergic-reaction | needs human review | Adrenaline auto-injector use per Rode Kruis / Thuisarts. |
+| stroke | needs human review | FAST test and calling 112 per Rode Kruis / Hersenstichting. |
+| heart-attack | needs human review | Chest pain, half-sitting rest per Rode Kruis / Hartstichting. |
+| seizure | needs human review | Protect head, do not restrain, recovery position per Rode Kruis. |
+| poisoning | needs human review | Do not induce vomiting; call 112 per Rode Kruis / RIVM. |
+| nosebleed | needs human review | Lean forward, pinch nose 10 min per Thuisarts / Rode Kruis. |
 
 ## Children
 
@@ -28,6 +33,7 @@ and recorded here with status "needs human review".
 | fever-child | needs human review | Rectal measurement and paracetamol dosing per Thuisarts. |
 | swallowed-substance | needs human review | Button battery: honey for children over 1 year (Rode Kruis / VeiligheidNL). |
 | fall-head-injury | needs human review | Observation advice per Rode Kruis / Thuisarts. |
+| febrile-convulsion | needs human review | Side position, do not restrain, call 112 per Thuisarts. |
 
 ## Home
 
@@ -48,6 +54,7 @@ and recorded here with status "needs human review".
 | thunderstorm | needs human review | Per KNMI / Denk Vooruit. |
 | traffic-accident | needs human review | Per Rode Kruis. |
 | missing-person | needs human review | Per Politie. |
+| tick-bite | needs human review | Tick removal with pointed tweezers per RIVM. |
 
 ## Survival
 
@@ -58,6 +65,19 @@ and recorded here with status "needs human review".
 | water | needs human review | Boiling advice per RIVM. |
 | navigation | needs human review | General outdoor knowledge; no single authoritative source. |
 | signalling | needs human review | SOS and ground-to-air signals are international conventions. |
+| water-storage | needs human review | 3 litres/person/day storage per RIVM / Denk Vooruit. |
+| offline-communication | needs human review | Meeting point and battery radio per Denk Vooruit. |
+
+## Disasters
+
+| Card | Status | Notes |
+| --- | --- | --- |
+| nuclear-incident | needs human review | Shelter and iodine tablets per Rijksoverheid / Denk Vooruit. |
+| chemical-incident | needs human review | Shelter and seal ventilation per Rijksoverheid. |
+| wildfire | needs human review | Move crosswind, call 112 per Rode Kruis / Brandweer. |
+| earthquake | needs human review | Shelter under a table per KNMI / Rijksoverheid. |
+| active-shooter | needs human review | Run, hide, fight per NCTV / Politie. |
+| evacuation | needs human review | Follow instructions, take emergency kit per Denk Vooruit. |
 
 ## Open questions for the owner
 

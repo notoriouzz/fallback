@@ -15,6 +15,8 @@ if (keystorePropertiesFile.exists()) {
     keystorePropertiesFile.inputStream().use { keystoreProperties.load(it) }
 }
 
+val appVersionName = "1.1.0"
+
 android {
     namespace = "io.github.notoriouzz.fallback"
     compileSdk {
@@ -25,8 +27,8 @@ android {
         applicationId = "io.github.notoriouzz.fallback"
         minSdk = 26
         targetSdk = 37
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = appVersionName
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -47,11 +49,11 @@ android {
             if (keystorePropertiesFile.exists()) {
                 signingConfig = signingConfigs.getByName("release")
             }
-            // R8 minification / optimization is enabled via the optimization block below.
+            // R8 minification / resource shrinking. The default (unscoped)
+            // optimization keeps cross-package subclass relationships intact.
             isShrinkResources = true
             optimization {
                 enable = true
-                packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
             }
         }
     }
@@ -61,6 +63,15 @@ android {
     }
     buildFeatures {
         compose = true
+    }
+}
+
+// Name the APK after the project and version (e.g. Fallback-v1.1.0.apk).
+androidComponents {
+    onVariants(selector().all()) { variant ->
+        variant.outputs.forEach { output ->
+            output.outputFileName.set("Fallback-$appVersionName.apk")
+        }
     }
 }
 
@@ -78,6 +89,7 @@ dependencies {
     implementation(libs.androidx.lifecycle.viewmodel.compose)
     implementation(libs.androidx.navigation.compose)
     implementation(libs.androidx.datastore.preferences)
+    implementation(libs.androidx.appcompat)
     implementation(libs.kotlinx.serialization.json)
     testImplementation(libs.junit)
     androidTestImplementation(platform(libs.androidx.compose.bom))

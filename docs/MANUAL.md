@@ -14,10 +14,12 @@ In a life-threatening situation, always call 112.
 
 - **Call 112** (red button, top right): opens the dialer with 112 already
   filled in. The app never calls automatically.
+- **Settings** (gear button, next to the 112 button): opens the settings.
 - **Search**: tap the search field to search all cards by title, keywords,
   summary and step text. The search ignores case and accents.
 - **Quick tools**: My location, CPR metronome and Flashlight & SOS.
-- **Categories**: First aid, Children, Home, Outdoors, Survival, Preparedness.
+- **Categories**: First aid, Children, Home, Outdoors, Survival, Disasters,
+  Preparedness.
 - **About & sources** (bottom): version, disclaimer, privacy statement, license
   and all sources.
 
@@ -63,6 +65,18 @@ sends your location.
   Progress and state are saved on the device. **Reset** clears a list.
 - **Good to know**: important numbers (112, 0900-8844, 144, GP out-of-hours),
   NL-Alert and the siren test.
+
+## Settings
+
+Open Settings with the gear button next to the red 112 button on the home screen.
+
+- **Appearance**: choose System, Light or Dark. The choice is applied
+  immediately and remembered after closing the app.
+- **Language**: choose System, Nederlands or English. The whole app (cards,
+  categories, buttons and messages) switches immediately and the choice is
+  remembered.
+- **About**: shows "Developed by Notoriouzz".
+- **Support**: a Ko-fi link for supporting the developer.
 
 ## Privacy
 

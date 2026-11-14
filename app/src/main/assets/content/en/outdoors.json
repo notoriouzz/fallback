@@ -84,6 +84,23 @@
       ],
       "sources": [{"name": "Politie", "url": "https://www.politie.nl"}],
       "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "tick-bite",
+      "category": "outdoors",
+      "title": "Tick bite",
+      "summary": "Remove the tick quickly with tweezers and watch for a red ring.",
+      "acute": false,
+      "keywords": ["tick", "tick bite", "lyme", "nature", "remove"],
+      "steps": [
+        {"title": "Remove the tick quickly", "body": "Remove the tick as soon as possible with pointed tweezers or a tick remover."},
+        {"title": "Grip close to the skin", "body": "Grip the tick as close to the skin as possible, at the head."},
+        {"title": "Pull straight up", "body": "Pull the tick slowly straight up, without twisting."},
+        {"title": "Disinfect and note", "body": "Disinfect the bite and note the date and place."},
+        {"title": "Watch for symptoms", "body": "Watch for 3 weeks for a red spot or ring and flu-like symptoms; see the GP if they appear."}
+      ],
+      "sources": [{"name": "RIVM", "url": "https://www.rivm.nl"}],
+      "lastReviewed": "2026-11-14"
     }
   ]
 }

@@ -86,6 +86,40 @@
       ],
       "sources": [{"name": "Scouting Nederland", "url": "https://www.scouting.nl"}],
       "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "water-storage",
+      "category": "survival",
+      "title": "Water opslaan",
+      "summary": "Sla 3 liter per persoon per dag op en ververs het elke 6 maanden.",
+      "acute": false,
+      "keywords": ["water", "opslaan", "drinkwater", "voorraad", "flessen"],
+      "steps": [
+        {"title": "Sla voldoende water op", "body": "Sla minstens 3 liter per persoon per dag op, voor minstens 3 dagen."},
+        {"title": "Bewaar schoon en donker", "body": "Bewaar water in schone, afgesloten flessen op een koele, donkere plek."},
+        {"title": "Ververs regelmatig", "body": "Ververs zelf gebotteld water elke 6 maanden."},
+        {"title": "Zuiver bij twijfel", "body": "Kook water bij twijfel minstens 1 minuut voordat je het drinkt."},
+        {"title": "Gebruik alternatieve bronnen", "body": "Gebruik in nood water uit de boiler of regenwater, maar zuiver dit altijd eerst."}
+      ],
+      "sources": [{"name": "RIVM", "url": "https://www.rivm.nl"}, {"name": "Denk Vooruit", "url": "https://www.denkvooruit.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "offline-communication",
+      "category": "survival",
+      "title": "Communiceren zonder netwerk",
+      "summary": "Spreek een afspraakpunt af en gebruik een radio op batterijen.",
+      "acute": false,
+      "keywords": ["communicatie", "netwerk", "bereik", "radio", "afspraakpunt", "telefoon"],
+      "steps": [
+        {"title": "Maak een afspraakpunt", "body": "Spreek van tevoren een vaste plek af waar je elkaar ontmoet."},
+        {"title": "Schrijf nummers op", "body": "Schrijf belangrijke telefoonnummers op papier en stop ze in je noodpakket."},
+        {"title": "Gebruik een radio", "body": "Gebruik een radio op batterijen of een opwindradio voor nieuws."},
+        {"title": "Spaar de batterij", "body": "Spaar je telefoonbatterij: zet energiebesparing aan en stuur sms in plaats van te bellen."},
+        {"title": "Blijf bereikbaar", "body": "Vertel iemand waar je bent en blijf daar als dat veilig is."}
+      ],
+      "sources": [{"name": "Denk Vooruit", "url": "https://www.denkvooruit.nl"}],
+      "lastReviewed": "2026-11-14"
     }
   ]
 }

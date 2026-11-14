@@ -1,0 +1,106 @@
+{
+  "cards": [
+    {
+      "id": "nuclear-incident",
+      "category": "disasters",
+      "title": "Nucleair ongeluk",
+      "summary": "Ga naar binnen, sluit ramen en deuren en volg de berichten van de overheid.",
+      "acute": false,
+      "keywords": ["nucleair", "straling", "kerncentrale", "jodium", "radioactief"],
+      "steps": [
+        {"title": "Ga naar binnen", "body": "Ga naar binnen en blijf binnen. Sluit ramen, deuren en ventilatie."},
+        {"title": "Volg de berichten", "body": "Zet de radio of tv aan en volg NL-Alert en de instructies van de overheid."},
+        {"title": "Jodiumtabletten alleen op advies", "body": "Neem jodiumtabletten alleen als de overheid dat adviseert en alleen in het aangegeven gebied.", "warning": "Neem nooit zomaar jodiumtabletten."},
+        {"title": "Blijf binnen", "body": "Blijf binnen tot de overheid zegt dat het weer veilig is."},
+        {"title": "Help anderen", "body": "Help kinderen, ouderen en buren als dat veilig kan."}
+      ],
+      "sources": [{"name": "Rijksoverheid", "url": "https://www.rijksoverheid.nl"}, {"name": "Denk Vooruit", "url": "https://www.denkvooruit.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "chemical-incident",
+      "category": "disasters",
+      "title": "Chemisch ongeval",
+      "summary": "Blijf binnen, sluit alles af en volg de instructies van de overheid.",
+      "acute": false,
+      "keywords": ["chemisch", "gifwolk", "gevaarlijke stoffen", "gaswolk", "industrie"],
+      "steps": [
+        {"title": "Ga naar binnen", "body": "Ga bij een gaswolk of chemische stof naar binnen en sluit ramen en deuren."},
+        {"title": "Sluit ventilatie af", "body": "Schakel ventilatie en airconditioning uit en dicht kieren en roosters."},
+        {"title": "Ga hoog bij een gaswolk", "body": "Ga bij een zware gaswolk naar een zo hoog mogelijke verdieping."},
+        {"title": "Volg de berichten", "body": "Volg NL-Alert, radio of tv en de instructies van de overheid."},
+        {"title": "Spoel bij contact", "body": "Spoel bij contact met de stof lang met water en trek vervuilde kleding uit."}
+      ],
+      "sources": [{"name": "Rijksoverheid", "url": "https://www.rijksoverheid.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "wildfire",
+      "category": "disasters",
+      "title": "Natuurbrand",
+      "summary": "Bel 112 en loop weg van de brand, haaks op de windrichting.",
+      "acute": true,
+      "keywords": ["natuurbrand", "bosbrand", "brand", "rook", "vluchten"],
+      "steps": [
+        {"title": "Bel 112", "body": "Bel 112 en meld de brand met de locatie."},
+        {"title": "Loop weg van de brand", "body": "Loop weg van de brand, haaks op de windrichting, en niet richting de rook."},
+        {"title": "Zoek open terrein", "body": "Zoek open terrein of water en blijf uit de buurt van droge begroeiing."},
+        {"title": "Bescherm je luchtwegen", "body": "Bedek mond en neus met een vochtige doek tegen de rook."},
+        {"title": "Volg de hulpdiensten", "body": "Volg de aanwijzingen van hulpdiensten en evacueer als dat wordt gevraagd."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "Brandweer Nederland", "url": "https://www.brandweer.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "earthquake",
+      "category": "disasters",
+      "title": "Aardbeving",
+      "summary": "Schuil onder een stevige tafel en blijf uit de buurt van ramen.",
+      "acute": false,
+      "keywords": ["aardbeving", "beving", "groningen", "schudden", "gaswinning"],
+      "steps": [
+        {"title": "Blijf binnen en schuil", "body": "Blijf binnen en schuil onder een stevige tafel, uit de buurt van ramen."},
+        {"title": "Bescherm hoofd en nek", "body": "Bescherm hoofd en nek met je armen."},
+        {"title": "Blijf tot het stopt", "body": "Blijf binnen tot het schudden stopt en ga niet naar buiten tijdens de beving."},
+        {"title": "Buiten: blijf vrij", "body": "Blijf buiten uit de buurt van gebouwen, muren en elektriciteitsdraden."},
+        {"title": "Controleer en sluit af", "body": "Controleer daarna op letsel, sluit gas af en volg de berichten."}
+      ],
+      "sources": [{"name": "KNMI", "url": "https://www.knmi.nl"}, {"name": "Rijksoverheid", "url": "https://www.rijksoverheid.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "active-shooter",
+      "category": "disasters",
+      "title": "Aanslag of geweld",
+      "summary": "Ren weg, verstop je en vecht alleen als het niet anders kan.",
+      "acute": true,
+      "keywords": ["aanslag", "geweld", "schutter", "nood", "veiligheid"],
+      "steps": [
+        {"title": "Ren weg en bel 112", "body": "Ren weg van het gevaar en bel 112 zodra je veilig bent."},
+        {"title": "Verstop je", "body": "Kun je niet weg, verstop je dan en zet je telefoon stil."},
+        {"title": "Vecht als laatste redmiddel", "body": "Vecht alleen als je leven in direct gevaar is en er geen andere uitweg is.", "warning": "Ga niet zelf op de dader af."},
+        {"title": "Blijf kalm en stil", "body": "Blijf kalm, blijf stil en wacht op hulpdiensten."},
+        {"title": "Volg de politie", "body": "Volg de aanwijzingen van de politie en laat je handen zien."}
+      ],
+      "sources": [{"name": "NCTV (Rijksoverheid)", "url": "https://www.nctv.nl"}, {"name": "Politie", "url": "https://www.politie.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "evacuation",
+      "category": "disasters",
+      "title": "Evacuatie",
+      "summary": "Volg de instructies, neem je noodpakket mee en ga naar het opvangpunt.",
+      "acute": false,
+      "keywords": ["evacuatie", "evacueren", "vertrekken", "opvang", "noodpakket"],
+      "steps": [
+        {"title": "Volg de instructies", "body": "Volg de instructies van de overheid of hulpdiensten."},
+        {"title": "Neem je noodpakket mee", "body": "Neem je noodpakket, medicijnen en belangrijke papieren mee."},
+        {"title": "Sluit alles af", "body": "Sluit gas, water en elektriciteit af en sluit ramen en deuren."},
+        {"title": "Help buren", "body": "Help kinderen, ouderen en buren bij het vertrek."},
+        {"title": "Ga naar het opvangpunt", "body": "Ga naar het aangegeven opvangpunt en meld je daar aan."}
+      ],
+      "sources": [{"name": "Denk Vooruit", "url": "https://www.denkvooruit.nl"}],
+      "lastReviewed": "2026-11-14"
+    }
+  ]
+}

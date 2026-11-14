@@ -71,6 +71,23 @@
       ],
       "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "Thuisarts.nl", "url": "https://www.thuisarts.nl"}],
       "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "febrile-convulsion",
+      "category": "children",
+      "title": "Koortsstuip",
+      "summary": "Leg het kind op de zij, houd niet vast en bel 112 bij de eerste stuip.",
+      "acute": true,
+      "keywords": ["koortsstuip", "stuip", "koorts", "kind", "toeval", "schokken"],
+      "steps": [
+        {"title": "Bel 112 bij de eerste stuip", "body": "Bel 112 bij de eerste koortsstuip of als deze langer dan 5 minuten duurt."},
+        {"title": "Leg op de zij", "body": "Leg het kind op de zij met het hoofd iets achterover."},
+        {"title": "Houd niet vast", "body": "Houd het kind niet vast en stop niets in de mond.", "warning": "Stop niets in de mond en houd het kind niet tegen."},
+        {"title": "Koel niet af", "body": "Dompel het kind niet in koud water en geef niets te drinken tijdens de stuip."},
+        {"title": "Let op de ademhaling", "body": "Blijf erbij en let op de ademhaling tot de stuip stopt."}
+      ],
+      "sources": [{"name": "Thuisarts.nl", "url": "https://www.thuisarts.nl"}],
+      "lastReviewed": "2026-11-14"
     }
   ]
 }

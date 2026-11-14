@@ -43,14 +43,15 @@ fun HomeScreen(
     onMyLocation: () -> Unit,
     onMetronome: () -> Unit,
     onFlashlight: () -> Unit,
-    onAbout: () -> Unit
+    onAbout: () -> Unit,
+    onSettings: () -> Unit
 ) {
     Column(
         modifier = Modifier
             .fillMaxSize()
             .statusBarsPadding()
     ) {
-        FallbackTopBar(title = stringResource(R.string.app_name))
+        FallbackTopBar(title = stringResource(R.string.app_name), onSettings = onSettings)
         Column(
             modifier = Modifier
                 .weight(1f)
