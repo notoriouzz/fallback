@@ -1,0 +1,73 @@
+{
+  "checklists": [
+    {
+      "id": "kit-home",
+      "title": "Noodpakket thuis",
+      "items": [
+        {"id": "water", "text": "Drinkwater: 3 liter per persoon per dag, voor 3 dagen"},
+        {"id": "food", "text": "Houdbaar eten: blikken, noten, energierepen"},
+        {"id": "radio", "text": "Radio op batterijen of een opwindbare radio"},
+        {"id": "flashlight", "text": "Zaklamp met extra batterijen"},
+        {"id": "firstaid", "text": "EHBO-doos en medicijnen"},
+        {"id": "documents", "text": "Kopieën van identiteitsbewijs en belangrijke papieren"},
+        {"id": "cash", "text": "Contant geld en een powerbank"},
+        {"id": "warm", "text": "Dekens en warme kleding"},
+        {"id": "hygiene", "text": "Toiletartikelen en ontsmettingsmiddel"},
+        {"id": "whistle", "text": "Fluitje om aandacht te trekken"}
+      ],
+      "sources": [{"name": "Denk Vooruit (Rijksoverheid)", "url": "https://www.denkvooruit.nl"}]
+    },
+    {
+      "id": "kit-car",
+      "title": "Noodpakket auto",
+      "items": [
+        {"id": "charger", "text": "Telefoonoplader voor in de auto"},
+        {"id": "blanket", "text": "Deken en warme kleding"},
+        {"id": "flashlight", "text": "Zaklamp"},
+        {"id": "firstaid", "text": "EHBO-doos"},
+        {"id": "water", "text": "Water en houdbare snacks"},
+        {"id": "triangle", "text": "Gevarendriehoek en veiligheidshesjes"},
+        {"id": "scraper", "text": "IJskrabber en handschoenen"},
+        {"id": "map", "text": "Papieren kaart"}
+      ],
+      "sources": [{"name": "Denk Vooruit (Rijksoverheid)", "url": "https://www.denkvooruit.nl"}]
+    }
+  ],
+  "infoCards": [
+    {
+      "id": "important-numbers",
+      "title": "Belangrijke nummers",
+      "summary": "De belangrijkste nummers in Nederland.",
+      "sections": [
+        {"title": "112 — spoed", "body": "Bel 112 bij levensbedreigende situaties: brand, ernstig letsel of een misdrijf op heterdaad."},
+        {"title": "0900-8844 — politie", "body": "Bel 0900-8844 voor niet-spoedeisende politiezaken."},
+        {"title": "Huisartsenpost", "body": "Zoek nu het nummer van de huisartsenpost bij jou in de buurt op en schrijf het op."},
+        {"title": "144 — red een dier", "body": "Bel 144 voor dieren in nood."}
+      ],
+      "sources": [{"name": "Rijksoverheid", "url": "https://www.rijksoverheid.nl"}]
+    },
+    {
+      "id": "nl-alert",
+      "title": "NL-Alert",
+      "summary": "Wat NL-Alert is en wat je doet als je er een krijgt.",
+      "sections": [
+        {"title": "Wat is NL-Alert?", "body": "NL-Alert is een alarmbericht van de overheid dat je op je mobiel krijgt bij een noodsituatie, zoals een grote brand of overstroming."},
+        {"title": "Wat doe je bij een NL-Alert?", "body": "Lees het bericht, volg de instructies op en waarschuw mensen om je heen."},
+        {"title": "Testbericht", "body": "De overheid test NL-Alert twee keer per jaar, op de eerste maandag van juni en december om 12:00."}
+      ],
+      "sources": [{"name": "Rijksoverheid", "url": "https://www.rijksoverheid.nl"}]
+    },
+    {
+      "id": "siren",
+      "title": "De sirene",
+      "summary": "Wanneer de sirene klinkt en wat je dan moet doen.",
+      "sections": [
+        {"title": "Wanneer gaat de sirene?", "body": "De sirene klinkt elke eerste maandag van de maand om 12:00 uur als test."},
+        {"title": "Wat doe je bij een echte sirene?", "body": "Ga naar binnen, sluit ramen en deuren en zet de radio of tv aan of kijk op de site van de overheid."},
+        {"title": "Geen test, maar echt?", "body": "Klinkt de sirene op een ander moment, dan is er mogelijk echt gevaar. Volg de instructies van de overheid."}
+      ],
+      "sources": [{"name": "Rijksoverheid", "url": "https://www.rijksoverheid.nl"}]
+    }
+  ]
+}
+

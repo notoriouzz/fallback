@@ -1,0 +1,116 @@
+{
+  "cards": [
+    {
+      "id": "cpr-aed",
+      "category": "first-aid",
+      "title": "Reanimatie en AED",
+      "summary": "Start met borstcompressies en gebruik een AED als die er is.",
+      "acute": true,
+      "keywords": ["reanimatie", "cpr", "aed", "hartstilstand", "bewusteloos", "ademhaling"],
+      "toolShortcut": "cpr-metronome",
+      "steps": [
+        {"title": "Bel 112", "body": "Bel 112 en zet de telefoon op de luidspreker. Laat iemand een AED halen als die in de buurt is."},
+        {"title": "Controleer bewustzijn en ademhaling", "body": "Schud voorzichtig aan de schouders en vraag of alles goed is. Kijk of de borstkas op en neer gaat. Ademt de persoon niet normaal, start dan met reanimatie."},
+        {"title": "Start borstcompressies", "body": "Leg de hiel van je hand midden op de borstkas, de andere hand erbovenop. Duw het borstbeen 5 tot 6 centimeter in, 100 tot 120 keer per minuut. Laat de borstkas telkens omhoog komen."},
+        {"title": "Beadem alleen als je dat geleerd hebt", "body": "Geef na 30 compressies 2 beademingen (30:2). Zonder training blijf je alleen compressies geven."},
+        {"title": "Gebruik de AED", "body": "Zet de AED aan zodra die er is en volg de gesproken instructies. Blijf doorgaan tot hulp arriveert of de persoon normaal ademt."},
+        {"title": "Stop niet zomaar", "body": "Ga door met reanimeren tot professionele hulp het overneemt, de AED je zegt te stoppen, of je uitgeput raakt."}
+      ],
+      "sources": [
+        {"name": "Nederlandse Reanimatieraad (NRR)", "url": "https://www.reanimatieraad.nl"},
+        {"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}
+      ],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "choking-adult",
+      "category": "first-aid",
+      "title": "Verstikking (volwassene)",
+      "summary": "Hoesten aanmoedigen, daarna rugslagen en buikstoten.",
+      "acute": true,
+      "keywords": ["verstikking", "stikken", "verslikken", "heimlich", "luchtweg"],
+      "steps": [
+        {"title": "Bel 112 als de luchtweg geblokkeerd blijft", "body": "Moedig de persoon aan om te hoesten. Kan hij niet hoesten of ademen, bel dan 112."},
+        {"title": "Geef slagen tussen de schouderbladen", "body": "Laat de persoon voorover buigen. Geef tot 5 stevige slagen met de hiel van je hand tussen de schouderbladen."},
+        {"title": "Geef buikstoten", "body": "Helpt dit niet, ga dan achter de persoon staan. Plaats je vuist tussen navel en borstbeen en geef tot 5 krachtige buikstoten naar binnen en omhoog."},
+        {"title": "Wissel af", "body": "Wissel 5 rugslagen en 5 buikstoten af tot het voorwerp eruit komt of de persoon bewusteloos raakt."},
+        {"title": "Start reanimatie bij bewusteloosheid", "body": "Raakt iemand bewusteloos, bel dan 112 (opnieuw) en start borstcompressies.", "warning": "Doe geen blinde vingerveeg in de mond; dit duwt het voorwerp dieper."}
+      ],
+      "sources": [
+        {"name": "Rode Kruis", "url": "https://www.rodekruis.nl"},
+        {"name": "Nederlandse Reanimatieraad (NRR)", "url": "https://www.reanimatieraad.nl"}
+      ],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "severe-bleeding",
+      "category": "first-aid",
+      "title": "Ernstige bloeding",
+      "summary": "Druk direct en stevig op de wond.",
+      "acute": true,
+      "keywords": ["bloeding", "bloed", "wond", "bloedverlies", "drukverband"],
+      "steps": [
+        {"title": "Bel 112 bij ernstig bloedverlies", "body": "Bel 112 als het bloeden niet stopt, er veel bloed is, of de wond groot of diep is."},
+        {"title": "Druk direct op de wond", "body": "Druk stevig met een schone doek of je hand op de wond. Gebruik handschoenen als je die hebt."},
+        {"title": "Leg de persoon neer", "body": "Laat de persoon liggen en houd het gewonde lichaamsdeel zo mogelijk omhoog, boven het hart."},
+        {"title": "Leg een drukverband aan", "body": "Leg een verband of doek over de wond en druk stevig. Maak het vast, maar niet te strak."},
+        {"title": "Blijf druk uitoefenen", "body": "Raakt het verband doorweekt, leg er dan een nieuw verband overheen. Haal het oude niet weg.", "warning": "Verwijder geen voorwerpen die in de wond steken."}
+      ],
+      "sources": [
+        {"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}
+      ],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "burns",
+      "category": "first-aid",
+      "title": "Brandwonden",
+      "summary": "Koel de wond 10 minuten met lauw water.",
+      "acute": true,
+      "keywords": ["brandwond", "verbrand", "verbranding", "heet water", "koelen"],
+      "steps": [
+        {"title": "Bel 112 bij ernstige brandwonden", "body": "Bel 112 bij grote brandwonden, bij kinderen, of als het gezicht, de handen of geslachtsdelen zijn verbrand."},
+        {"title": "Koel met lauw water", "body": "Koel de wond direct 10 minuten met zacht stromend, lauw water. Doe dit alleen als de persoon bij bewustzijn is."},
+        {"title": "Verwijder kleding en sieraden", "body": "Haal kleding en sieraden bij de wond weg, alleen als ze niet aan de huid plakken."},
+        {"title": "Dek de wond af", "body": "Dek de wond losjes af met plastic huishoudfolie of een schone doek."},
+        {"title": "Geef niets te eten of drinken", "body": "Geef geen zalf, tandpasta of ijs. Voorkom afkoeling, vooral bij kinderen.", "warning": "Gebruik geen ijs of ijskoud water; dit beschadigt de huid verder."}
+      ],
+      "sources": [{"name": "Brandwondenstichting", "url": "https://brandwondenstichting.nl"}, {"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "unconscious-breathing",
+      "category": "first-aid",
+      "title": "Bewusteloos maar ademt",
+      "summary": "Leg in de stabiele zijligging en blijf controleren.",
+      "acute": true,
+      "keywords": ["bewusteloos", "stabiele zijligging", "ademhaling", "flauwvallen"],
+      "steps": [
+        {"title": "Bel 112", "body": "Bel 112 als iemand bewusteloos is. Controleer of de persoon ademt."},
+        {"title": "Controleer de ademhaling", "body": "Kantel het hoofd voorzichtig naar achteren en til de kin op. Kijk, luister en voel maximaal 10 seconden of er ademhaling is."},
+        {"title": "Leg in de stabiele zijligging", "body": "Ademt de persoon normaal, leg hem of haar dan in de stabiele zijligging en houd de luchtweg vrij."},
+        {"title": "Blijf controleren", "body": "Blijf de ademhaling controleren tot hulp arriveert. Is de ademhaling niet normaal, start dan reanimatie."},
+        {"title": "Houd de persoon warm", "body": "Dek de persoon toe en bescherm tegen kou of hitte."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "Nederlandse Reanimatieraad (NRR)", "url": "https://www.reanimatieraad.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "allergic-reaction",
+      "category": "first-aid",
+      "title": "Ernstige allergische reactie",
+      "summary": "Gebruik de adrenalinepen en bel 112.",
+      "acute": true,
+      "keywords": ["allergie", "allergisch", "epipen", "adrenaline", "anafylaxie", "zwelling"],
+      "steps": [
+        {"title": "Bel 112 bij ernstige klachten", "body": "Bel 112 bij ademhalingsproblemen, zwelling van de keel of tong, of een snel verergerende reactie."},
+        {"title": "Gebruik de adrenalinepen", "body": "Heeft de persoon een adrenaline auto-injector (EpiPen), gebruik die dan volgens de instructies."},
+        {"title": "Leg de persoon neer", "body": "Laat de persoon liggen met de benen omhoog, tenzij ademhalen dan moeilijker wordt."},
+        {"title": "Blijf bij de persoon", "body": "Blijf erbij en volg de aanwijzingen van de meldkamer op. Gebruik zo nodig een tweede pen."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "Thuisarts.nl", "url": "https://www.thuisarts.nl"}],
+      "lastReviewed": "2026-11-14"
+    }
+  ]
+}
+

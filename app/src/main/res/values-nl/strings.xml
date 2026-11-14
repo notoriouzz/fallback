@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fallback</string>
+
+    <!-- Common -->
+    <string name="call_112">Bel 112</string>
+    <string name="back">Terug</string>
+    <string name="next">Volgende</string>
+    <string name="previous">Vorige</string>
+    <string name="done">Klaar</string>
+    <string name="step_x_of_y">Stap %1$d van %2$d</string>
+    <string name="sources">Bronnen</string>
+    <string name="last_reviewed">Laatst beoordeeld: %1$s</string>
+    <string name="acute">Acuut</string>
+    <string name="warning">Waarschuwing</string>
+    <string name="cancel">Annuleren</string>
+
+    <!-- Home -->
+    <string name="search_hint">Zoek, bijv. brandwond, verstikking, stroomuitval</string>
+    <string name="quick_tools">Snelle hulpmiddelen</string>
+    <string name="categories">Categorieën</string>
+    <string name="my_location">Mijn locatie</string>
+    <string name="cpr_metronome">CPR metronoom</string>
+    <string name="flashlight_sos">Zaklamp &amp; SOS</string>
+    <string name="about_sources">Over &amp; bronnen</string>
+
+    <string name="category_first_aid">Eerste hulp</string>
+    <string name="category_first_aid_subtitle">Reanimatie, bloeding, brandwonden…</string>
+    <string name="category_children">Kinderen</string>
+    <string name="category_children_subtitle">Verstikking, koorts, vallen…</string>
+    <string name="category_home">Huis</string>
+    <string name="category_home_subtitle">Brand, gas, stroomuitval…</string>
+    <string name="category_outdoors">Buiten</string>
+    <string name="category_outdoors_subtitle">Kou, hitte, ongelukken…</string>
+    <string name="category_survival">Overleven</string>
+    <string name="category_survival_subtitle">Vuur, onderdak, water…</string>
+    <string name="category_preparedness">Voorbereid zijn</string>
+    <string name="category_preparedness_subtitle">Noodpakketten en info</string>
+
+    <!-- Tool shortcuts on cards -->
+    <string name="open_my_location">Open Mijn locatie</string>
+    <string name="open_cpr_metronome">Open CPR metronoom</string>
+    <string name="open_flashlight_sos">Open Zaklamp &amp; SOS</string>
+
+    <!-- Location -->
+    <string name="location_permission_title">Locatietoegang</string>
+    <string name="location_permission_text">Mijn locatie toont je GPS-coördinaten zodat je ze aan de meldkamer kunt doorgeven. De app slaat je locatie nooit op en verstuurt niets.</string>
+    <string name="grant_permission">Locatie toestaan</string>
+    <string name="permission_denied">Locatietoegang geweigerd. Schakel dit in om je coördinaten te zien.</string>
+    <string name="open_settings">Instellingen openen</string>
+    <string name="gps_off_text">GPS lijkt uit te staan. Zet locatie aan om een positie te krijgen.</string>
+    <string name="open_location_settings">Locatie-instellingen openen</string>
+    <string name="searching_satellites">Zoeken naar satellieten… Dit kan buiten een minuut duren.</string>
+    <string name="last_known_location">Laatst bekende locatie</string>
+    <string name="accuracy">Nauwkeurigheid</string>
+    <string name="altitude">Hoogte</string>
+    <string name="fix_time">Positiebepaling</string>
+    <string name="seconds_ago">%1$d seconden geleden</string>
+    <string name="copy">Kopiëren</string>
+    <string name="copied">Gekopieerd</string>
+    <string name="read_to_operator">Lees deze getallen voor aan de meldkamer.</string>
+    <string name="latitude">Breedtegraad</string>
+    <string name="longitude">Lengtegraad</string>
+    <string name="meters_unit">%1$s m</string>
+    <string name="not_available">—</string>
+
+    <!-- Metronome -->
+    <string name="metronome_instructions">Duw hard en snel midden op de borstkas. Stop niet tot er hulp komt of een AED je zegt te stoppen.</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="beats_per_minute">%1$d bpm</string>
+    <string name="tempo">Tempo</string>
+    <string name="vibration">Trillen</string>
+    <string name="rescue_breath_prompt">Aanwijzing “2 beademingen (indien getraind)”</string>
+    <string name="rescue_breaths_2">2 beademingen (indien getraind)</string>
+    <string name="compressions">Compressies</string>
+    <string name="open_cpr_card">Open CPR &amp; AED-kaart</string>
+
+    <!-- Flashlight -->
+    <string name="flashlight">Zaklamp</string>
+    <string name="flashlight_on">Zaklamp aan</string>
+    <string name="flashlight_off">Zaklamp uit</string>
+    <string name="sos">SOS</string>
+    <string name="start_sos">SOS starten</string>
+    <string name="stop_sos">SOS stoppen</string>
+    <string name="screen_light">Schermlicht</string>
+    <string name="screen_light_on">Schermlicht aan</string>
+    <string name="screen_sos">Scherm-SOS</string>
+    <string name="start_screen_sos">Scherm-SOS starten</string>
+    <string name="tap_to_exit">Tik ergens om af te sluiten</string>
+    <string name="no_torch">Dit toestel heeft geen zaklamp.</string>
+
+    <!-- Preparedness -->
+    <string name="preparedness">Voorbereid zijn</string>
+    <string name="checklists">Checklijsten</string>
+    <string name="good_to_know">Goed om te weten</string>
+    <string name="reset">Herstellen</string>
+    <string name="reset_confirm_title">Checklijst herstellen?</string>
+    <string name="reset_confirm_text">Alle items in deze checklijst afvinken?</string>
+    <string name="progress_x_of_y">%1$d van %2$d</string>
+
+    <!-- Search -->
+    <string name="search">Zoeken</string>
+    <string name="nothing_found">Niets gevonden. Probeer een ander woord of blader door de categorieën.</string>
+
+    <!-- About & first launch -->
+    <string name="about">Over &amp; bronnen</string>
+    <string name="version">Versie %1$s</string>
+    <string name="no_internet">Deze app heeft geen internettoegang en maakt nooit verbinding met het netwerk.</string>
+    <string name="all_sources">Alle bronnen</string>
+    <string name="license_text">Licentie: GPL-3.0-or-later</string>
+    <string name="github_link">github.com/…/fallback</string>
+    <string name="works_offline">Werkt volledig offline.</string>
+
+    <string name="disclaimer_title">Voordat je verdergaat</string>
+    <string name="disclaimer_text">Deze app vervangt geen EHBO-cursus en is geen medisch advies. De instructies zijn gebaseerd op officiële bronnen maar kunnen onvolledig of verouderd zijn. Bel in een levensbedreigende situatie altijd 112.</string>
+    <string name="i_understand">Ik begrijp het</string>
+</resources>
+

@@ -1,0 +1,92 @@
+{
+  "cards": [
+    {
+      "id": "fire-making",
+      "category": "survival",
+      "title": "Making a fire",
+      "summary": "Collect dry material and only make a fire in a genuine emergency.",
+      "acute": false,
+      "keywords": ["fire", "campfire", "making fire", "warmth", "lighting"],
+      "steps": [
+        {"title": "Check if fire is allowed", "body": "Open fire is usually prohibited in Dutch nature areas. Only make a fire in a genuine emergency."},
+        {"title": "Collect dry material", "body": "Find dry tinder (grass, birch bark), thin twigs and thicker wood."},
+        {"title": "Prepare a fire site", "body": "Clear the ground and place stones around the spot. Keep water or sand nearby."},
+        {"title": "Light and build up", "body": "Light the tinder and gradually add thicker twigs."},
+        {"title": "Put the fire out completely", "body": "Douse the fire with water or sand until everything is cold. Never leave a fire unattended."}
+      ],
+      "sources": [{"name": "Scouting Nederland", "url": "https://www.scouting.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "shelter",
+      "category": "survival",
+      "title": "Building a shelter",
+      "summary": "Build a windproof shelter and insulate from the ground.",
+      "acute": false,
+      "keywords": ["shelter", "cover", "protection", "building", "survival"],
+      "steps": [
+        {"title": "Choose a safe spot", "body": "Choose a dry spot, out of the wind and not in a hollow or near water."},
+        {"title": "Use what is there", "body": "Use branches, leaves and a tarpaulin if you have one. Lean branches against a tree or stick."},
+        {"title": "Insulate from the ground", "body": "Lay a thick layer of leaves or branches on the ground to limit heat loss."},
+        {"title": "Make it windproof", "body": "Cover the shelter with leaves or a tarpaulin and seal the openings."},
+        {"title": "Stay dry", "body": "Keep yourself and your clothes dry; getting wet speeds up hypothermia."}
+      ],
+      "sources": [{"name": "Scouting Nederland", "url": "https://www.scouting.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "water",
+      "category": "survival",
+      "title": "Finding and purifying water",
+      "summary": "Always boil water before drinking it.",
+      "acute": false,
+      "keywords": ["water", "drinking water", "purify", "boiling", "rainwater"],
+      "steps": [
+        {"title": "Find running water", "body": "Running water (streams) is usually cleaner than still water. Avoid water with algae or dead animals."},
+        {"title": "Always purify water", "body": "Do not drink untreated water. Boil water for at least 1 minute (3 minutes at high altitude)."},
+        {"title": "Filter first", "body": "Filter cloudy water through a cloth or clothing before boiling."},
+        {"title": "Collect rainwater", "body": "Rainwater is usually drinkable, but collect it cleanly."},
+        {"title": "Drink small amounts", "body": "Drink small amounts regularly. Do not wait until you are thirsty."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "RIVM", "url": "https://www.rivm.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "navigation",
+      "category": "survival",
+      "title": "Finding direction without a compass",
+      "summary": "Use the sun and the stars to determine direction.",
+      "acute": false,
+      "keywords": ["navigation", "compass", "direction", "north", "orientation"],
+      "toolShortcut": "location",
+      "steps": [
+        {"title": "Use the sun", "body": "The sun rises in the east and sets in the west."},
+        {"title": "Use the shadow method", "body": "Place a stick upright and mark the end of the shadow. After 15 minutes the line between the points runs west to east."},
+        {"title": "Use the stars", "body": "Find the North Star to determine north. The North Star is always in the north."},
+        {"title": "Stay on paths", "body": "Stay on paths as much as possible and mark your route with stones or twigs."},
+        {"title": "Stay in one place when in doubt", "body": "If you do not know the way, stay at a visible spot so rescuers can find you."}
+      ],
+      "sources": [{"name": "Scouting Nederland", "url": "https://www.scouting.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "signalling",
+      "category": "survival",
+      "title": "Signalling for rescue",
+      "summary": "Make yourself visible with light, sound and ground signals.",
+      "acute": false,
+      "keywords": ["signal", "sos", "rescue", "visible", "distress signal"],
+      "toolShortcut": "flashlight",
+      "steps": [
+        {"title": "Make yourself visible", "body": "Use bright clothing, a torch, mirror or whistle to attract attention."},
+        {"title": "Use the SOS signal", "body": "SOS is three short, three long, three short. Use this with light or sound."},
+        {"title": "Make ground signals", "body": "Make large signs on open ground, for example three fires or a large arrow of stones."},
+        {"title": "Stay at a visible place", "body": "Stay at an open, high place and do not move unnecessarily."},
+        {"title": "Respond to searchers", "body": "Answer signals from rescuers with the same signal."}
+      ],
+      "sources": [{"name": "Scouting Nederland", "url": "https://www.scouting.nl"}],
+      "lastReviewed": "2026-11-14"
+    }
+  ]
+}
+

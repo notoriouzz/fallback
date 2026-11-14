@@ -1,0 +1,90 @@
+{
+  "cards": [
+    {
+      "id": "hypothermia",
+      "category": "outdoors",
+      "title": "Hypothermia",
+      "summary": "Move to a sheltered place and warm up slowly.",
+      "acute": true,
+      "keywords": ["hypothermia", "cold", "freezing", "cooling", "winter"],
+      "steps": [
+        {"title": "Call 112 for severe hypothermia", "body": "Call 112 for confusion, drowsiness or slowing breathing."},
+        {"title": "Move to a dry, sheltered place", "body": "Protect from wind and cold. Replace wet clothing with dry."},
+        {"title": "Warm up slowly", "body": "Warm the body with blankets, warm drinks (no alcohol) and body heat from others."},
+        {"title": "Do not move too much", "body": "Move the person gently; sudden movements can strain the heart."},
+        {"title": "Stay with them", "body": "Stay with the person until help arrives and check breathing."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "heat-illness",
+      "category": "outdoors",
+      "title": "Heat exhaustion and heatstroke",
+      "summary": "Cool down, give fluids and call 112 for heatstroke.",
+      "acute": true,
+      "keywords": ["heat", "heatstroke", "heat exhaustion", "warmth", "dehydration"],
+      "steps": [
+        {"title": "Call 112 for heatstroke", "body": "Call 112 for confusion, loss of consciousness, hot dry skin or a body temperature above 40 degrees."},
+        {"title": "Cool down", "body": "Move the person to a cool place. Cool with wet cloths, a fan or lukewarm water."},
+        {"title": "Give fluids", "body": "Give small sips of water or a sports drink if the person is conscious."},
+        {"title": "Remove clothing", "body": "Remove excess clothing and let the body lose heat."},
+        {"title": "Keep checking", "body": "Stay with the person and watch breathing until help arrives."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "Thuisarts.nl", "url": "https://www.thuisarts.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "thunderstorm",
+      "category": "outdoors",
+      "title": "Caught in a thunderstorm",
+      "summary": "Seek shelter and stay away from open ground and water.",
+      "acute": false,
+      "keywords": ["thunderstorm", "lightning", "thunder", "storm", "rain"],
+      "steps": [
+        {"title": "Seek shelter", "body": "Go indoors or into a car. In a car you are protected by the metal shell."},
+        {"title": "Avoid open ground", "body": "Stay away from open fields, hilltops and lone trees."},
+        {"title": "Crouch low", "body": "In open ground: crouch with your feet together and make yourself small. Do not lie flat."},
+        {"title": "Stay away from water and metal", "body": "Avoid water, fences and other metal objects."},
+        {"title": "Wait after the last thunder", "body": "Wait 30 minutes after the last thunder before continuing."}
+      ],
+      "sources": [{"name": "KNMI", "url": "https://www.knmi.nl"}, {"name": "Denk Vooruit (Rijksoverheid)", "url": "https://www.denkvooruit.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "traffic-accident",
+      "category": "outdoors",
+      "title": "Traffic accident",
+      "summary": "Secure the scene, call 112 and give first aid.",
+      "acute": true,
+      "keywords": ["traffic accident", "car", "crash", "collision", "road"],
+      "steps": [
+        {"title": "Call 112", "body": "Call 112 and give your location. Ensure your own safety first."},
+        {"title": "Secure the scene", "body": "Switch on hazard lights, put on a safety vest and place a warning triangle."},
+        {"title": "Approach casualties", "body": "Approach casualties only if it is safe. Do not move someone out of a car unless there is immediate danger such as fire."},
+        {"title": "Give first aid", "body": "Check consciousness and breathing. Stop severe bleeding with direct pressure."},
+        {"title": "Stay with casualties", "body": "Stay with the casualties and keep them warm until the emergency services arrive."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "missing-person",
+      "category": "outdoors",
+      "title": "Someone is missing",
+      "summary": "Call the police and give a good description.",
+      "acute": false,
+      "keywords": ["missing", "lost", "search", "police", "missing person"],
+      "steps": [
+        {"title": "Call 112 in immediate danger", "body": "Call 112 if there is immediate danger (small child, vulnerable person, bad weather). Otherwise call the police on 0900-8844."},
+        {"title": "Give a good description", "body": "Note what the person is wearing, height, hair colour and distinguishing features."},
+        {"title": "Search yourself, but leave someone behind", "body": "Search the immediate area, but leave someone at the last known place."},
+        {"title": "Share a recent photo", "body": "Give the police a recent photo and the last location."},
+        {"title": "Follow instructions", "body": "Follow the police's instructions."}
+      ],
+      "sources": [{"name": "Politie", "url": "https://www.politie.nl"}],
+      "lastReviewed": "2026-11-14"
+    }
+  ]
+}
+

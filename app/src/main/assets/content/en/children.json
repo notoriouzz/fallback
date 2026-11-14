@@ -1,0 +1,77 @@
+{
+  "cards": [
+    {
+      "id": "choking-child",
+      "category": "children",
+      "title": "Choking (baby and child)",
+      "summary": "Back blows and chest thrusts for a baby; back blows and abdominal thrusts for a child.",
+      "acute": true,
+      "keywords": ["choking", "baby", "child", "choke", "blocked"],
+      "steps": [
+        {"title": "Call 112 if it is serious", "body": "If the child cannot cough, breathe or cry, call 112. If they can still cough, encourage coughing."},
+        {"title": "Baby (under 1 year): chest thrusts", "body": "Lay the baby face down on your forearm, head lower. Give 5 blows between the shoulder blades, then 5 chest thrusts."},
+        {"title": "Child: back blows and abdominal thrusts", "body": "Bend the child forward. Give 5 blows between the shoulder blades, then 5 abdominal thrusts."},
+        {"title": "Alternate", "body": "Alternate back blows and abdominal thrusts (or chest thrusts for a baby) until the object comes out or the child becomes unconscious."},
+        {"title": "Start CPR if unconscious", "body": "If the child becomes unconscious, start with 5 rescue breaths and then compressions (15:2 for children).", "warning": "Do not blindly sweep your fingers in a child's mouth."}
+      ],
+      "sources": [
+        {"name": "Rode Kruis", "url": "https://www.rodekruis.nl"},
+        {"name": "Nederlandse Reanimatieraad (NRR)", "url": "https://www.reanimatieraad.nl"}
+      ],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "fever-child",
+      "category": "children",
+      "title": "Fever in children",
+      "summary": "Let the child drink and rest; give paracetamol if needed.",
+      "acute": false,
+      "keywords": ["fever", "temperature", "child", "paracetamol", "ill"],
+      "steps": [
+        {"title": "Measure the temperature", "body": "Measure rectally (most reliable for children under 5). A fever is 38 degrees or higher."},
+        {"title": "Ensure rest and fluids", "body": "Let the child drink plenty and take it easy. Light clothing helps the body lose heat."},
+        {"title": "Give paracetamol if needed", "body": "Give paracetamol in the correct dose for the child's weight. Never exceed the maximum daily dose."},
+        {"title": "Call the doctor", "body": "Call the doctor for a child under 3 months with a fever, drowsiness, not drinking, or a fever lasting more than 3 days."}
+      ],
+      "sources": [
+        {"name": "Thuisarts.nl", "url": "https://www.thuisarts.nl"}
+      ],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "swallowed-substance",
+      "category": "children",
+      "title": "Swallowed something",
+      "summary": "Do not induce vomiting; call 112 for a button battery or corrosive substance.",
+      "acute": true,
+      "keywords": ["swallowed", "poisoning", "button battery", "cleaning product", "medicine"],
+      "steps": [
+        {"title": "Call 112 in serious cases", "body": "Call 112 for breathlessness, unconsciousness, or if a button battery or corrosive substance was swallowed."},
+        {"title": "Do not induce vomiting", "body": "Do not give anything to eat or drink and do not induce vomiting, unless the operator says so."},
+        {"title": "Button battery: give honey", "body": "For a swallowed button battery: give a child over 1 year honey (1 teaspoon) immediately if they can still swallow, and go to hospital urgently."},
+        {"title": "Keep the packaging", "body": "Take the packaging or remnants of the substance to the doctor or hospital."},
+        {"title": "Call the doctor if in doubt", "body": "When in doubt, call the doctor or out-of-hours service and say what and how much was swallowed.", "warning": "Button batteries can cause serious damage within 2 hours."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "Thuisarts.nl", "url": "https://www.thuisarts.nl"}, {"name": "VeiligheidNL", "url": "https://www.veiligheid.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "fall-head-injury",
+      "category": "children",
+      "title": "Fall and head injury",
+      "summary": "Watch the child and call 112 for serious symptoms.",
+      "acute": true,
+      "keywords": ["fall", "head injury", "concussion", "bump", "child"],
+      "steps": [
+        {"title": "Call 112 for serious symptoms", "body": "Call 112 for loss of consciousness, repeated vomiting, confusion, severe headache or a seizure."},
+        {"title": "Watch the child", "body": "Do not leave the child alone for the first 24 hours. Wake the child once or twice at night to check."},
+        {"title": "Cool the bump", "body": "Cool a bump with a cold compress, at most 10 minutes at a time."},
+        {"title": "Give rest", "body": "Let the child take it easy and avoid sport until the symptoms are gone."},
+        {"title": "When in doubt: doctor", "body": "Call the doctor if the child gets worse, reacts differently or keeps vomiting."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "Thuisarts.nl", "url": "https://www.thuisarts.nl"}],
+      "lastReviewed": "2026-11-14"
+    }
+  ]
+}
+

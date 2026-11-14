@@ -1,0 +1,96 @@
+{
+  "cards": [
+    {
+      "id": "power-outage",
+      "category": "home",
+      "title": "Stroomuitval",
+      "summary": "Blijf rustig, gebruik een zaklamp en houd de koelkast dicht.",
+      "acute": false,
+      "keywords": ["stroomuitval", "stroom", "black-out", "elektriciteit", "donker"],
+      "steps": [
+        {"title": "Blijf rustig en pak een zaklamp", "body": "Gebruik een zaklamp. Check of de storing alleen bij jou is."},
+        {"title": "Haal stekkers uit het stopcontact", "body": "Haal gevoelige apparaten van het stopcontact om schade bij het terugkomen van de stroom te voorkomen."},
+        {"title": "Houd koelkast en vriezer dicht", "body": "Voedsel blijft in een gesloten vriezer ongeveer 24 uur goed. Houd de deuren zo veel mogelijk dicht."},
+        {"title": "Blijf op de hoogte", "body": "Gebruik een radio op batterijen voor updates. De netbeheerder meldt de storing."},
+        {"title": "Denk aan buren", "body": "Kijk of buren hulp nodig hebben, vooral ouderen of mensen die afhankelijk zijn van stroom."}
+      ],
+      "sources": [
+        {"name": "Denk Vooruit (Rijksoverheid)", "url": "https://www.denkvooruit.nl"}
+      ],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "gas-smell",
+      "category": "home",
+      "title": "Je ruikt gas",
+      "summary": "Ga naar buiten, bel 112 en gebruik geen vuur of elektriciteit.",
+      "acute": true,
+      "keywords": ["gas", "gaslucht", "aardgas", "lek", "explosie"],
+      "steps": [
+        {"title": "Bel 112 buiten het huis", "body": "Ruik je gas, ga dan direct naar buiten en bel daar 112. Doe dit niet in huis."},
+        {"title": "Geen open vuur of schakelaars", "body": "Gebruik geen aansteker, lucifer, lichtknop of elektrisch apparaat. Dit kan een vonk veroorzaken.", "warning": "Een vonk kan een explosie veroorzaken."},
+        {"title": "Draai de gaskraan dicht", "body": "Sluit de hoofdgaskraan als dat veilig kan."},
+        {"title": "Open ramen en deuren", "body": "Ventileer door ramen en deuren open te zetten, maar alleen als dat veilig kan."},
+        {"title": "Wacht buiten", "body": "Blijf buiten en wacht op de brandweer of netbeheerder. Ga niet terug naar binnen."}
+      ],
+      "sources": [
+        {"name": "Denk Vooruit (Rijksoverheid)", "url": "https://www.denkvooruit.nl"},
+        {"name": "Netbeheer Nederland", "url": "https://www.netbeheernederland.nl"}
+      ],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "house-fire",
+      "category": "home",
+      "title": "Brand in huis",
+      "summary": "Waarschuw iedereen, blijf laag en ga direct naar buiten.",
+      "acute": true,
+      "keywords": ["brand", "vuur", "rook", "brandmelder", "vluchten"],
+      "steps": [
+        {"title": "Bel 112", "body": "Bel 112 zodra je veilig buiten bent of vanuit een veilige kamer."},
+        {"title": "Waarschuw iedereen", "body": "Roep of klop om anderen te waarschuwen. Help kinderen en mensen die hulp nodig hebben."},
+        {"title": "Blijf laag bij rook", "body": "Blijf laag bij de grond, want rook stijgt. Sluit deuren achter je om de brand te vertragen."},
+        {"title": "Ga naar buiten, niet terug", "body": "Ga direct naar buiten via de veiligste weg. Gebruik nooit de lift en ga nooit terug naar binnen."},
+        {"title": "Blus alleen kleine branden", "body": "Blus alleen als de brand klein is en je een vluchtweg hebt. Anders: sluit de deur en ga weg."}
+      ],
+      "sources": [
+        {"name": "Brandweer Nederland", "url": "https://www.brandweer.nl"}
+      ],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "flooding",
+      "category": "home",
+      "title": "Overstroming",
+      "summary": "Ga naar een hoge plek en volg de instructies van de overheid.",
+      "acute": false,
+      "keywords": ["overstroming", "wateroverlast", "hoogwater", "evacuatie", "dijk"],
+      "steps": [
+        {"title": "Bel 112 alleen bij direct gevaar", "body": "Bel 112 bij levensgevaar. Volg verder de instructies van de overheid via NL-Alert of de radio."},
+        {"title": "Ga naar een veilige, hoge plek", "body": "Ga naar de hoogste verdieping of het dak. Vermijd kelders en lage plekken."},
+        {"title": "Sluit gas, water en stroom af", "body": "Sluit de hoofdkranen af als dat veilig kan en er tijd voor is."},
+        {"title": "Rijd niet door water", "body": "Rijd of loop nooit door stromend water; 30 cm water kan een auto al meeslepen."},
+        {"title": "Wacht op hulp", "body": "Blijf op je veilige plek en wacht op hulpdiensten. Zwaai of gebruik een zaklamp om aandacht te vragen."}
+      ],
+      "sources": [{"name": "Denk Vooruit (Rijksoverheid)", "url": "https://www.denkvooruit.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "carbon-monoxide",
+      "category": "home",
+      "title": "Koolmonoxide",
+      "summary": "Ga naar buiten en bel 112 bij klachten.",
+      "acute": true,
+      "keywords": ["koolmonoxide", "co", "vergiftiging", "hoofdpijn", "geiser"],
+      "steps": [
+        {"title": "Bel 112 bij klachten", "body": "Krijg je hoofdpijn, misselijkheid of duizeligheid en vermoed je koolmonoxide, ga dan naar buiten en bel 112.", "warning": "Koolmonoxide is geurloos, kleurloos en dodelijk."},
+        {"title": "Ventileer", "body": "Zet ramen en deuren open, maar verlies geen tijd."},
+        {"title": "Schakel toestellen niet uit", "body": "Laat apparaten met rust tot de brandweer heeft gecontroleerd."},
+        {"title": "Ga naar buiten", "body": "Ga met iedereen naar buiten en blijf daar tot de hulpdiensten zeggen dat het veilig is."}
+      ],
+      "sources": [{"name": "Brandweer Nederland", "url": "https://www.brandweer.nl"}],
+      "lastReviewed": "2026-11-14"
+    }
+  ]
+}
+

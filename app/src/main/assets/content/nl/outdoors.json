@@ -1,0 +1,90 @@
+{
+  "cards": [
+    {
+      "id": "hypothermia",
+      "category": "outdoors",
+      "title": "Onderkoeling",
+      "summary": "Breng naar een beschutte plek en warm langzaam op.",
+      "acute": true,
+      "keywords": ["onderkoeling", "kou", "hypothermie", "afkoelen", "winter"],
+      "steps": [
+        {"title": "Bel 112 bij ernstige onderkoeling", "body": "Bel 112 bij verwardheid, slaperigheid of een ademhaling die langzaam wordt."},
+        {"title": "Breng naar een droge, beschutte plek", "body": "Bescherm tegen wind en kou. Vervang natte kleding door droge."},
+        {"title": "Warm langzaam op", "body": "Warm het lichaam op met dekens, warme dranken (geen alcohol) en warmte van anderen."},
+        {"title": "Beweeg niet te veel", "body": "Beweeg de persoon rustig; plotselinge bewegingen kunnen het hart belasten."},
+        {"title": "Blijf erbij", "body": "Blijf bij de persoon tot hulp arriveert en controleer de ademhaling."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "heat-illness",
+      "category": "outdoors",
+      "title": "Hitte-uitputting en zonnesteek",
+      "summary": "Koel af, geef te drinken en bel 112 bij een zonnesteek.",
+      "acute": true,
+      "keywords": ["hitte", "zonnesteek", "hitteberoerte", "warmte", "uitdroging"],
+      "steps": [
+        {"title": "Bel 112 bij een zonnesteek", "body": "Bel 112 bij verwardheid, bewustzijnsverlies, een hete droge huid of een lichaamstemperatuur boven 40 graden."},
+        {"title": "Koel af", "body": "Breng de persoon naar een koele plek. Koel met natte doeken, een ventilator of lauw water."},
+        {"title": "Geef te drinken", "body": "Geef kleine slokjes water of een sportdrank als de persoon bij bewustzijn is."},
+        {"title": "Verwijder kleding", "body": "Trek overtollige kleding uit en laat het lichaam warmte kwijt raken."},
+        {"title": "Blijf controleren", "body": "Blijf bij de persoon en let op de ademhaling tot hulp arriveert."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "Thuisarts.nl", "url": "https://www.thuisarts.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "thunderstorm",
+      "category": "outdoors",
+      "title": "Onweer",
+      "summary": "Zoek beschutting en blijf weg van open terrein en water.",
+      "acute": false,
+      "keywords": ["onweer", "bliksem", "donder", "storm", "regen"],
+      "steps": [
+        {"title": "Zoek beschutting", "body": "Ga naar binnen of in de auto. In een auto ben je veilig door de metalen kooi."},
+        {"title": "Vermijd open terrein", "body": "Blijf weg van open velden, heuveltoppen en losse bomen."},
+        {"title": "Hurk laag", "body": "In open terrein: hurk met de voeten bij elkaar en maak je klein. Ga niet plat liggen."},
+        {"title": "Blijf weg van water en metaal", "body": "Vermijd water, hekken en andere metalen voorwerpen."},
+        {"title": "Wacht na de laatste donder", "body": "Wacht 30 minuten na de laatste donderslag voordat je verder gaat."}
+      ],
+      "sources": [{"name": "KNMI", "url": "https://www.knmi.nl"}, {"name": "Denk Vooruit (Rijksoverheid)", "url": "https://www.denkvooruit.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "traffic-accident",
+      "category": "outdoors",
+      "title": "Verkeersongeval",
+      "summary": "Beveilig de plek, bel 112 en verleen eerste hulp.",
+      "acute": true,
+      "keywords": ["verkeersongeval", "auto", "ongeluk", "aanrijding", "weg"],
+      "steps": [
+        {"title": "Bel 112", "body": "Bel 112 en geef de locatie door. Zorg eerst voor je eigen veiligheid."},
+        {"title": "Beveilig de plek", "body": "Zet de alarmlichten aan, trek een veiligheidshesje aan en plaats een gevarendriehoek."},
+        {"title": "Benader slachtoffers", "body": "Benader slachtoffers alleen als het veilig is. Haal iemand niet uit de auto, tenzij er direct gevaar is zoals brand."},
+        {"title": "Verleen eerste hulp", "body": "Controleer bewustzijn en ademhaling. Stelp ernstige bloedingen met directe druk."},
+        {"title": "Blijf bij slachtoffers", "body": "Blijf bij de slachtoffers en houd ze warm tot hulpdiensten arriveren."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "missing-person",
+      "category": "outdoors",
+      "title": "Iemand wordt vermist",
+      "summary": "Bel de politie en geef een goed signalement.",
+      "acute": false,
+      "keywords": ["vermist", "vermissing", "zoeken", "politie", "kwijt"],
+      "steps": [
+        {"title": "Bel 112 bij direct gevaar", "body": "Bel 112 als er direct gevaar is (klein kind, kwetsbaar persoon, slecht weer). Anders: bel de politie via 0900-8844."},
+        {"title": "Geef een goed signalement", "body": "Noteer wat de persoon aanheeft, lengte, haarkleur en bijzonderheden."},
+        {"title": "Zoek zelf, maar laat iemand achter", "body": "Doorzoek de directe omgeving, maar laat iemand achter op de laatste plek."},
+        {"title": "Deel een recente foto", "body": "Geef de politie een recente foto en de laatste locatie door."},
+        {"title": "Volg de aanwijzingen", "body": "Volg de aanwijzingen van de politie op."}
+      ],
+      "sources": [{"name": "Politie", "url": "https://www.politie.nl"}],
+      "lastReviewed": "2026-11-14"
+    }
+  ]
+}
+

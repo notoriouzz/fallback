@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fallback</string>
+
+    <!-- Common -->
+    <string name="call_112">Call 112</string>
+    <string name="back">Back</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="done">Done</string>
+    <string name="step_x_of_y">Step %1$d of %2$d</string>
+    <string name="sources">Sources</string>
+    <string name="last_reviewed">Last reviewed: %1$s</string>
+    <string name="acute">Acute</string>
+    <string name="warning">Warning</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Home -->
+    <string name="search_hint">Search, e.g. burn, choking, power outage</string>
+    <string name="quick_tools">Quick tools</string>
+    <string name="categories">Categories</string>
+    <string name="my_location">My location</string>
+    <string name="cpr_metronome">CPR metronome</string>
+    <string name="flashlight_sos">Flashlight &amp; SOS</string>
+    <string name="about_sources">About &amp; sources</string>
+
+    <string name="category_first_aid">First aid</string>
+    <string name="category_first_aid_subtitle">CPR, bleeding, burns…</string>
+    <string name="category_children">Children</string>
+    <string name="category_children_subtitle">Choking, fever, falls…</string>
+    <string name="category_home">Home</string>
+    <string name="category_home_subtitle">Fire, gas, power outage…</string>
+    <string name="category_outdoors">Outdoors</string>
+    <string name="category_outdoors_subtitle">Cold, heat, accidents…</string>
+    <string name="category_survival">Survival</string>
+    <string name="category_survival_subtitle">Fire, shelter, water…</string>
+    <string name="category_preparedness">Preparedness</string>
+    <string name="category_preparedness_subtitle">Emergency kits and info</string>
+
+    <!-- Tool shortcuts on cards -->
+    <string name="open_my_location">Open My location</string>
+    <string name="open_cpr_metronome">Open CPR metronome</string>
+    <string name="open_flashlight_sos">Open Flashlight &amp; SOS</string>
+
+    <!-- Location -->
+    <string name="location_permission_title">Location access</string>
+    <string name="location_permission_text">My location shows your GPS coordinates so you can read them to the emergency operator. The app never stores or sends your location.</string>
+    <string name="grant_permission">Allow location</string>
+    <string name="permission_denied">Location permission denied. Enable it to see your coordinates.</string>
+    <string name="open_settings">Open settings</string>
+    <string name="gps_off_text">GPS seems to be off. Turn on location to get a position.</string>
+    <string name="open_location_settings">Open location settings</string>
+    <string name="searching_satellites">Searching for satellites… This can take a minute outdoors.</string>
+    <string name="last_known_location">Last known location</string>
+    <string name="accuracy">Accuracy</string>
+    <string name="altitude">Altitude</string>
+    <string name="fix_time">Fix time</string>
+    <string name="seconds_ago">%1$d seconds ago</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied</string>
+    <string name="read_to_operator">Read these numbers to the emergency operator.</string>
+    <string name="latitude">Latitude</string>
+    <string name="longitude">Longitude</string>
+    <string name="meters_unit">%1$s m</string>
+    <string name="not_available">—</string>
+
+    <!-- Metronome -->
+    <string name="metronome_instructions">Push hard and fast in the middle of the chest. Do not stop until help arrives or an AED tells you to.</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="beats_per_minute">%1$d bpm</string>
+    <string name="tempo">Tempo</string>
+    <string name="vibration">Vibration</string>
+    <string name="rescue_breath_prompt">Prompt “2 rescue breaths (if trained)”</string>
+    <string name="rescue_breaths_2">2 rescue breaths (if trained)</string>
+    <string name="compressions">Compressions</string>
+    <string name="open_cpr_card">Open CPR &amp; AED card</string>
+
+    <!-- Flashlight -->
+    <string name="flashlight">Flashlight</string>
+    <string name="flashlight_on">Turn on flashlight</string>
+    <string name="flashlight_off">Turn off flashlight</string>
+    <string name="sos">SOS</string>
+    <string name="start_sos">Start SOS</string>
+    <string name="stop_sos">Stop SOS</string>
+    <string name="screen_light">Screen light</string>
+    <string name="screen_light_on">Turn on screen light</string>
+    <string name="screen_sos">Screen SOS</string>
+    <string name="start_screen_sos">Start screen SOS</string>
+    <string name="tap_to_exit">Tap anywhere to exit</string>
+    <string name="no_torch">This device has no torch.</string>
+
+    <!-- Preparedness -->
+    <string name="preparedness">Preparedness</string>
+    <string name="checklists">Checklists</string>
+    <string name="good_to_know">Good to know</string>
+    <string name="reset">Reset</string>
+    <string name="reset_confirm_title">Reset checklist?</string>
+    <string name="reset_confirm_text">Uncheck all items in this checklist?</string>
+    <string name="progress_x_of_y">%1$d of %2$d</string>
+
+    <!-- Search -->
+    <string name="search">Search</string>
+    <string name="nothing_found">Nothing found. Try another word, or browse the categories.</string>
+
+    <!-- About & first launch -->
+    <string name="about">About &amp; sources</string>
+    <string name="version">Version %1$s</string>
+    <string name="no_internet">This app has no internet permission and never contacts the network.</string>
+    <string name="all_sources">All sources</string>
+    <string name="license_text">License: GPL-3.0-or-later</string>
+    <string name="github_link">github.com/…/fallback</string>
+    <string name="works_offline">Works completely offline.</string>
+
+    <string name="disclaimer_title">Before you continue</string>
+    <string name="disclaimer_text">This app does not replace a first-aid course and is not medical advice. The instructions are based on official sources but may be incomplete or outdated. In a life-threatening situation, always call 112.</string>
+    <string name="i_understand">I understand</string>
+</resources>
+

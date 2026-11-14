@@ -1,0 +1,96 @@
+{
+  "cards": [
+    {
+      "id": "power-outage",
+      "category": "home",
+      "title": "Power outage",
+      "summary": "Stay calm, use a torch and keep the fridge closed.",
+      "acute": false,
+      "keywords": ["power outage", "power", "blackout", "electricity", "dark"],
+      "steps": [
+        {"title": "Stay calm and get a torch", "body": "Use a torch. Check whether the outage is only at your address."},
+        {"title": "Unplug devices", "body": "Unplug sensitive devices to prevent damage when the power returns."},
+        {"title": "Keep the fridge and freezer closed", "body": "Food stays good in a closed freezer for about 24 hours. Keep the doors closed as much as possible."},
+        {"title": "Stay informed", "body": "Use a battery-powered radio for updates. The network operator reports the outage."},
+        {"title": "Think of neighbours", "body": "Check whether neighbours need help, especially elderly people or those who depend on power."}
+      ],
+      "sources": [
+        {"name": "Denk Vooruit (Rijksoverheid)", "url": "https://www.denkvooruit.nl"}
+      ],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "gas-smell",
+      "category": "home",
+      "title": "You smell gas",
+      "summary": "Go outside, call 112 and use no fire or electricity.",
+      "acute": true,
+      "keywords": ["gas", "gas smell", "natural gas", "leak", "explosion"],
+      "steps": [
+        {"title": "Call 112 from outside", "body": "If you smell gas, go outside immediately and call 112 from there. Do not do this inside."},
+        {"title": "No open flames or switches", "body": "Do not use a lighter, match, light switch or electrical device. This can cause a spark.", "warning": "A spark can cause an explosion."},
+        {"title": "Turn off the gas valve", "body": "Close the main gas valve if it is safe to do so."},
+        {"title": "Open windows and doors", "body": "Ventilate by opening windows and doors, but only if it is safe."},
+        {"title": "Wait outside", "body": "Stay outside and wait for the fire brigade or network operator. Do not go back inside."}
+      ],
+      "sources": [
+        {"name": "Denk Vooruit (Rijksoverheid)", "url": "https://www.denkvooruit.nl"},
+        {"name": "Netbeheer Nederland", "url": "https://www.netbeheernederland.nl"}
+      ],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "house-fire",
+      "category": "home",
+      "title": "Fire in the house",
+      "summary": "Warn everyone, stay low and get outside immediately.",
+      "acute": true,
+      "keywords": ["fire", "flames", "smoke", "smoke alarm", "escape"],
+      "steps": [
+        {"title": "Call 112", "body": "Call 112 as soon as you are safely outside or from a safe room."},
+        {"title": "Warn everyone", "body": "Shout or knock to warn others. Help children and people who need help."},
+        {"title": "Stay low in smoke", "body": "Stay low to the ground, because smoke rises. Close doors behind you to slow the fire."},
+        {"title": "Get outside, do not go back", "body": "Go outside immediately by the safest route. Never use the lift and never go back inside."},
+        {"title": "Only fight small fires", "body": "Only fight the fire if it is small and you have an escape route. Otherwise: close the door and leave."}
+      ],
+      "sources": [
+        {"name": "Brandweer Nederland", "url": "https://www.brandweer.nl"}
+      ],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "flooding",
+      "category": "home",
+      "title": "Flooding",
+      "summary": "Go to a high place and follow the government's instructions.",
+      "acute": false,
+      "keywords": ["flooding", "flood", "high water", "evacuation", "dyke"],
+      "steps": [
+        {"title": "Call 112 only in immediate danger", "body": "Call 112 if lives are in danger. Otherwise follow government instructions via NL-Alert or the radio."},
+        {"title": "Go to a safe, high place", "body": "Go to the highest floor or the roof. Avoid cellars and low places."},
+        {"title": "Turn off gas, water and power", "body": "Turn off the main valves if it is safe and there is time."},
+        {"title": "Do not drive through water", "body": "Never drive or walk through flowing water; 30 cm of water can carry away a car."},
+        {"title": "Wait for help", "body": "Stay in your safe place and wait for the emergency services. Wave or use a torch to attract attention."}
+      ],
+      "sources": [{"name": "Denk Vooruit (Rijksoverheid)", "url": "https://www.denkvooruit.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "carbon-monoxide",
+      "category": "home",
+      "title": "Carbon monoxide",
+      "summary": "Go outside and call 112 if you have symptoms.",
+      "acute": true,
+      "keywords": ["carbon monoxide", "co", "poisoning", "headache", "boiler"],
+      "steps": [
+        {"title": "Call 112 if you have symptoms", "body": "If you get a headache, nausea or dizziness and suspect carbon monoxide, go outside and call 112.", "warning": "Carbon monoxide is odourless, colourless and deadly."},
+        {"title": "Ventilate", "body": "Open windows and doors, but do not waste time."},
+        {"title": "Do not switch off appliances", "body": "Leave appliances alone until the fire brigade has checked."},
+        {"title": "Go outside", "body": "Go outside with everyone and stay there until the emergency services say it is safe."}
+      ],
+      "sources": [{"name": "Brandweer Nederland", "url": "https://www.brandweer.nl"}],
+      "lastReviewed": "2026-11-14"
+    }
+  ]
+}
+

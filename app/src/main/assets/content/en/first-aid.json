@@ -1,0 +1,116 @@
+{
+  "cards": [
+    {
+      "id": "cpr-aed",
+      "category": "first-aid",
+      "title": "CPR and AED",
+      "summary": "Start chest compressions and use an AED if one is available.",
+      "acute": true,
+      "keywords": ["cpr", "resuscitation", "aed", "cardiac arrest", "unconscious", "breathing"],
+      "toolShortcut": "cpr-metronome",
+      "steps": [
+        {"title": "Call 112", "body": "Call 112 and put the phone on speaker. Ask someone to fetch an AED if one is nearby."},
+        {"title": "Check responsiveness and breathing", "body": "Gently shake the shoulders and ask if they are okay. Look for chest movement. If the person is not breathing normally, start CPR."},
+        {"title": "Start chest compressions", "body": "Place the heel of one hand on the centre of the chest, the other hand on top. Push the breastbone down 5 to 6 cm, 100 to 120 times per minute. Let the chest rise fully each time."},
+        {"title": "Give rescue breaths only if trained", "body": "After 30 compressions give 2 rescue breaths (30:2). Without training, keep doing compressions only."},
+        {"title": "Use the AED", "body": "Switch the AED on as soon as it arrives and follow the spoken instructions. Keep going until help arrives or the person breathes normally."},
+        {"title": "Do not stop without reason", "body": "Continue CPR until professional help takes over, the AED tells you to stop, or you are exhausted."}
+      ],
+      "sources": [
+        {"name": "Nederlandse Reanimatieraad (NRR)", "url": "https://www.reanimatieraad.nl"},
+        {"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}
+      ],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "choking-adult",
+      "category": "first-aid",
+      "title": "Choking (adult)",
+      "summary": "Encourage coughing, then give back blows and abdominal thrusts.",
+      "acute": true,
+      "keywords": ["choking", "choke", "airway", "heimlich", "blocked"],
+      "steps": [
+        {"title": "Call 112 if the airway stays blocked", "body": "Encourage the person to cough. If they cannot cough or breathe, call 112."},
+        {"title": "Give back blows", "body": "Bend the person forward. Give up to 5 firm blows between the shoulder blades with the heel of your hand."},
+        {"title": "Give abdominal thrusts", "body": "If that does not help, stand behind the person. Place your fist between navel and breastbone and give up to 5 strong inward and upward thrusts."},
+        {"title": "Alternate", "body": "Alternate 5 back blows and 5 abdominal thrusts until the object comes out or the person becomes unconscious."},
+        {"title": "Start CPR if unconscious", "body": "If the person becomes unconscious, call 112 (again) and start chest compressions.", "warning": "Do not blindly sweep the mouth with your fingers; this pushes the object deeper."}
+      ],
+      "sources": [
+        {"name": "Rode Kruis", "url": "https://www.rodekruis.nl"},
+        {"name": "Nederlandse Reanimatieraad (NRR)", "url": "https://www.reanimatieraad.nl"}
+      ],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "severe-bleeding",
+      "category": "first-aid",
+      "title": "Severe bleeding",
+      "summary": "Press firmly and directly on the wound.",
+      "acute": true,
+      "keywords": ["bleeding", "blood", "wound", "blood loss", "pressure bandage"],
+      "steps": [
+        {"title": "Call 112 for severe blood loss", "body": "Call 112 if the bleeding does not stop, there is a lot of blood, or the wound is large or deep."},
+        {"title": "Press directly on the wound", "body": "Press firmly with a clean cloth or your hand. Wear gloves if you have them."},
+        {"title": "Lay the person down", "body": "Have the person lie down and keep the injured part raised above the heart if possible."},
+        {"title": "Apply a pressure bandage", "body": "Place a bandage or cloth over the wound and press firmly. Secure it, but not too tightly."},
+        {"title": "Keep applying pressure", "body": "If the bandage soaks through, place a new one on top. Do not remove the old one.", "warning": "Do not remove objects stuck in the wound."}
+      ],
+      "sources": [
+        {"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}
+      ],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "burns",
+      "category": "first-aid",
+      "title": "Burns",
+      "summary": "Cool the wound for 10 minutes with lukewarm water.",
+      "acute": true,
+      "keywords": ["burn", "scald", "burnt", "hot water", "cooling"],
+      "steps": [
+        {"title": "Call 112 for serious burns", "body": "Call 112 for large burns, for children, or if the face, hands or genitals are burned."},
+        {"title": "Cool with lukewarm water", "body": "Cool the wound immediately for 10 minutes with gently running, lukewarm water. Do this only if the person is conscious."},
+        {"title": "Remove clothing and jewellery", "body": "Remove clothing and jewellery near the wound, only if they are not stuck to the skin."},
+        {"title": "Cover the wound", "body": "Cover the wound loosely with cling film or a clean cloth."},
+        {"title": "Give nothing to eat or drink", "body": "Do not apply ointment, toothpaste or ice. Prevent cooling, especially in children.", "warning": "Do not use ice or ice-cold water; this damages the skin further."}
+      ],
+      "sources": [{"name": "Brandwondenstichting", "url": "https://brandwondenstichting.nl"}, {"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "unconscious-breathing",
+      "category": "first-aid",
+      "title": "Unconscious but breathing",
+      "summary": "Place in the recovery position and keep checking.",
+      "acute": true,
+      "keywords": ["unconscious", "recovery position", "breathing", "fainting"],
+      "steps": [
+        {"title": "Call 112", "body": "Call 112 if someone is unconscious. Check whether the person is breathing."},
+        {"title": "Check breathing", "body": "Tilt the head back gently and lift the chin. Look, listen and feel for up to 10 seconds for breathing."},
+        {"title": "Put in the recovery position", "body": "If the person is breathing normally, place them in the recovery position and keep the airway clear."},
+        {"title": "Keep checking", "body": "Keep checking breathing until help arrives. If breathing is not normal, start CPR."},
+        {"title": "Keep the person warm", "body": "Cover the person and protect them from cold or heat."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "Nederlandse Reanimatieraad (NRR)", "url": "https://www.reanimatieraad.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "allergic-reaction",
+      "category": "first-aid",
+      "title": "Severe allergic reaction",
+      "summary": "Use the adrenaline pen and call 112.",
+      "acute": true,
+      "keywords": ["allergy", "allergic", "epipen", "adrenaline", "anaphylaxis", "swelling"],
+      "steps": [
+        {"title": "Call 112 for severe symptoms", "body": "Call 112 for breathing problems, swelling of the throat or tongue, or a rapidly worsening reaction."},
+        {"title": "Use the adrenaline pen", "body": "If the person has an adrenaline auto-injector (EpiPen), use it according to the instructions."},
+        {"title": "Lay the person down", "body": "Have the person lie down with legs raised, unless breathing becomes more difficult."},
+        {"title": "Stay with the person", "body": "Stay with them and follow the emergency operator's instructions. Use a second pen if needed."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "Thuisarts.nl", "url": "https://www.thuisarts.nl"}],
+      "lastReviewed": "2026-11-14"
+    }
+  ]
+}
+

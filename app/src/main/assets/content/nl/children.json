@@ -1,0 +1,77 @@
+{
+  "cards": [
+    {
+      "id": "choking-child",
+      "category": "children",
+      "title": "Verstikking (baby en kind)",
+      "summary": "Rugslagen en borststoten bij een baby, rugslagen en buikstoten bij een kind.",
+      "acute": true,
+      "keywords": ["verstikking", "baby", "kind", "stikken", "verslikken"],
+      "steps": [
+        {"title": "Bel 112 als het ernstig is", "body": "Kan het kind niet hoesten, ademen of huilen, bel dan 112. Kan het nog hoesten, moedig hoesten dan aan."},
+        {"title": "Baby (jonger dan 1 jaar): borststoten", "body": "Leg de baby met het buikje op je onderarm, het hoofd lager. Geef 5 stoten tussen de schouderbladen, daarna 5 borststoten."},
+        {"title": "Kind: rugslagen en buikstoten", "body": "Buig het kind voorover. Geef 5 slagen tussen de schouderbladen, daarna 5 buikstoten."},
+        {"title": "Wissel af", "body": "Wissel rugslagen en buikstoten (of borststoten bij een baby) af tot het voorwerp eruit komt of het kind bewusteloos raakt."},
+        {"title": "Start reanimatie bij bewusteloosheid", "body": "Raakt het kind bewusteloos, start dan met 5 beademingen en daarna compressies (15:2 bij kinderen).", "warning": "Kijk niet blind met je vingers in de mond van een kind."}
+      ],
+      "sources": [
+        {"name": "Rode Kruis", "url": "https://www.rodekruis.nl"},
+        {"name": "Nederlandse Reanimatieraad (NRR)", "url": "https://www.reanimatieraad.nl"}
+      ],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "fever-child",
+      "category": "children",
+      "title": "Koorts bij kinderen",
+      "summary": "Laat het kind drinken en rusten; geef zo nodig paracetamol.",
+      "acute": false,
+      "keywords": ["koorts", "temperatuur", "kind", "paracetamol", "ziek"],
+      "steps": [
+        {"title": "Meet de temperatuur", "body": "Meet de temperatuur via de anus (meest betrouwbaar bij kinderen jonger dan 5 jaar). Koorts is 38 graden of hoger."},
+        {"title": "Zorg voor rust en drinken", "body": "Laat het kind veel drinken en rustig aan doen. Dunne kleding helpt warmte kwijt te raken."},
+        {"title": "Geef zo nodig paracetamol", "body": "Geef paracetamol in de juiste dosering voor het gewicht. Geef nooit meer dan de maximale dagdosering."},
+        {"title": "Bel de huisarts", "body": "Bel de huisarts bij een kind jonger dan 3 maanden met koorts, bij sufheid, niet willen drinken of koorts die langer dan 3 dagen duurt."}
+      ],
+      "sources": [
+        {"name": "Thuisarts.nl", "url": "https://www.thuisarts.nl"}
+      ],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "swallowed-substance",
+      "category": "children",
+      "title": "Iets ingeslikt",
+      "summary": "Niet laten braken; bel 112 bij een knoopcelbatterij of bijtend middel.",
+      "acute": true,
+      "keywords": ["ingeslikt", "vergiftiging", "knoopcelbatterij", "schoonmaakmiddel", "medicijn"],
+      "steps": [
+        {"title": "Bel 112 bij ernstige gevallen", "body": "Bel 112 bij benauwdheid, bewusteloosheid of het inslikken van een knoopcelbatterij of bijtend middel."},
+        {"title": "Niet laten braken", "body": "Laat het slachtoffer niets eten of drinken en wek geen braken op, tenzij de meldkamer dat zegt."},
+        {"title": "Knoopcelbatterij: geef honing", "body": "Bij een ingeslikte knoopcelbatterij: geef een kind ouder dan 1 jaar direct honing (1 theelepel) als het nog kan slikken, en ga met spoed naar het ziekenhuis."},
+        {"title": "Bewaar de verpakking", "body": "Neem de verpakking of resten van het middel mee naar de huisarts of het ziekenhuis."},
+        {"title": "Bel de huisarts bij twijfel", "body": "Bel bij twijfel de huisarts of huisartsenpost en vertel wat en hoeveel er is ingeslikt.", "warning": "Knoopcelbatterijen kunnen binnen 2 uur ernstige schade veroorzaken."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "Thuisarts.nl", "url": "https://www.thuisarts.nl"}, {"name": "VeiligheidNL", "url": "https://www.veiligheid.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "fall-head-injury",
+      "category": "children",
+      "title": "Val en hoofdletsel",
+      "summary": "Houd het kind in de gaten en bel 112 bij ernstige klachten.",
+      "acute": true,
+      "keywords": ["vallen", "hoofdletsel", "hersenschudding", "bult", "kind"],
+      "steps": [
+        {"title": "Bel 112 bij ernstige klachten", "body": "Bel 112 bij bewustzijnsverlies, herhaald braken, verwardheid, hevige hoofdpijn of een aanval."},
+        {"title": "Houd het kind in de gaten", "body": "Laat het kind de eerste 24 uur niet alleen. Maak het kind s nachts één of twee keer wakker om te controleren."},
+        {"title": "Koel de bult", "body": "Koel een bult met een koud kompres, maximaal 10 minuten per keer."},
+        {"title": "Geef rust", "body": "Laat het kind rustig aan doen en niet sporten tot de klachten weg zijn."},
+        {"title": "Bij twijfel: huisarts", "body": "Bel de huisarts als het kind zieker wordt, anders reageert of blijft overgeven."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "Thuisarts.nl", "url": "https://www.thuisarts.nl"}],
+      "lastReviewed": "2026-11-14"
+    }
+  ]
+}
+

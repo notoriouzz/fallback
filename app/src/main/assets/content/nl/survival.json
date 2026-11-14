@@ -1,0 +1,92 @@
+{
+  "cards": [
+    {
+      "id": "fire-making",
+      "category": "survival",
+      "title": "Vuur maken",
+      "summary": "Verzamel droog materiaal en maak alleen vuur in een echte noodsituatie.",
+      "acute": false,
+      "keywords": ["vuur", "kampvuur", "vuur maken", "warmte", "aansteken"],
+      "steps": [
+        {"title": "Check of vuur is toegestaan", "body": "Open vuur is in Nederlandse natuurgebieden meestal verboden. Maak alleen vuur in een echte noodsituatie."},
+        {"title": "Verzamel droog materiaal", "body": "Zoek droge tondel (gras, berkenschors), dunne takjes en dikker hout."},
+        {"title": "Maak een vuurplaats", "body": "Maak de grond vrij en leg stenen rond de plek. Houd water of zand bij de hand."},
+        {"title": "Steek aan en bouw op", "body": "Steek de tondel aan en voeg geleidelijk dikkere takken toe."},
+        {"title": "Dof het vuur volledig", "body": "Dof het vuur met water of zand tot alles koud is. Laat nooit vuur onbeheerd achter."}
+      ],
+      "sources": [{"name": "Scouting Nederland", "url": "https://www.scouting.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "shelter",
+      "category": "survival",
+      "title": "Onderdak bouwen",
+      "summary": "Bouw een winddicht onderdak en isoleer van de grond.",
+      "acute": false,
+      "keywords": ["onderdak", "shelter", "beschutting", "bouwen", "overleven"],
+      "steps": [
+        {"title": "Kies een veilige plek", "body": "Kies een droge plek, uit de wind en niet in een kuil of dicht bij water."},
+        {"title": "Gebruik wat er is", "body": "Gebruik takken, bladeren en een zeil als je dat hebt. Leun takken tegen een boom of stok."},
+        {"title": "Isoleer van de grond", "body": "Leg een dikke laag bladeren of takken op de grond om warmteverlies te beperken."},
+        {"title": "Maak het winddicht", "body": "Dek het onderdak af met bladeren of een zeil en dicht de openingen."},
+        {"title": "Blijf droog", "body": "Houd jezelf en je kleding droog; nat worden versnelt onderkoeling."}
+      ],
+      "sources": [{"name": "Scouting Nederland", "url": "https://www.scouting.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "water",
+      "category": "survival",
+      "title": "Water vinden en zuiveren",
+      "summary": "Kook water altijd voordat je het drinkt.",
+      "acute": false,
+      "keywords": ["water", "drinkwater", "zuiveren", "koken", "regenwater"],
+      "steps": [
+        {"title": "Zoek stromend water", "body": "Stromend water (beekjes) is meestal schoner dan stilstaand water. Vermijd water met algen of dode dieren."},
+        {"title": "Zuiver water altijd", "body": "Drink geen ongezuiverd water. Kook water minstens 1 minuut (3 minuten op grote hoogte)."},
+        {"title": "Filter eerst", "body": "Filter troebel water door een doek of kleding voordat je het kookt."},
+        {"title": "Vang regenwater op", "body": "Regenwater is meestal drinkbaar, maar vang het schoon op."},
+        {"title": "Drink kleine hoeveelheden", "body": "Drink regelmatig kleine hoeveelheden. Wacht niet tot je dorst hebt."}
+      ],
+      "sources": [{"name": "Rode Kruis", "url": "https://www.rodekruis.nl"}, {"name": "RIVM", "url": "https://www.rivm.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "navigation",
+      "category": "survival",
+      "title": "Richting vinden zonder kompas",
+      "summary": "Gebruik de zon en de sterren om de richting te bepalen.",
+      "acute": false,
+      "keywords": ["navigatie", "kompas", "richting", "noorden", "oriëntatie"],
+      "toolShortcut": "location",
+      "steps": [
+        {"title": "Gebruik de zon", "body": "De zon komt op in het oosten en gaat onder in het westen."},
+        {"title": "Gebruik de schaduwmethode", "body": "Leg een stok rechtop en markeer het einde van de schaduw. Na 15 minuten wijst de lijn tussen de punten van west naar oost."},
+        {"title": "Gebruik de sterren", "body": "Vind de Poolster om het noorden te bepalen. De Poolster staat altijd in het noorden."},
+        {"title": "Blijf op paden", "body": "Blijf zo veel mogelijk op paden en markeer je route met stenen of takken."},
+        {"title": "Blijf op één plek bij twijfel", "body": "Weet je de weg niet, blijf dan op een opvallende plek zodat hulpdiensten je kunnen vinden."}
+      ],
+      "sources": [{"name": "Scouting Nederland", "url": "https://www.scouting.nl"}],
+      "lastReviewed": "2026-11-14"
+    },
+    {
+      "id": "signalling",
+      "category": "survival",
+      "title": "Signaleren voor redding",
+      "summary": "Maak jezelf zichtbaar met licht, geluid en grondtekens.",
+      "acute": false,
+      "keywords": ["signaal", "sos", "redding", "zichtbaar", "noodsignaal"],
+      "toolShortcut": "flashlight",
+      "steps": [
+        {"title": "Maak jezelf zichtbaar", "body": "Gebruik felle kleding, een zaklamp, spiegel of fluitje om aandacht te trekken."},
+        {"title": "Gebruik het SOS-signaal", "body": "SOS is drie kort, drie lang, drie kort. Gebruik dit met licht of geluid."},
+        {"title": "Maak grondtekens", "body": "Maak op open terrein grote tekens, bijvoorbeeld drie vuren of een grote pijl van stenen."},
+        {"title": "Blijf op een zichtbare plek", "body": "Blijf op een open, hoge plek en verplaats je niet onnodig."},
+        {"title": "Reageer op zoekers", "body": "Beantwoord signalen van reddingswerkers met hetzelfde signaal."}
+      ],
+      "sources": [{"name": "Scouting Nederland", "url": "https://www.scouting.nl"}],
+      "lastReviewed": "2026-11-14"
+    }
+  ]
+}
+

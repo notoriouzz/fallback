@@ -1,0 +1,73 @@
+{
+  "checklists": [
+    {
+      "id": "kit-home",
+      "title": "Home emergency kit",
+      "items": [
+        {"id": "water", "text": "Drinking water: 3 litres per person per day, for 3 days"},
+        {"id": "food", "text": "Non-perishable food: tins, nuts, energy bars"},
+        {"id": "radio", "text": "Battery-powered or wind-up radio"},
+        {"id": "flashlight", "text": "Torch with spare batteries"},
+        {"id": "firstaid", "text": "First-aid kit and medicines"},
+        {"id": "documents", "text": "Copies of ID and important papers"},
+        {"id": "cash", "text": "Cash and a power bank"},
+        {"id": "warm", "text": "Blankets and warm clothing"},
+        {"id": "hygiene", "text": "Toiletries and disinfectant"},
+        {"id": "whistle", "text": "Whistle to attract attention"}
+      ],
+      "sources": [{"name": "Denk Vooruit (Rijksoverheid)", "url": "https://www.denkvooruit.nl"}]
+    },
+    {
+      "id": "kit-car",
+      "title": "Car emergency kit",
+      "items": [
+        {"id": "charger", "text": "Phone charger for the car"},
+        {"id": "blanket", "text": "Blanket and warm clothing"},
+        {"id": "flashlight", "text": "Torch"},
+        {"id": "firstaid", "text": "First-aid kit"},
+        {"id": "water", "text": "Water and non-perishable snacks"},
+        {"id": "triangle", "text": "Warning triangle and safety vests"},
+        {"id": "scraper", "text": "Ice scraper and gloves"},
+        {"id": "map", "text": "Paper map"}
+      ],
+      "sources": [{"name": "Denk Vooruit (Rijksoverheid)", "url": "https://www.denkvooruit.nl"}]
+    }
+  ],
+  "infoCards": [
+    {
+      "id": "important-numbers",
+      "title": "Important numbers",
+      "summary": "The most important numbers in the Netherlands.",
+      "sections": [
+        {"title": "112 — emergency", "body": "Call 112 in life-threatening situations: fire, serious injury or a crime in progress."},
+        {"title": "0900-8844 — police", "body": "Call 0900-8844 for non-urgent police matters."},
+        {"title": "Out-of-hours GP", "body": "Look up the number of the out-of-hours GP service near you now and write it down."},
+        {"title": "144 — save an animal", "body": "Call 144 for animals in distress."}
+      ],
+      "sources": [{"name": "Rijksoverheid", "url": "https://www.rijksoverheid.nl"}]
+    },
+    {
+      "id": "nl-alert",
+      "title": "NL-Alert",
+      "summary": "What NL-Alert is and what to do when you receive one.",
+      "sections": [
+        {"title": "What is NL-Alert?", "body": "NL-Alert is an emergency message from the government that you receive on your phone during an emergency, such as a large fire or flood."},
+        {"title": "What to do when you get an NL-Alert", "body": "Read the message, follow the instructions and warn people around you."},
+        {"title": "Test message", "body": "The government tests NL-Alert twice a year, on the first Monday of June and December at 12:00."}
+      ],
+      "sources": [{"name": "Rijksoverheid", "url": "https://www.rijksoverheid.nl"}]
+    },
+    {
+      "id": "siren",
+      "title": "The siren",
+      "summary": "When the siren sounds and what to do.",
+      "sections": [
+        {"title": "When does the siren sound?", "body": "The siren sounds every first Monday of the month at 12:00 as a test."},
+        {"title": "What to do during a real siren", "body": "Go indoors, close windows and doors, and turn on the radio or TV or check the government's website."},
+        {"title": "Not a test, but real?", "body": "If the siren sounds at another time, there may be real danger. Follow the government's instructions."}
+      ],
+      "sources": [{"name": "Rijksoverheid", "url": "https://www.rijksoverheid.nl"}]
+    }
+  ]
+}
+
