@@ -100,6 +100,10 @@ Download the new version and install it over the old one. Your checklists, numbe
 - Location is only used on the **My location** screen, and only after you allow it.
 - Your own numbers and family plan stay on your phone and are left out of Android backups. Sharing only happens when you tap **Share as image**.
 
+## How Fallback was built
+
+Fallback was built with the help of an AI coding assistant (Claude). I designed the app, reviewed the code, tested every screen on my own phone, and checked all medical content against the official sources listed on each card. The review status of the content is in [docs/CONTENT_REVIEW.md](docs/CONTENT_REVIEW.md).
+
 ## Support and contributing
 
 Enjoying the app? You can buy me a coffee on [Ko-fi](https://ko-fi.com/tartaruzz). Something not working, or a card that could be better? Open an issue in this repository. Want to help build it? Read [CONTRIBUTING.md](CONTRIBUTING.md).

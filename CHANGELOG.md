@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.2.1 — 2026-12-19
+
+Maintenance release, ready for F-Droid. No changes in the app itself.
+
+### Changed
+- Release builds no longer include the encrypted dependency-info block in the APK signature, which F-Droid and similar stores reject.
+- CI uses the runner's Android SDK, runs lint, and `gradlew` is executable again.
+- README: a note on how Fallback was built.
+
 ## v1.2.0 — 2026-12-19
 
 Fallback is now an offline all-in-one helper: emergencies stay one tap away, and

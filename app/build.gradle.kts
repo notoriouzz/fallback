@@ -15,7 +15,7 @@ if (keystorePropertiesFile.exists()) {
     keystorePropertiesFile.inputStream().use { keystoreProperties.load(it) }
 }
 
-val appVersionName = "1.2.0"
+val appVersionName = "1.2.1"
 
 android {
     namespace = "io.github.notoriouzz.fallback"
@@ -27,7 +27,7 @@ android {
         applicationId = "io.github.notoriouzz.fallback"
         minSdk = 26
         targetSdk = 37
-        versionCode = 3
+        versionCode = 4
         versionName = appVersionName
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"

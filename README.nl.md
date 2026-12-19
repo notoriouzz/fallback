@@ -100,6 +100,10 @@ Download de nieuwe versie en installeer hem over de oude. Je checklists, nummers
 - Je locatie wordt alleen gebruikt op het scherm **Mijn locatie**, en pas als je dat toestaat.
 - Je eigen nummers en noodplan blijven op je telefoon en zitten niet in Android-back-ups. Delen gebeurt alleen als je op **Delen als afbeelding** tikt.
 
+## Hoe Fallback gemaakt is
+
+Fallback is gebouwd met hulp van een AI-codeerassistent (Claude). Ik heb de app ontworpen, de code nagekeken, elk scherm op mijn eigen telefoon getest en alle medische inhoud gecontroleerd met de officiële bronnen die op elke kaart staan. Hoe ver het nakijken van de inhoud is, staat in [docs/CONTENT_REVIEW.md](docs/CONTENT_REVIEW.md).
+
 ## Steunen en meebouwen
 
 Vind je de app handig? Trakteer me op een koffie via [Ko-fi](https://ko-fi.com/tartaruzz). Werkt er iets niet, of kan een kaart beter? Open een issue in deze repository. Wil je meebouwen? Lees [CONTRIBUTING.nl.md](CONTRIBUTING.nl.md).

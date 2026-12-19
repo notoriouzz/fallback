@@ -1,0 +1,4 @@
+v1.2.1: onderhoudsversie, klaar voor F-Droid.
+- Release-APK zonder het dependency-info-blok in de ondertekening, zodat app-winkels zoals F-Droid hem kunnen controleren
+- Automatische bouwcontroles (CI) gerepareerd
+- README: hoe Fallback gemaakt is

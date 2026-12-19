@@ -1,0 +1,4 @@
+v1.2.1: maintenance release, ready for F-Droid.
+- Release APK without the dependency-info signing block, so app stores like F-Droid can verify it
+- Automatic build checks (CI) fixed
+- README: how Fallback was built
