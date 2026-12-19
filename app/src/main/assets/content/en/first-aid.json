@@ -68,6 +68,7 @@
       "summary": "Cool the wound for 10 minutes with lukewarm water.",
       "acute": true,
       "keywords": ["burn", "scald", "burnt", "hot water", "cooling"],
+      "toolShortcut": "burn-timer",
       "steps": [
         {"title": "Call 112 for serious burns", "body": "Call 112 for large burns, for children, or if the face, hands or genitals are burned."},
         {"title": "Cool with lukewarm water", "body": "Cool the wound immediately for 10 minutes with gently running, lukewarm water. Do this only if the person is conscious."},

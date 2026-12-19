@@ -14,11 +14,12 @@ class ContentRepository(private val context: Context) {
     private val json = Json { ignoreUnknownKeys = true }
 
     private val categoryIds = listOf(
-        "first-aid", "children", "home", "outdoors", "survival", "disasters"
+        "first-aid", "children", "home", "outdoors", "survival", "disasters", "natural"
     )
 
     private val cardsCache = mutableMapOf<String, Map<String, List<Card>>>()
     private val preparednessCache = mutableMapOf<String, PreparednessFile>()
+    private val triageCache = mutableMapOf<String, List<TriageQuestion>>()
 
     /** Resolves the language chosen in-app (AppCompat per-app locale), then the device language. */
     private fun currentLocale(): String {
@@ -61,6 +62,10 @@ class ContentRepository(private val context: Context) {
 
     fun infoCard(infoId: String): InfoCard? =
         preparednessForLocale(currentLocale()).infoCards.firstOrNull { it.id == infoId }
+
+    fun triage(): List<TriageQuestion> = triageCache.getOrPut(currentLocale()) {
+        json.decodeFromString<TriageFile>(readAsset("content/${currentLocale()}/triage.json")).questions
+    }
 
     fun search(query: String): List<Card> = Search.search(query, allCards)
 }

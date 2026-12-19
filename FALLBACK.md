@@ -28,7 +28,7 @@ These rules override everything else in this file. If a task seems to require br
 4. **Permissions allowed:** only `ACCESS_FINE_LOCATION` and `ACCESS_COARSE_LOCATION`, requested at runtime **only when the user opens My location**. Plus `VIBRATE` and `WAKE_LOCK` if needed (normal, install-time permissions). Nothing else.
 5. **112 button uses** **`Intent.ACTION_DIAL`** **with** **`tel:112`.** It opens the dialer with 112 filled in. Never `ACTION_CALL`, never the `CALL_PHONE` permission.
 6. **Flashlight uses** **`CameraManager.setTorchMode()`.** This needs no `CAMERA` permission. Do not add it.
-7. **No personal data.** There is no emergency passport and no user profile. The only thing stored is checklist state (DataStore).
+7. **No personal data leaves the device.** There is no emergency passport and no user profile. Stored on-device (DataStore): checklist state, settings, and — since v1.2, by owner decision — the user's own numbers and family emergency plan, which are excluded from cloud backup.
 8. **Minimal dependencies.** Only AndroidX/Jetpack and Kotlin libraries (Apache-2.0). Every new dependency needs a one-line justification in the Decisions log.
 
 ### 2.2 Medical and safety content
@@ -502,6 +502,11 @@ On Windows use `gradlew.bat` instead of `./gradlew`.
 | 2026-11-14 | androidx.appcompat (AppCompatActivity) | Per-app language + night mode for the Settings screen; the standard Google-recommended approach for both. |
 | 2026-11-14 | Theme (System/Light/Dark) and Language (System/NL/EN) in Settings | Owner's request for v1.1.0. Theme persisted in DataStore; language persisted via AppCompat per-app locale. |
 | 2026-11-14 | New "disasters" category + 15 new cards | Owner's request to expand offline usefulness; all content paraphrased from official sources only. |
+| 2026-12-19 | v1.2: all-in-one helper, bottom nav (Start/Health/Tools/More) | Owner's request: useful every day, still instant in an emergency. Spec: docs/superpowers/specs/2026-12-19-v1.2-all-in-one-design.md. |
+| 2026-12-19 | "natural" category with A/B/C evidence grades | Owner asked for natural alternatives; kept evidence-based with red flags, never framed as replacing medicine. |
+| 2026-12-19 | User's own numbers + family plan stored on device | Owner decision; excluded from backup via data_extraction_rules.xml / backup_rules.xml. |
+| 2026-12-19 | Sensors (rotation vector, accelerometer) for compass/level | No permission needed. |
+| 2026-12-19 | Project skills (ui-ux-pro-max, chrisbanes compose-*) and agents in .claude/ | Owner's request; reviewed before install, no network code. |
 
 **Githubdecisions**
 
@@ -531,3 +536,9 @@ On Windows use `gradlew.bat` instead of `./gradlew`.
 - \[x\] New Disasters category + 15 new cards (NL + EN) with sources.
 - \[x\] Samsung startup fix: stale `nl.tartaruzz.fallback` install removed; app verified on device.
 - \[x\] Signed release APK and GitHub release published.
+
+### v1.2.0 (2026-12-19)
+
+- \[x\] Bottom nav, new home, triage, natural & self-care (16 cards), 6 new tools, my numbers, family plan.
+- \[x\] Dark-mode fix, section accent colors.
+- \[x\] Unit tests pass; device test on S22+.

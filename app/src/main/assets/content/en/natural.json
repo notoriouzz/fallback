@@ -1,0 +1,723 @@
+{
+  "cards": [
+    {
+      "id": "nat-headache",
+      "category": "natural",
+      "title": "Headache: self-care",
+      "summary": "Sleep, water, less tension and caffeine; and when to get help.",
+      "acute": false,
+      "keywords": [
+        "headache",
+        "migraine",
+        "tension headache"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "When to call the GP or 112",
+          "body": "Call the GP or out-of-hours service at once for a sudden, worst-ever headache, stiff painful neck, small red spots, repeated vomiting, fever with feeling very ill, stroke signs, speech or vision problems. Call 112 if unconscious or severely confused."
+        },
+        {
+          "title": "Sleep, food and water (A)",
+          "body": "Sleep enough, eat regularly and drink enough water. Limit caffeine (coffee, tea, cola, energy drinks): both a lot and suddenly stopping can trigger headaches."
+        },
+        {
+          "title": "Relax neck and shoulders, move (A)",
+          "body": "Drop your shoulders, stretch your neck gently and stay active, for example with walking. Reduce stress where you can. Get your eyes checked if vision is blurry."
+        },
+        {
+          "title": "Peppermint oil on the temples (C)",
+          "body": "Limited evidence that diluted peppermint oil on the skin may ease tension headache. The evidence is thin.",
+          "warning": "Not on or near the face of babies and small children. Keep out of eyes. Stop if skin gets irritated."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Thuisarts.nl (NHG)",
+          "url": "https://www.thuisarts.nl/hoofdpijn/ik-heb-hoofdpijn"
+        },
+        {
+          "name": "NCCIH (NIH)",
+          "url": "https://www.nccih.nih.gov/health/peppermint-oil"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-cold",
+      "category": "natural",
+      "title": "Common cold and blocked nose",
+      "summary": "Rest, fluids, steam and saltwater for the nose.",
+      "acute": false,
+      "keywords": [
+        "cold",
+        "blocked nose",
+        "runny nose",
+        "steam",
+        "congestion"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "When to call the GP or 112",
+          "body": "Call the GP for fever over 3 days, symptoms getting worse, breathlessness or chest pain, or no improvement after 10 days. Take extra care with a chronic illness or weak immunity. Call 112 for severe breathing difficulty."
+        },
+        {
+          "title": "Rest and plenty of fluids (A)",
+          "body": "Rest and drink enough so you do not get dehydrated. Eat healthy food. A cold usually lasts a few days to a week and clears by itself."
+        },
+        {
+          "title": "Saltwater for the nose (A)",
+          "body": "Saltwater drops or spray, sold without prescription, can keep the nose clearer and the throat less dry."
+        },
+        {
+          "title": "Steam from a hot shower (B)",
+          "body": "Sit in the bathroom with the hot shower running and breathe in the steam. This eases a blocked nose for a while.",
+          "warning": "Never let children inhale steam over a bowl of hot water: scalding risk."
+        }
+      ],
+      "sources": [
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/common-cold/"
+        },
+        {
+          "name": "Thuisarts.nl (NHG)",
+          "url": "https://www.thuisarts.nl/hoesten/ik-hoest"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-cough",
+      "category": "natural",
+      "title": "Cough: honey and fluids",
+      "summary": "Honey, plenty of fluids and clean air; when to get help.",
+      "acute": false,
+      "keywords": [
+        "cough",
+        "honey",
+        "dry cough",
+        "phlegm"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "When to call the GP or 112",
+          "body": "Call at once for fast or hard breathing at rest, wheezing, confusion, rapidly getting worse or coughing up blood. Call the same day if fever returns. Call 112 for severe breathing difficulty."
+        },
+        {
+          "title": "Honey (A)",
+          "body": "Let a spoonful of honey melt in your mouth, or stir it into tea, also before bed. It can ease the urge to cough.",
+          "warning": "Never give honey to babies under 1 year."
+        },
+        {
+          "title": "Fluids and clean air (A)",
+          "body": "Drink often, water or tea. Ventilate and do not let anyone smoke indoors. Do not clear your throat: it irritates more. A sweet or chewing gum makes saliva and calms the urge."
+        },
+        {
+          "title": "Warm lemon and honey (B)",
+          "body": "Squeeze half a lemon into hot water with 1 to 2 teaspoons of honey and drink it warm. Evidence is limited.",
+          "warning": "No hot drinks for small children."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Thuisarts.nl (NHG)",
+          "url": "https://www.thuisarts.nl/hoesten/ik-hoest"
+        },
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/cough/"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-sore-throat",
+      "category": "natural",
+      "title": "Sore throat: self-care",
+      "summary": "Cold water, lozenges, rest your voice; when to get help.",
+      "acute": false,
+      "keywords": [
+        "sore throat",
+        "throat pain",
+        "swallowing"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "When to call the GP or 112",
+          "body": "Call at once for breathlessness, wheezing, not being able to drink or swallow at all, drooling, not being able to open your mouth normally, getting steadily sicker or weak immunity. Call 112 for severe breathing difficulty."
+        },
+        {
+          "title": "Drink cold water (A)",
+          "body": "Drinking cold water regularly can ease the pain."
+        },
+        {
+          "title": "Suck on a sweet (A)",
+          "body": "An ordinary sweet or lozenge is enough; special throat tablets are not needed.",
+          "warning": "Lozenges with an NSAID can cause side effects."
+        },
+        {
+          "title": "Rest and spare your voice (A)",
+          "body": "Talk as little as possible, but speak normally rather than whispering. Rest if you have a fever. Do not smoke. A sore throat usually clears in about 10 days."
+        },
+        {
+          "title": "Gargle with salt water (B)",
+          "body": "Gargle with lukewarm salt water for relief. The NHS lists this as a common tip for colds.",
+          "warning": "Not for children."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Thuisarts.nl (NHG)",
+          "url": "https://www.thuisarts.nl/keelpijn/ik-heb-keelpijn"
+        },
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/common-cold/"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-fever",
+      "category": "natural",
+      "title": "Fever in adults",
+      "summary": "Rest, plenty of fluids and light clothing; when to get help.",
+      "acute": false,
+      "keywords": [
+        "fever",
+        "temperature",
+        "chills",
+        "high temperature"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "When to call the GP or 112",
+          "body": "Call the same day if you feel very ill, drink less than half the usual, pass urine fewer than 2 times a day, the fever returns, or you have a chronic condition. Call at once (112 or out-of-hours) for fever with breathlessness or barely responding."
+        },
+        {
+          "title": "Drink plenty (A)",
+          "body": "Drink at least 2 litres a day, more if you sweat. Keep water within reach and sip regularly."
+        },
+        {
+          "title": "Rest and light clothing (A)",
+          "body": "Rest more than usual; you do not have to stay in bed. Wear light clothes and avoid heavy blankets so heat can escape."
+        },
+        {
+          "title": "Cool cloth (A)",
+          "body": "A lukewarm or damp cloth can feel nice but does not lower the fever. You do not need medicine to bring a fever down.",
+          "warning": "Fever is usually not dangerous, even when high."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Thuisarts.nl (NHG)",
+          "url": "https://www.thuisarts.nl/koorts/ik-heb-koorts"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-nausea",
+      "category": "natural",
+      "title": "Nausea",
+      "summary": "Fresh air, sipping, small meals; ginger or peppermint.",
+      "acute": false,
+      "keywords": [
+        "nausea",
+        "feeling sick",
+        "vomiting",
+        "ginger",
+        "motion sickness"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "When to call the GP or 112",
+          "body": "Call 112 for sudden nausea with tight chest pain, breathlessness or pain spreading to arm, back, neck or jaw. Call the GP if you still feel sick after a few days, it keeps coming back or you cannot keep fluids down."
+        },
+        {
+          "title": "Fresh air and distraction (A)",
+          "body": "Go outside or open a window and distract yourself with music or a film. Sip cold water regularly."
+        },
+        {
+          "title": "Small meals (A)",
+          "body": "Eat smaller, more frequent portions. Avoid strong smells, hot, fried or greasy food and eating quickly. Do not lie down straight after eating."
+        },
+        {
+          "title": "Ginger or peppermint tea (B)",
+          "body": "Ginger tea or biscuits, or peppermint tea may help. Research is mainly positive for pregnancy nausea; for motion sickness mostly not.",
+          "warning": "Ginger: check with a provider if you take medicines such as blood thinners, or have stomach problems."
+        }
+      ],
+      "sources": [
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/feeling-sick-nausea/"
+        },
+        {
+          "name": "NCCIH (NIH)",
+          "url": "https://www.nccih.nih.gov/health/ginger"
+        },
+        {
+          "name": "NCCIH (NIH)",
+          "url": "https://www.nccih.nih.gov/health/peppermint-oil"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-diarrhea",
+      "category": "natural",
+      "title": "Diarrhoea",
+      "summary": "Drink plenty, eat when hungry, wash hands.",
+      "acute": false,
+      "keywords": [
+        "diarrhoea",
+        "diarrhea",
+        "stomach flu",
+        "loose stools",
+        "dehydration"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "When to call the GP or 112",
+          "body": "Call at once if confused, drowsy or faint. Call the same day for no urine in 12 hours, 6+ watery stools a day for 3 days (70+: after 1 day), repeated vomiting, blood in stool or constant severe belly pain."
+        },
+        {
+          "title": "Drink plenty (A)",
+          "body": "Drink 2 to 3 litres a day, more with fever. Avoid milk and sugary drinks such as apple juice and soft drinks."
+        },
+        {
+          "title": "Oral rehydration solution (A)",
+          "body": "ORS from a pharmacy or drugstore helps prevent dehydration."
+        },
+        {
+          "title": "Eat when hungry (A)",
+          "body": "Eat when you feel hungry, starting with small portions. No special diet is needed."
+        },
+        {
+          "title": "Hand hygiene (A)",
+          "body": "Wash hands with soap after the toilet and before eating or cooking. Dry them on a clean towel.",
+          "warning": "On water tablets, diabetes drugs, NSAIDs or blood thinners? Call the GP."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Thuisarts.nl (NHG)",
+          "url": "https://www.thuisarts.nl/diarree/ik-heb-diarree"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-constipation",
+      "category": "natural",
+      "title": "Constipation",
+      "summary": "Fibre, fluids, movement and a toilet routine.",
+      "acute": false,
+      "keywords": [
+        "constipation",
+        "hard stools",
+        "fibre",
+        "bowel"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "When to see the GP or call 112",
+          "body": "See the GP for blood in stool, tummy pain, unexplained weight loss, sudden change in bowel habit, frequent bloating, constipation that persists or a medicine (such as an opioid) as the cause. Call 112 for severe belly pain with vomiting."
+        },
+        {
+          "title": "More fibre (A)",
+          "body": "Eat more fruit, vegetables and wholegrain, building up slowly. Bran, oats or linseed can help, as can apples, apricots, grapes and berries."
+        },
+        {
+          "title": "Fluids and movement (A)",
+          "body": "Drink plenty of water and avoid alcohol. A daily walk helps the bowels get going."
+        },
+        {
+          "title": "Toilet routine (B)",
+          "body": "Go at a regular time, allow enough time and do not ignore the urge. A low stool under your feet with knees above hips can help.",
+          "warning": "Never stop prescribed medicine on your own."
+        }
+      ],
+      "sources": [
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/constipation/"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-heartburn",
+      "category": "natural",
+      "title": "Heartburn",
+      "summary": "Smaller meals, raised bed head, avoid triggers.",
+      "acute": false,
+      "keywords": [
+        "heartburn",
+        "acid reflux",
+        "indigestion",
+        "reflux"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "When to call the GP or 112",
+          "body": "Call at once for black sticky stools, vomiting blood or non-stop vomiting, unbearable pain, almost fainting or severe belly pain with fever. Call 112 for chest pain that may not be from the stomach.",
+          "warning": "Chest pain can feel like stomach trouble."
+        },
+        {
+          "title": "Smaller meals (A)",
+          "body": "Eat smaller portions spread across the day. Do not eat within 3 to 4 hours of bedtime."
+        },
+        {
+          "title": "Raise the head of the bed (A)",
+          "body": "Raise the head end of the bed 10 to 20 cm, or add a pillow under head, neck and shoulders. Avoid tight clothing around the waist."
+        },
+        {
+          "title": "Avoid triggers (A)",
+          "body": "Cut back on alcohol, fizzy drinks, fatty or spicy food, chocolate, mint, onion and citrus. Stop smoking. Change one thing at a time and try this for 3 weeks.",
+          "warning": "Avoid NSAIDs such as ibuprofen. Iberogast is not proven."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Thuisarts.nl (NHG)",
+          "url": "https://www.thuisarts.nl/brandend-maagzuur"
+        },
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-sleep",
+      "category": "natural",
+      "title": "Sleeping badly",
+      "summary": "Sleep habits, relaxation and breathing.",
+      "acute": false,
+      "keywords": [
+        "sleep",
+        "insomnia",
+        "cannot sleep",
+        "valerian"
+      ],
+      "toolShortcut": "breathing",
+      "steps": [
+        {
+          "title": "When to see the GP",
+          "body": "See the GP if better habits do not help, you have slept badly for months, or it affects daily life. If you have thoughts of suicide: call 113 or 112."
+        },
+        {
+          "title": "Fixed times (A)",
+          "body": "Go to bed when sleepy and get up at the same time daily. After a poor night, do not sleep in. Avoid daytime naps."
+        },
+        {
+          "title": "Evening routine (A)",
+          "body": "Relax for at least an hour before bed, for example with a bath or book. Keep the bedroom dark and quiet. No TV or phone right before bed."
+        },
+        {
+          "title": "Caffeine, alcohol and food (A)",
+          "body": "No smoking, alcohol, tea or coffee in the 6 hours before bed. No large late meal. Exercise by day, but not within 4 hours of bedtime."
+        },
+        {
+          "title": "Valerian (C)",
+          "body": "Evidence for valerian in insomnia is mixed. A guideline advises against it for chronic insomnia.",
+          "warning": "Do not combine with alcohol or sedatives. Not in pregnancy or breastfeeding."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Thuisarts.nl (NHG)",
+          "url": "https://www.thuisarts.nl/slecht-slapen"
+        },
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/insomnia/"
+        },
+        {
+          "name": "NCCIH (NIH)",
+          "url": "https://www.nccih.nih.gov/health/valerian"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-stress",
+      "category": "natural",
+      "title": "Stress and restlessness",
+      "summary": "Breathing, movement and contact; when to seek help.",
+      "acute": false,
+      "keywords": [
+        "stress",
+        "anxiety",
+        "restless",
+        "breathing",
+        "calm",
+        "panic"
+      ],
+      "toolShortcut": "breathing",
+      "steps": [
+        {
+          "title": "When to seek help",
+          "body": "Talk to the GP if stress lasts long, you cannot function or you stay low or anxious. If you have thoughts of suicide: call 113 (24/7) or 112. For chest pain or breathlessness: call 112."
+        },
+        {
+          "title": "Slow belly breathing (B)",
+          "body": "Sit or lie comfortably. Breathe in gently through the nose, deep into the belly, and out through the mouth. Count to 5 if you like. Repeat for at least 5 minutes. Use the breathing tool."
+        },
+        {
+          "title": "Move (B)",
+          "body": "Exercise can lower emotional intensity and help clear thinking. A walk is enough."
+        },
+        {
+          "title": "Talk and take time for yourself (B)",
+          "body": "Talk to friends or family. Focus on what you can change and plan regular rest moments.",
+          "warning": "Smoking, heavy drinking and lots of caffeine help briefly but make things worse over time."
+        }
+      ],
+      "sources": [
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/"
+        },
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/stress-anxiety-depression/reduce-stress/"
+        },
+        {
+          "name": "Thuisarts.nl (NHG)",
+          "url": "https://www.thuisarts.nl/stress"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-muscle",
+      "category": "natural",
+      "title": "Muscle pain and stiffness",
+      "summary": "Protect and cool first, then keep gently moving.",
+      "acute": false,
+      "keywords": [
+        "muscle pain",
+        "sore muscles",
+        "stiffness",
+        "strain",
+        "pulled muscle"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "When to get help or call 112",
+          "body": "See the GP if pain or swelling grows, you cannot bear weight, it is very stiff or you have a fever. Go to A&E or call 112 for a crack heard, deformity, numbness or tingling, or blue or cold skin."
+        },
+        {
+          "title": "Protect, rest and cool (A)",
+          "body": "For the first 2 to 3 days use a cold pack wrapped in a towel for up to 20 minutes every 2 to 3 hours. Bandage lightly and elevate."
+        },
+        {
+          "title": "Avoid heat early on (A)",
+          "body": "No heat, alcohol or massage in the first days; this can increase swelling."
+        },
+        {
+          "title": "Keep gently moving (A)",
+          "body": "As soon as pain allows, move the area gently so it does not stiffen. Most strains improve within 2 weeks. Avoid strenuous exercise for some weeks."
+        }
+      ],
+      "sources": [
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-period-pain",
+      "category": "natural",
+      "title": "Period pain",
+      "summary": "Heat, movement and massage.",
+      "acute": false,
+      "keywords": [
+        "period pain",
+        "menstrual cramps",
+        "cramps",
+        "period",
+        "menstruation"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "When to see the GP",
+          "body": "Book an appointment for periods that become more painful, heavier or irregular, pain during sex, peeing or pooing, bleeding between periods or a swollen tummy. Get urgent help for severe pain not helped by self-care, or if you could be pregnant."
+        },
+        {
+          "title": "Heat on the tummy (A)",
+          "body": "Use a hot water bottle or heat pad wrapped in a towel on the tummy, or take a warm bath or shower."
+        },
+        {
+          "title": "Movement (B)",
+          "body": "Gentle exercise such as yoga, walking, swimming or cycling can reduce pain."
+        },
+        {
+          "title": "Massage and lifestyle (B)",
+          "body": "Massage tummy and lower back. Cutting down alcohol and quitting smoking may help."
+        },
+        {
+          "title": "Ginger (C)",
+          "body": "Ginger supplements may reduce the severity of cramps, but the research is weak.",
+          "warning": "Check with a provider if you take medicines such as blood thinners, and in pregnancy."
+        }
+      ],
+      "sources": [
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/period-pain/"
+        },
+        {
+          "name": "NCCIH (NIH)",
+          "url": "https://www.nccih.nih.gov/health/ginger"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-insect-bite",
+      "category": "natural",
+      "title": "Insect bite or sting",
+      "summary": "Remove the stinger, cool and do not scratch.",
+      "acute": false,
+      "keywords": [
+        "insect bite",
+        "wasp",
+        "bee sting",
+        "mosquito",
+        "tick",
+        "sting"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "When to call 112 or the GP",
+          "body": "Call 112 for swelling of lips, mouth, throat or tongue, trouble breathing or swallowing, blue skin, confusion or fainting. See a doctor urgently for stings in mouth or throat, many stings, past severe allergy, tick bite with fever or bullseye rash, or a baby under 1."
+        },
+        {
+          "title": "Remove stinger or tick (A)",
+          "body": "Scrape a stinger off sideways with a fingernail or bank card, not tweezers. Grip a tick with fine tweezers close to the skin and pull straight up."
+        },
+        {
+          "title": "Clean and cool (A)",
+          "body": "Wash with soap and water. If swollen, apply a cold wet cloth, or ice wrapped in cloth, for up to 20 minutes. Keep the area raised."
+        },
+        {
+          "title": "Do not scratch (A)",
+          "body": "Scratching can cause infection. If red, hot, painful or oozing pus, see the GP or pharmacist."
+        }
+      ],
+      "sources": [
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/insect-bites-and-stings/"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-sunburn",
+      "category": "natural",
+      "title": "Mild sunburn",
+      "summary": "Get out of the sun, cool, drink, moisturise.",
+      "acute": false,
+      "keywords": [
+        "sunburn",
+        "sun",
+        "red skin",
+        "burnt by sun"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "When to get help or call 112",
+          "body": "See a doctor for blisters or swelling, very high temperature or chills, feeling very tired, dizzy or sick, headache or muscle cramps, or if a baby or child is burnt. This may be heatstroke. Call 112 for confusion or loss of consciousness."
+        },
+        {
+          "title": "Get out of the sun and cool (A)",
+          "body": "Get out of the sun at once. Cool the skin with a cool shower, bath or damp towel. Do not let young children get too cold."
+        },
+        {
+          "title": "Drink and moisturise (A)",
+          "body": "Drink plenty of water and avoid alcohol. Apply aftersun or an unperfumed moisturiser."
+        },
+        {
+          "title": "Protect the skin (A)",
+          "body": "Keep burnt skin covered from direct sun until it has healed.",
+          "warning": "No petroleum jelly or ice, do not pop blisters, scratch or peel skin."
+        }
+      ],
+      "sources": [
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/sunburn/"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-minor-burn",
+      "category": "natural",
+      "title": "Minor burn or graze",
+      "summary": "Cool, clean and cover.",
+      "acute": false,
+      "keywords": [
+        "burn",
+        "graze",
+        "scrape",
+        "cut",
+        "wound",
+        "scald"
+      ],
+      "toolShortcut": "burn-timer",
+      "steps": [
+        {
+          "title": "When to call 112 or the GP",
+          "body": "Call 112 or go to A&E for a large or deep burn, burn on face or genitals, caused by chemicals or electricity, or a wound that keeps bleeding or has dirt in it. See the GP for infection, a bite, fever or a wound over about 5 cm."
+        },
+        {
+          "title": "Cool a burn (A)",
+          "body": "Cool for 10 minutes under lukewarm running water (see the Burns first-aid card). Remove nearby clothing and jewellery unless stuck. Cover loosely with cling film.",
+          "warning": "No ice, cream, oil or butter. Do not burst blisters."
+        },
+        {
+          "title": "Clean a graze (A)",
+          "body": "Stop bleeding. Rinse with water, pat dry and wash the skin around the wound with soap, wiping away from it."
+        },
+        {
+          "title": "Cover and keep clean (A)",
+          "body": "Cover with a plaster or dressing. Keep it clean and dry and change as needed. It can come off after a few days.",
+          "warning": "Do not remove objects stuck in the wound."
+        }
+      ],
+      "sources": [
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/burns-and-scalds/"
+        },
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/cuts-and-grazes/"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    }
+  ]
+}

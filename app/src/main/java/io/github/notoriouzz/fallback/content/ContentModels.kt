@@ -62,3 +62,15 @@ data class PreparednessFile(
     val checklists: List<Checklist> = emptyList(),
     val infoCards: List<InfoCard> = emptyList()
 )
+
+/** One yes/no triage question that leads to an existing (sourced) card. */
+@Serializable
+data class TriageQuestion(
+    val question: String,
+    val cardId: String
+)
+
+@Serializable
+data class TriageFile(
+    val questions: List<TriageQuestion>
+)

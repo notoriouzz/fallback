@@ -21,3 +21,7 @@ keystore.properties
 *.log
 *.pid
 _run_build.cmd
+
+# Local IDE and Claude Code tooling (third-party skills stay out of the repo)
+/.idea/
+/.claude/skills/

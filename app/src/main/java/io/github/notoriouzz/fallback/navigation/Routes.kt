@@ -40,3 +40,30 @@ data class ChecklistRoute(val checklistId: String)
 
 @Serializable
 data class InfoCardRoute(val infoId: String)
+
+@Serializable
+data object TriageRoute
+
+@Serializable
+data object BreathingRoute
+
+@Serializable
+data object CompassRoute
+
+@Serializable
+data object LevelRoute
+
+@Serializable
+data object BurnTimerRoute
+
+@Serializable
+data object SosSoundRoute
+
+@Serializable
+data object SuppliesRoute
+
+@Serializable
+data object NumbersRoute
+
+@Serializable
+data object PlanRoute

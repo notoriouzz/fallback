@@ -68,6 +68,7 @@
       "summary": "Koel de wond 10 minuten met lauw water.",
       "acute": true,
       "keywords": ["brandwond", "verbrand", "verbranding", "heet water", "koelen"],
+      "toolShortcut": "burn-timer",
       "steps": [
         {"title": "Bel 112 bij ernstige brandwonden", "body": "Bel 112 bij grote brandwonden, bij kinderen, of als het gezicht, de handen of geslachtsdelen zijn verbrand."},
         {"title": "Koel met lauw water", "body": "Koel de wond direct 10 minuten met zacht stromend, lauw water. Doe dit alleen als de persoon bij bewustzijn is."},

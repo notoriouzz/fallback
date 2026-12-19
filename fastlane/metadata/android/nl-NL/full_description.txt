@@ -1,0 +1,30 @@
+<p><b>Fallback</b> is je offline alles-in-één hulpmiddel: direct hulp bij nood, handige tools en zelfzorg voor elke dag. De app heeft <b>geen internettoegang</b>, dus hij werkt overal en kan niets versturen.</p>
+
+<p><b>Eerst de nood</b></p>
+<ul>
+<li>Vier grote tegels: Reanimeren, Verslikking, Ernstige bloeding, Bewusteloos</li>
+<li>"Wat is er aan de hand?": ja/nee-vragen die de juiste kaart openen, met altijd "Twijfel? Bel 112"</li>
+<li>Stap-voor-stap-kaarten voor EHBO, kinderen, thuis, buiten, overleven en rampen, met wanneer je 112 belt altijd bovenaan</li>
+<li>Een 112-knop op elk scherm die de telefoon opent (belt nooit zelf)</li>
+</ul>
+
+<p><b>Gezondheid &amp; natuurlijk</b></p>
+<ul>
+<li>16 zelfzorgkaarten voor dagelijkse klachten, ook zonder medicijnen</li>
+<li>Een A/B/C-bewijsbadge per middel, en wanneer naar de dokter staat altijd voorop</li>
+<li>Adem-coach (box 4-4-4-4 en 4-7-8) met trilling</li>
+</ul>
+
+<p><b>Tools</b></p>
+<ul>
+<li>GPS-locatie om voor te lezen aan de meldkamer</li>
+<li>Reanimatie-metronoom, zaklamp en morse-SOS, hard SOS-geluid en sirene</li>
+<li>Kompas, waterpas, koeltimer voor brandwonden en voorraad-rekenhulp</li>
+</ul>
+
+<p><b>Voorbereid</b></p>
+<ul>
+<li>Noodpakket-checklists, je eigen nummers en een noodplan voor je gezin dat je als afbeelding kunt delen</li>
+</ul>
+
+<p>Nederlands en Engels. Elke medische kaart noemt de officiële bronnen. Fallback vervangt geen EHBO-cursus en is geen medisch advies. Bel bij levensgevaar altijd 112.</p>

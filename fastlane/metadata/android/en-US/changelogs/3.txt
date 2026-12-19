@@ -1,0 +1,8 @@
+v1.2.0: Fallback is now an all-in-one helper.
+- New start screen with Start, Health, Tools and More
+- Emergency tiles and "What's wrong?" questions
+- 16 natural self-care cards with evidence badges
+- Breathing coach, compass, spirit level, burn cooling timer, SOS sound, supplies calculator
+- My numbers and a family emergency plan you can share as an image
+- When to call 112 is pinned at the top of each card
+- Dark mode fixed

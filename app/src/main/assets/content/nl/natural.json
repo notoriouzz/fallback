@@ -1,0 +1,726 @@
+{
+  "cards": [
+    {
+      "id": "nat-headache",
+      "category": "natural",
+      "title": "Hoofdpijn: zelf doen",
+      "summary": "Rust, slaap, water en spanning verminderen; wanneer wel naar de arts.",
+      "acute": false,
+      "keywords": [
+        "hoofdpijn",
+        "migraine",
+        "spanningshoofdpijn",
+        "koppijn"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "Wanneer naar de huisarts of 112",
+          "body": "Bel direct de huisarts of huisartsenpost bij plotselinge heftige hoofdpijn zoals nooit eerder, stijve pijnlijke nek, rode vlekjes, herhaald braken, koorts met ziek voelen, verlamming, spraak- of zichtproblemen. Bel 112 bij bewusteloosheid of ernstige verwardheid."
+        },
+        {
+          "title": "Slaap, eten en drinken (A)",
+          "body": "Slaap genoeg, eet regelmatig en drink voldoende water. Beperk cafeïne (koffie, thee, cola, energydrank): zowel veel als plotseling stoppen kan hoofdpijn geven."
+        },
+        {
+          "title": "Ontspan nek en schouders, beweeg (A)",
+          "body": "Laat je schouders zakken, rek je nek rustig en blijf actief, bijvoorbeeld met wandelen. Verminder stress waar mogelijk. Laat je ogen controleren als je wazig ziet."
+        },
+        {
+          "title": "Pepermuntolie op de slapen (C)",
+          "body": "Beperkt bewijs dat verdunde pepermuntolie op de huid spanningshoofdpijn kan verlichten. Het bewijs is dun.",
+          "warning": "Niet op of bij het gezicht van baby's en jonge kinderen. Niet in de ogen. Stop bij huidirritatie."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Thuisarts.nl (NHG)",
+          "url": "https://www.thuisarts.nl/hoofdpijn/ik-heb-hoofdpijn"
+        },
+        {
+          "name": "NCCIH (NIH)",
+          "url": "https://www.nccih.nih.gov/health/peppermint-oil"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-cold",
+      "category": "natural",
+      "title": "Verkoudheid en verstopte neus",
+      "summary": "Rust, drinken, stomen en zoutwater voor de neus.",
+      "acute": false,
+      "keywords": [
+        "verkoudheid",
+        "neusverstopping",
+        "snotneus",
+        "verkouden",
+        "stomen"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "Wanneer naar de huisarts of 112",
+          "body": "Bel de huisarts bij koorts langer dan 3 dagen, klachten die erger worden, benauwdheid of pijn op de borst, of als je na 10 dagen niet beter bent. Extra oppassen bij chronische ziekte of verminderde weerstand. Bel 112 bij ernstige benauwdheid."
+        },
+        {
+          "title": "Rust en veel drinken (A)",
+          "body": "Neem rust en drink voldoende, zodat je niet uitdroogt. Eet gezond. Een verkoudheid duurt meestal enkele dagen tot een week en gaat vanzelf over."
+        },
+        {
+          "title": "Zoutwater voor de neus (A)",
+          "body": "Zoutwaterdruppels of -spray, zonder recept verkrijgbaar, kunnen de neus vrijer en de keel minder droog houden."
+        },
+        {
+          "title": "Stomen onder de hete douche (B)",
+          "body": "Zit in de badkamer met de warme douche aan en adem de damp in. Dit verlicht een verstopte neus tijdelijk.",
+          "warning": "Laat kinderen nooit stomen boven een kom heet water: gevaar voor verbranding."
+        }
+      ],
+      "sources": [
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/common-cold/"
+        },
+        {
+          "name": "Thuisarts.nl (NHG)",
+          "url": "https://www.thuisarts.nl/hoesten/ik-hoest"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-cough",
+      "category": "natural",
+      "title": "Hoest: honing en drinken",
+      "summary": "Honing, veel drinken en schone lucht; wanneer wel naar de arts.",
+      "acute": false,
+      "keywords": [
+        "hoest",
+        "hoesten",
+        "honing",
+        "prikkelhoest",
+        "slijm"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "Wanneer naar de huisarts of 112",
+          "body": "Bel direct bij snelle of moeilijke ademhaling in rust, piepende ademhaling, verwardheid, snel erger worden of bloed ophoesten. Bel dezelfde dag als de koorts terugkomt. Bel 112 bij ernstige benauwdheid."
+        },
+        {
+          "title": "Honing (A)",
+          "body": "Laat een lepel honing in je mond smelten of doe het in thee, ook voor het slapen. Dit kan de hoestprikkel verminderen.",
+          "warning": "Geef nooit honing aan baby's jonger dan 1 jaar."
+        },
+        {
+          "title": "Drinken en schone lucht (A)",
+          "body": "Drink vaak water of thee. Ventileer en laat niemand binnen roken. Schraap je keel niet: dat prikkelt meer. Een snoepje of kauwgom geeft speeksel en dempt de hoestprikkel."
+        },
+        {
+          "title": "Warme citroen met honing (B)",
+          "body": "Pers een halve citroen in warm water met 1 tot 2 theelepels honing en drink het warm. Het bewijs is beperkt.",
+          "warning": "Geen hete dranken voor jonge kinderen."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Thuisarts.nl (NHG)",
+          "url": "https://www.thuisarts.nl/hoesten/ik-hoest"
+        },
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/cough/"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-sore-throat",
+      "category": "natural",
+      "title": "Keelpijn: zelf doen",
+      "summary": "Koud water, zuigen, stem sparen; wanneer wel naar de arts.",
+      "acute": false,
+      "keywords": [
+        "keelpijn",
+        "zere keel",
+        "slikken",
+        "keel"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "Wanneer naar de huisarts of 112",
+          "body": "Bel direct bij benauwdheid, piepende ademhaling, helemaal niet kunnen drinken of slikken, kwijlen, de mond niet normaal open kunnen doen, steeds zieker worden of verminderde weerstand. Bel 112 bij ernstige benauwdheid."
+        },
+        {
+          "title": "Koud water drinken (A)",
+          "body": "Regelmatig koud water drinken kan de pijn verzachten."
+        },
+        {
+          "title": "Zuigen op een snoepje (A)",
+          "body": "Een gewoon snoepje of dropje volstaat; speciale keeltabletten zijn niet nodig.",
+          "warning": "Keeltabletten met een NSAID kunnen bijwerkingen geven."
+        },
+        {
+          "title": "Rust en stem sparen (A)",
+          "body": "Praat zo min mogelijk, maar gewoon en niet fluisterend. Neem rust bij koorts. Rook niet. Keelpijn gaat meestal binnen ongeveer 10 dagen over."
+        },
+        {
+          "title": "Gorgelen met zout water (B)",
+          "body": "Gorgel met lauw zout water voor verlichting. De NHS noemt dit als gangbare tip bij verkoudheid.",
+          "warning": "Niet voor kinderen."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Thuisarts.nl (NHG)",
+          "url": "https://www.thuisarts.nl/keelpijn/ik-heb-keelpijn"
+        },
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/common-cold/"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-fever",
+      "category": "natural",
+      "title": "Koorts bij volwassenen",
+      "summary": "Rust, veel drinken en luchtige kleding; wanneer wel naar de arts.",
+      "acute": false,
+      "keywords": [
+        "koorts",
+        "temperatuur",
+        "verhoging",
+        "koude rillingen"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "Wanneer naar de huisarts of 112",
+          "body": "Bel dezelfde dag bij erg ziek voelen, minder dan de helft drinken, minder dan 2 keer per dag plassen, terugkerende koorts of chronische ziekte. Bel direct (112 of huisartsenpost) bij koorts met benauwdheid of nauwelijks reageren."
+        },
+        {
+          "title": "Veel drinken (A)",
+          "body": "Drink minstens 2 liter per dag, meer als je zweet. Houd water binnen handbereik en neem regelmatig slokken."
+        },
+        {
+          "title": "Rust en luchtige kleding (A)",
+          "body": "Rust meer dan normaal; je hoeft niet in bed te blijven. Draag lichte kleding en vermijd zware dekens, zodat warmte weg kan."
+        },
+        {
+          "title": "Koel doekje (A)",
+          "body": "Een lauwe of natte doek kan prettig voelen, maar verlaagt de koorts niet. Je hebt geen medicijn nodig om koorts te laten zakken.",
+          "warning": "Koorts is meestal niet gevaarlijk, ook niet als hij hoog is."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Thuisarts.nl (NHG)",
+          "url": "https://www.thuisarts.nl/koorts/ik-heb-koorts"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-nausea",
+      "category": "natural",
+      "title": "Misselijkheid",
+      "summary": "Frisse lucht, kleine slokjes, kleine maaltijden; gember of pepermunt.",
+      "acute": false,
+      "keywords": [
+        "misselijk",
+        "misselijkheid",
+        "braken",
+        "gember",
+        "wagenziek"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "Wanneer naar de huisarts of 112",
+          "body": "Bel 112 bij plotselinge misselijkheid met beklemmende pijn op de borst, benauwdheid of pijn naar arm, rug, nek of kaak. Bel de huisarts als je na een paar dagen nog misselijk bent, het steeds terugkomt of je niet kunt drinken."
+        },
+        {
+          "title": "Frisse lucht en afleiding (A)",
+          "body": "Ga naar buiten of open een raam en leid jezelf af met muziek of een film. Neem regelmatig een slokje koud water."
+        },
+        {
+          "title": "Kleine maaltijden (A)",
+          "body": "Eet kleinere, vaker verdeelde porties. Vermijd sterke geuren, heet, gefrituurd of vet eten en snel eten. Ga niet liggen direct na het eten."
+        },
+        {
+          "title": "Gember of pepermuntthee (B)",
+          "body": "Gemberthee of gemberkoekjes, of pepermuntthee kunnen helpen. Onderzoek is vooral positief bij zwangerschapsmisselijkheid; bij reisziekte meestal niet.",
+          "warning": "Gember: overleg bij medicijngebruik, zoals bloedverdunners, en bij maagklachten."
+        }
+      ],
+      "sources": [
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/feeling-sick-nausea/"
+        },
+        {
+          "name": "NCCIH (NIH)",
+          "url": "https://www.nccih.nih.gov/health/ginger"
+        },
+        {
+          "name": "NCCIH (NIH)",
+          "url": "https://www.nccih.nih.gov/health/peppermint-oil"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-diarrhea",
+      "category": "natural",
+      "title": "Diarree",
+      "summary": "Veel drinken, eten als je honger hebt, handen wassen.",
+      "acute": false,
+      "keywords": [
+        "diarree",
+        "buikgriep",
+        "dunne ontlasting",
+        "uitdroging"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "Wanneer naar de huisarts of 112",
+          "body": "Bel direct bij verwardheid, slaperigheid of flauwvallen. Bel dezelfde dag bij 12 uur niet plassen, 3 dagen 6 of meer waterige ontlastingen per dag (70+: na 1 dag), blijven braken, bloed in de ontlasting of constante hevige buikpijn."
+        },
+        {
+          "title": "Veel drinken (A)",
+          "body": "Drink 2 tot 3 liter per dag, meer bij koorts. Vermijd melk en suikerrijke dranken zoals appelsap en frisdrank."
+        },
+        {
+          "title": "Orale rehydratiedrank (A)",
+          "body": "ORS van de drogist of apotheek helpt uitdroging voorkomen."
+        },
+        {
+          "title": "Eten bij trek (A)",
+          "body": "Eet als je honger hebt en begin met kleine porties. Een speciaal dieet is niet nodig."
+        },
+        {
+          "title": "Handhygiëne (A)",
+          "body": "Was je handen met zeep na het toilet en voor het eten of koken. Droog ze af met een schone handdoek.",
+          "warning": "Gebruik je plastabletten, diabetesmedicatie, NSAID's of bloedverdunners? Bel de huisarts."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Thuisarts.nl (NHG)",
+          "url": "https://www.thuisarts.nl/diarree/ik-heb-diarree"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-constipation",
+      "category": "natural",
+      "title": "Verstopping",
+      "summary": "Vezels, drinken, bewegen en een vaste toiletroutine.",
+      "acute": false,
+      "keywords": [
+        "verstopping",
+        "obstipatie",
+        "harde ontlasting",
+        "vezels"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "Wanneer naar de huisarts of 112",
+          "body": "Ga naar de huisarts bij bloed in de ontlasting, buikpijn, onbedoeld afvallen, plotselinge verandering van ontlasting, vaak opgeblazen gevoel, aanhoudende verstopping of als een medicijn (zoals een opioïde) de oorzaak kan zijn. Bel 112 bij ernstige buikpijn met braken."
+        },
+        {
+          "title": "Meer vezels (A)",
+          "body": "Eet meer fruit, groente en volkoren granen en bouw rustig op. Zemelen, haver of lijnzaad kunnen helpen, net als appel, abrikoos, druiven en bessen."
+        },
+        {
+          "title": "Drinken en bewegen (A)",
+          "body": "Drink voldoende water en vermijd alcohol. Een dagelijkse wandeling helpt de darmen op gang te komen."
+        },
+        {
+          "title": "Toiletroutine (B)",
+          "body": "Ga op een vast moment, neem de tijd en negeer de aandrang niet. Een laag krukje onder de voeten, knieën boven de heupen, kan helpen.",
+          "warning": "Stop nooit zelf met voorgeschreven medicijnen."
+        }
+      ],
+      "sources": [
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/constipation/"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-heartburn",
+      "category": "natural",
+      "title": "Maagzuur",
+      "summary": "Kleinere maaltijden, hoofdeinde hoger, triggers vermijden.",
+      "acute": false,
+      "keywords": [
+        "maagzuur",
+        "brandend maagzuur",
+        "reflux",
+        "oprispingen"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "Wanneer naar de huisarts of 112",
+          "body": "Bel direct bij zwarte plakkerige ontlasting, bloed braken of niet-stoppend braken, onverdraaglijke buikpijn, bijna flauwvallen of hevige buikpijn met koorts. Bel 112 bij pijn op de borst die niet duidelijk van de maag komt.",
+          "warning": "Borstpijn kan op maagklachten lijken."
+        },
+        {
+          "title": "Kleinere maaltijden (A)",
+          "body": "Eet kleinere porties, verspreid over de dag. Eet niet binnen 3 tot 4 uur voor het slapen."
+        },
+        {
+          "title": "Hoofdeinde hoger (A)",
+          "body": "Zet het hoofdeinde van het bed 10 tot 20 cm hoger of leg een extra kussen onder hoofd, nek en schouders. Draag geen strakke kleding om je middel."
+        },
+        {
+          "title": "Triggers vermijden (A)",
+          "body": "Minder alcohol, koolzuurhoudende drank, vet of pittig eten, chocolade, munt, ui en citrus. Stop met roken. Verander één ding per keer en probeer dit 3 weken.",
+          "warning": "Vermijd NSAID's zoals ibuprofen. Iberogast is niet bewezen."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Thuisarts.nl (NHG)",
+          "url": "https://www.thuisarts.nl/brandend-maagzuur"
+        },
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-sleep",
+      "category": "natural",
+      "title": "Slecht slapen",
+      "summary": "Slaapgewoonten, ontspanning en ademhaling.",
+      "acute": false,
+      "keywords": [
+        "slapen",
+        "slapeloos",
+        "slecht slapen",
+        "insomnia",
+        "valeriaan"
+      ],
+      "toolShortcut": "breathing",
+      "steps": [
+        {
+          "title": "Wanneer naar de huisarts",
+          "body": "Ga naar de huisarts als betere slaapgewoonten niets helpen, je al maanden slecht slaapt of het je dagelijks functioneren beïnvloedt. Bij gedachten aan zelfdoding: bel 113 of 112."
+        },
+        {
+          "title": "Vaste tijden (A)",
+          "body": "Ga naar bed als je slaperig bent en sta elke dag op dezelfde tijd op. Slaap na een slechte nacht niet uit. Vermijd dutjes overdag."
+        },
+        {
+          "title": "Avondroutine (A)",
+          "body": "Ontspan minstens een uur voor het slapen, bijvoorbeeld met een bad of boek. Houd de slaapkamer donker en stil. Geen tv of telefoon vlak voor het slapen."
+        },
+        {
+          "title": "Cafeïne, alcohol en eten (A)",
+          "body": "Geen roken, alcohol, thee of koffie in de 6 uur voor bedtijd. Geen zware maaltijd laat. Beweeg overdag, maar niet binnen 4 uur voor het slapen."
+        },
+        {
+          "title": "Valeriaan (C)",
+          "body": "Het bewijs voor valeriaan bij slapeloosheid is wisselend. Een richtlijn raadt het af bij chronische slapeloosheid.",
+          "warning": "Niet combineren met alcohol of kalmerende middelen. Niet bij zwangerschap of borstvoeding."
+        }
+      ],
+      "sources": [
+        {
+          "name": "Thuisarts.nl (NHG)",
+          "url": "https://www.thuisarts.nl/slecht-slapen"
+        },
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/insomnia/"
+        },
+        {
+          "name": "NCCIH (NIH)",
+          "url": "https://www.nccih.nih.gov/health/valerian"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-stress",
+      "category": "natural",
+      "title": "Stress en onrust",
+      "summary": "Ademhaling, bewegen en contact; wanneer hulp zoeken.",
+      "acute": false,
+      "keywords": [
+        "stress",
+        "onrust",
+        "angst",
+        "ademhaling",
+        "ontspannen",
+        "paniek"
+      ],
+      "toolShortcut": "breathing",
+      "steps": [
+        {
+          "title": "Wanneer hulp zoeken",
+          "body": "Praat met de huisarts als stress lang aanhoudt, je niet meer functioneert of je somber of angstig blijft. Bij gedachten aan zelfdoding: bel 113 (24/7) of 112. Bij pijn op de borst of benauwdheid: bel 112."
+        },
+        {
+          "title": "Rustige buikademhaling (B)",
+          "body": "Ga comfortabel zitten of liggen. Adem rustig in door de neus, diep in de buik, en uit door de mond. Tel desgewenst tot 5. Herhaal minstens 5 minuten. Gebruik de ademhalingstool."
+        },
+        {
+          "title": "Bewegen (B)",
+          "body": "Beweging kan de intensiteit van emoties verlagen en helpt helder denken. Een wandeling is al genoeg."
+        },
+        {
+          "title": "Praten en tijd voor jezelf (B)",
+          "body": "Spreek met vrienden of familie. Richt je op wat je kunt veranderen en plan vaste rustmomenten.",
+          "warning": "Roken, veel alcohol en veel cafeïne geven kort verlichting, maar maken het op termijn erger."
+        }
+      ],
+      "sources": [
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/"
+        },
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/stress-anxiety-depression/reduce-stress/"
+        },
+        {
+          "name": "Thuisarts.nl (NHG)",
+          "url": "https://www.thuisarts.nl/stress"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-muscle",
+      "category": "natural",
+      "title": "Spierpijn en stijfheid",
+      "summary": "Eerst beschermen en koelen, daarna rustig blijven bewegen.",
+      "acute": false,
+      "keywords": [
+        "spierpijn",
+        "stijf",
+        "verrekking",
+        "spierverrekking",
+        "zwelling"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "Wanneer naar arts of 112",
+          "body": "Ga naar de huisarts bij toenemende pijn of zwelling, niet kunnen steunen, erge stijfheid of koorts. Ga naar de spoedeisende hulp of bel 112 bij een hoorbare knak, vervorming, doof of tintelend gevoel of een blauwe of koude huid."
+        },
+        {
+          "title": "Beschermen, rusten en koelen (A)",
+          "body": "Gebruik de eerste 2 tot 3 dagen een koud kompres in een doek, tot 20 minuten elke 2 tot 3 uur. Verbind eventueel licht en leg het hoog."
+        },
+        {
+          "title": "Geen warmte de eerste dagen (A)",
+          "body": "Vermijd de eerste dagen warmte, alcohol en massage, want dat kan de zwelling vergroten."
+        },
+        {
+          "title": "Rustig blijven bewegen (A)",
+          "body": "Zodra de pijn het toelaat, beweeg het gebied zacht zodat het niet verstijft. De meeste verrekkingen verbeteren binnen 2 weken. Vermijd zware inspanning enkele weken."
+        }
+      ],
+      "sources": [
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/sprains-and-strains/"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-period-pain",
+      "category": "natural",
+      "title": "Menstruatiepijn",
+      "summary": "Warmte, beweging en massage.",
+      "acute": false,
+      "keywords": [
+        "menstruatie",
+        "menstruatiepijn",
+        "buikpijn",
+        "krampen",
+        "pijnlijke menstruatie"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "Wanneer naar de huisarts",
+          "body": "Maak een afspraak bij steeds pijnlijkere, zwaardere of onregelmatige menstruaties, pijn bij seks, plassen of ontlasting, bloedverlies tussendoor of een opgezette buik. Vraag snel hulp bij hevige pijn die niet reageert op zelfzorg, of als je zwanger kunt zijn."
+        },
+        {
+          "title": "Warmte op de buik (A)",
+          "body": "Leg een warmwaterkruik of warmtekussen in een handdoek op de buik, of neem een warm bad of douche."
+        },
+        {
+          "title": "Beweging (B)",
+          "body": "Zachte beweging, zoals yoga, wandelen, zwemmen of fietsen, kan de pijn verminderen."
+        },
+        {
+          "title": "Massage en leefstijl (B)",
+          "body": "Masseer buik en onderrug. Minder alcohol en stoppen met roken kunnen helpen."
+        },
+        {
+          "title": "Gember (C)",
+          "body": "Gemberpreparaten kunnen de ernst van krampen mogelijk verminderen, maar het onderzoek is zwak.",
+          "warning": "Overleg bij medicijngebruik, zoals bloedverdunners, en bij zwangerschap."
+        }
+      ],
+      "sources": [
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/period-pain/"
+        },
+        {
+          "name": "NCCIH (NIH)",
+          "url": "https://www.nccih.nih.gov/health/ginger"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-insect-bite",
+      "category": "natural",
+      "title": "Insectenbeet of -steek",
+      "summary": "Angel verwijderen, koelen en niet krabben.",
+      "acute": false,
+      "keywords": [
+        "insectenbeet",
+        "wespensteek",
+        "bijensteek",
+        "mug",
+        "teek",
+        "steek"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "Wanneer 112 of huisarts",
+          "body": "Bel 112 bij zwelling van lippen, mond, keel of tong, moeite met ademen of slikken, blauwe huid, verwardheid of flauwvallen. Direct naar de arts bij steek in mond of keel, meerdere steken, eerdere ernstige allergie, tekenbeet met koorts of rode ring, of baby onder 1 jaar."
+        },
+        {
+          "title": "Angel of teek verwijderen (A)",
+          "body": "Schraap een angel zijwaarts weg met een nagel of pasje, niet met een pincet. Pak een teek met een fijne pincet dicht bij de huid en trek recht omhoog."
+        },
+        {
+          "title": "Schoonmaken en koelen (A)",
+          "body": "Was met water en zeep. Leg bij zwelling een koud nat doekje of ijs in een doek tot 20 minuten op de plek. Houd het gebied hoog."
+        },
+        {
+          "title": "Niet krabben (A)",
+          "body": "Krabben kan infectie geven. Is de plek rood, heet, pijnlijk of komt er pus uit: ga naar de huisarts of apotheek."
+        }
+      ],
+      "sources": [
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/insect-bites-and-stings/"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-sunburn",
+      "category": "natural",
+      "title": "Lichte zonnebrand",
+      "summary": "Uit de zon, koelen, veel drinken, hydrateren.",
+      "acute": false,
+      "keywords": [
+        "zonnebrand",
+        "verbrand door zon",
+        "zon",
+        "rode huid"
+      ],
+      "toolShortcut": null,
+      "steps": [
+        {
+          "title": "Wanneer naar arts of 112",
+          "body": "Ga naar de huisarts bij blaren of zwelling, hoge koorts of koude rillingen, erg moe, duizelig of misselijk zijn, hoofdpijn of spierkrampen, of als een baby of jong kind verbrand is. Dit kan een zonnesteek zijn. Bel 112 bij verwardheid of bewusteloosheid."
+        },
+        {
+          "title": "Uit de zon en koelen (A)",
+          "body": "Ga direct uit de zon. Koel de huid met een koele douche, bad of natte handdoek. Laat jonge kinderen niet te koud worden."
+        },
+        {
+          "title": "Drinken en hydrateren (A)",
+          "body": "Drink veel water en vermijd alcohol. Smeer aftersun of een geurloze vochtinbrengende crème."
+        },
+        {
+          "title": "Huid beschermen (A)",
+          "body": "Bedek verbrande huid tegen de zon tot het genezen is.",
+          "warning": "Geen vaseline of ijs, geen blaren doorprikken, niet krabben of vellen."
+        }
+      ],
+      "sources": [
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/sunburn/"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    },
+    {
+      "id": "nat-minor-burn",
+      "category": "natural",
+      "title": "Lichte brandwond of schaafwond",
+      "summary": "Koelen, schoonmaken en afdekken.",
+      "acute": false,
+      "keywords": [
+        "brandwond",
+        "schaafwond",
+        "schaaf",
+        "wond",
+        "snee",
+        "verbranding"
+      ],
+      "toolShortcut": "burn-timer",
+      "steps": [
+        {
+          "title": "Wanneer naar arts of 112",
+          "body": "Bel 112 of ga naar de spoedeisende hulp bij een grote of diepe brandwond, brandwond in gezicht of geslachtsdelen, door chemicaliën of elektriciteit, of een wond die blijft bloeden of vuil bevat. Naar de huisarts bij infectie, beet, koorts of een wond groter dan ongeveer 5 cm."
+        },
+        {
+          "title": "Brandwond koelen (A)",
+          "body": "Koel 10 minuten met lauw stromend water (zie de EHBO-kaart Brandwonden). Verwijder kleding of sieraden in de buurt, behalve als ze vastzitten. Dek losjes af met huishoudfolie.",
+          "warning": "Geen ijs, crème, olie of boter. Geen blaren doorprikken."
+        },
+        {
+          "title": "Schaafwond schoonmaken (A)",
+          "body": "Stop het bloeden. Spoel de wond met water, dep droog en was de huid eromheen met zeep, van de wond af."
+        },
+        {
+          "title": "Afdekken en schoon houden (A)",
+          "body": "Dek de wond af met een pleister of verband. Houd het schoon en droog en wissel zo nodig. Na enkele dagen kan het eraf.",
+          "warning": "Verwijder geen voorwerpen die in de wond zitten."
+        }
+      ],
+      "sources": [
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/burns-and-scalds/"
+        },
+        {
+          "name": "NHS",
+          "url": "https://www.nhs.uk/conditions/cuts-and-grazes/"
+        }
+      ],
+      "lastReviewed": "2026-12-19"
+    }
+  ]
+}

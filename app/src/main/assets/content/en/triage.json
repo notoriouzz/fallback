@@ -1,0 +1,60 @@
+{
+  "questions": [
+    {
+      "question": "Is the person unresponsive and not breathing (normally)?",
+      "cardId": "cpr-aed"
+    },
+    {
+      "question": "Can someone not breathe, speak or cough because something is stuck?",
+      "cardId": "choking-adult"
+    },
+    {
+      "question": "Is it a baby or child who is choking?",
+      "cardId": "choking-child"
+    },
+    {
+      "question": "Is there heavy bleeding that does not stop?",
+      "cardId": "severe-bleeding"
+    },
+    {
+      "question": "Is the person unconscious but still breathing?",
+      "cardId": "unconscious-breathing"
+    },
+    {
+      "question": "Sudden drooping face, weak arm or trouble speaking?",
+      "cardId": "stroke"
+    },
+    {
+      "question": "Pressing chest pain, possibly spreading to the arm or jaw?",
+      "cardId": "heart-attack"
+    },
+    {
+      "question": "Swollen face or throat, short of breath after a sting, food or medicine?",
+      "cardId": "allergic-reaction"
+    },
+    {
+      "question": "Is someone having a seizure with jerking movements?",
+      "cardId": "seizure"
+    },
+    {
+      "question": "Is there a burn?",
+      "cardId": "burns"
+    },
+    {
+      "question": "Has someone swallowed or inhaled something poisonous?",
+      "cardId": "poisoning"
+    },
+    {
+      "question": "Do you smell gas or is there a fire in the house?",
+      "cardId": "house-fire"
+    },
+    {
+      "question": "Has someone fallen and hurt their head?",
+      "cardId": "fall-head-injury"
+    },
+    {
+      "question": "Is someone very cold or overheated?",
+      "cardId": "hypothermia"
+    }
+  ]
+}

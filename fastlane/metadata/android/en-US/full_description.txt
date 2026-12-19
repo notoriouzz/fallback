@@ -1,0 +1,30 @@
+<p><b>Fallback</b> is your offline all-in-one helper: instant help in an emergency, practical tools and self-care every day. It has <b>no internet permission</b>, so it works everywhere and cannot send anything.</p>
+
+<p><b>Emergency, first</b></p>
+<ul>
+<li>Four big tiles: CPR, choking, severe bleeding, unconscious</li>
+<li>"What's wrong?": yes/no questions that open the right card, with "Not sure? Call 112" always visible</li>
+<li>Step-by-step cards for first aid, children, home, outdoors, survival and disasters, with when to call 112 pinned on top</li>
+<li>A 112 button on every screen that opens the dialer (it never calls by itself)</li>
+</ul>
+
+<p><b>Health &amp; natural</b></p>
+<ul>
+<li>16 self-care cards for everyday complaints, also without medicines</li>
+<li>An A/B/C evidence badge per remedy, and when to see a doctor always shown first</li>
+<li>Breathing coach (box 4-4-4-4 and 4-7-8) with vibration</li>
+</ul>
+
+<p><b>Tools</b></p>
+<ul>
+<li>GPS location to read out to the emergency operator</li>
+<li>CPR metronome, flashlight and Morse SOS, loud SOS sound and siren</li>
+<li>Compass, spirit level, burn cooling timer and supplies calculator</li>
+</ul>
+
+<p><b>Be prepared</b></p>
+<ul>
+<li>Emergency kit checklists, your own numbers, and a family emergency plan you can share as an image</li>
+</ul>
+
+<p>Dutch and English. Every medical card names its official sources. Fallback does not replace a first-aid course and is not medical advice. In a life-threatening situation, always call 112.</p>

@@ -1,0 +1,60 @@
+{
+  "questions": [
+    {
+      "question": "Reageert de persoon niet en ademt hij niet (normaal)?",
+      "cardId": "cpr-aed"
+    },
+    {
+      "question": "Kan iemand niet ademen, praten of hoesten door iets in de keel?",
+      "cardId": "choking-adult"
+    },
+    {
+      "question": "Gaat het om een baby of kind dat zich verslikt?",
+      "cardId": "choking-child"
+    },
+    {
+      "question": "Is er veel bloedverlies dat niet stopt?",
+      "cardId": "severe-bleeding"
+    },
+    {
+      "question": "Is de persoon bewusteloos, maar ademt hij wel?",
+      "cardId": "unconscious-breathing"
+    },
+    {
+      "question": "Plotseling scheve mond, slappe arm of moeite met praten?",
+      "cardId": "stroke"
+    },
+    {
+      "question": "Drukkende pijn op de borst, eventueel uitstralend naar arm of kaak?",
+      "cardId": "heart-attack"
+    },
+    {
+      "question": "Opgezwollen gezicht of keel, benauwd na een beet, eten of medicijn?",
+      "cardId": "allergic-reaction"
+    },
+    {
+      "question": "Heeft iemand een aanval met schokken?",
+      "cardId": "seizure"
+    },
+    {
+      "question": "Is er een brandwond?",
+      "cardId": "burns"
+    },
+    {
+      "question": "Heeft iemand iets giftigs ingeslikt of ingeademd?",
+      "cardId": "poisoning"
+    },
+    {
+      "question": "Ruik je gas of is er brand in huis?",
+      "cardId": "house-fire"
+    },
+    {
+      "question": "Is iemand gevallen en heeft hoofdletsel?",
+      "cardId": "fall-head-injury"
+    },
+    {
+      "question": "Heeft iemand het erg koud of juist oververhit?",
+      "cardId": "hypothermia"
+    }
+  ]
+}

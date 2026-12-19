@@ -1,5 +1,22 @@
 package io.github.notoriouzz.fallback.ui.card
 
+import androidx.compose.material.icons.filled.Flag
+import androidx.compose.material.icons.filled.ExpandLess
+import androidx.compose.material.icons.filled.ExpandMore
+import androidx.compose.animation.animateContentSize
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.material.icons.filled.SelfImprovement
+import androidx.compose.material.icons.filled.Timer
+import androidx.compose.material.icons.filled.Verified
+import androidx.compose.material3.Surface
+import androidx.compose.ui.graphics.Color
+import io.github.notoriouzz.fallback.ui.theme.EvidenceA
+import io.github.notoriouzz.fallback.ui.theme.EvidenceB
+import io.github.notoriouzz.fallback.ui.theme.EvidenceC
 import android.view.WindowManager
 import androidx.activity.compose.LocalActivity
 import androidx.compose.foundation.background
@@ -64,9 +81,12 @@ fun CardScreen(
     onTool: (String) -> Unit
 ) {
     val activity = LocalActivity.current
-    val pagerState = rememberPagerState(pageCount = { card.steps.size + 1 })
+    // A first step about calling 112 (or the GP/112 red flags) is pinned above the steps instead of being step 1.
+    val pinned = card.steps.firstOrNull()?.takeIf { card.steps.size > 1 && "112" in it.title + " " + it.body }
+    val steps = if (pinned != null) card.steps.drop(1) else card.steps
+    val pagerState = rememberPagerState(pageCount = { steps.size + 1 })
     val coroutineScope = rememberCoroutineScope()
-    val totalPages = card.steps.size + 1
+    val totalPages = steps.size + 1
 
     // Keep the screen on while a card is open (FLAG_KEEP_SCREEN_ON).
     DisposableEffect(Unit) {
@@ -81,12 +101,13 @@ fun CardScreen(
             .statusBarsPadding()
     ) {
         FallbackTopBar(title = card.title, onBack = onBack)
+        pinned?.let { PinnedEmergencyStep(it) }
 
         val current = pagerState.currentPage
-        val displayStep = (current + 1).coerceAtMost(card.steps.size)
+        val displayStep = (current + 1).coerceAtMost(steps.size)
         Column(Modifier.fillMaxWidth().padding(horizontal = 24.dp)) {
             Text(
-                text = stringResource(R.string.step_x_of_y, displayStep, card.steps.size),
+                text = stringResource(R.string.step_x_of_y, displayStep, steps.size),
                 style = MaterialTheme.typography.labelLarge,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite }
@@ -112,8 +133,8 @@ fun CardScreen(
             state = pagerState,
             modifier = Modifier.weight(1f)
         ) { page ->
-            if (page < card.steps.size) {
-                StepPage(step = card.steps[page], pageIndex = page, stepCount = card.steps.size)
+            if (page < steps.size) {
+                StepPage(step = steps[page])
             } else {
                 LastPage(card = card, onTool = onTool)
             }
@@ -139,7 +160,7 @@ fun CardScreen(
                 Spacer(Modifier.width(8.dp))
                 Text(stringResource(R.string.previous))
             }
-            val isLast = pagerState.currentPage == card.steps.size
+            val isLast = pagerState.currentPage == steps.size
             Button(
                 onClick = {
                     if (isLast) onBack()
@@ -159,8 +180,13 @@ fun CardScreen(
     }
 }
 
+/** Trailing "(A)", "(B)" or "(C)" in a natural-remedy step title is its evidence grade. */
+private val GradeRegex = Regex("""\s*\(([ABC])\)\s*$""")
+
 @Composable
-private fun StepPage(step: Step, pageIndex: Int, stepCount: Int) {
+private fun StepPage(step: Step) {
+    val grade = GradeRegex.find(step.title)?.groupValues?.get(1)
+    val title = step.title.replace(GradeRegex, "")
     Column(
         modifier = Modifier
             .fillMaxSize()
@@ -168,27 +194,64 @@ private fun StepPage(step: Step, pageIndex: Int, stepCount: Int) {
             .padding(24.dp),
         verticalArrangement = Arrangement.Center
     ) {
-        Text(
-            text = stringResource(R.string.step_x_of_y, pageIndex + 1, stepCount),
-            style = MaterialTheme.typography.labelLarge,
-            color = MaterialTheme.colorScheme.onSurfaceVariant
-        )
+        if (grade != null) {
+            EvidenceBadge(grade)
+            Spacer(Modifier.height(12.dp))
+        }
+        Text(text = title, fontSize = 24.sp, fontWeight = FontWeight.SemiBold, lineHeight = 32.sp)
         Spacer(Modifier.height(16.dp))
-        Text(
-            text = step.title,
-            fontSize = 24.sp,
-            fontWeight = FontWeight.SemiBold,
-            lineHeight = 32.sp
-        )
-        Spacer(Modifier.height(16.dp))
-        Text(
-            text = step.body,
-            fontSize = 20.sp,
-            lineHeight = 30.sp
-        )
+        Text(text = step.body, fontSize = 20.sp, lineHeight = 30.sp)
         step.warning?.let { warning ->
             Spacer(Modifier.height(24.dp))
             WarningBox(text = warning)
+        }
+    }
+}
+
+/** Always-visible "call 112 if…" box above the steps. Tap to show the full text. */
+@Composable
+private fun PinnedEmergencyStep(step: Step) {
+    var expanded by rememberSaveable { mutableStateOf(false) }
+    Surface(
+        onClick = { expanded = !expanded },
+        color = MaterialTheme.colorScheme.errorContainer,
+        contentColor = MaterialTheme.colorScheme.onErrorContainer,
+        shape = MaterialTheme.shapes.large,
+        modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp)
+    ) {
+        Column(Modifier.padding(horizontal = 16.dp, vertical = 12.dp).animateContentSize()) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Icon(Icons.Filled.Flag, contentDescription = null)
+                Spacer(Modifier.width(8.dp))
+                Text(step.title, fontSize = 18.sp, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
+                Icon(
+                    if (expanded) Icons.Filled.ExpandLess else Icons.Filled.ExpandMore,
+                    contentDescription = null
+                )
+            }
+            Text(
+                step.body,
+                fontSize = 17.sp,
+                lineHeight = 24.sp,
+                maxLines = if (expanded) Int.MAX_VALUE else 2,
+                overflow = TextOverflow.Ellipsis
+            )
+        }
+    }
+}
+
+@Composable
+private fun EvidenceBadge(grade: String) {
+    val (color, label) = when (grade) {
+        "A" -> EvidenceA to R.string.evidence_a
+        "B" -> EvidenceB to R.string.evidence_b
+        else -> EvidenceC to R.string.evidence_c
+    }
+    Surface(color = color, contentColor = Color.White, shape = MaterialTheme.shapes.small) {
+        Row(Modifier.padding(horizontal = 12.dp, vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+            Icon(Icons.Filled.Verified, contentDescription = null, modifier = Modifier.size(18.dp))
+            Spacer(Modifier.width(6.dp))
+            Text("$grade  ${stringResource(label)}", fontWeight = FontWeight.Bold, fontSize = 16.sp)
         }
     }
 }
@@ -229,12 +292,16 @@ private fun ToolShortcutButton(shortcut: String, onTool: (String) -> Unit) {
         "location" -> stringResource(R.string.open_my_location)
         "cpr-metronome" -> stringResource(R.string.open_cpr_metronome)
         "flashlight" -> stringResource(R.string.open_flashlight_sos)
+        "breathing" -> stringResource(R.string.open_breathing)
+        "burn-timer" -> stringResource(R.string.open_burn_timer)
         else -> shortcut
     }
     val icon: ImageVector? = when (shortcut) {
         "location" -> Icons.Filled.MyLocation
         "cpr-metronome" -> Icons.Filled.MonitorHeart
         "flashlight" -> Icons.Filled.FlashlightOn
+        "breathing" -> Icons.Filled.SelfImprovement
+        "burn-timer" -> Icons.Filled.Timer
         else -> null
     }
     Button(

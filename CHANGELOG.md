@@ -1,5 +1,27 @@
 # Changelog
 
+## v1.2.0 — 2026-12-19
+
+Fallback is now an offline all-in-one helper: emergencies stay one tap away, and
+there is more for everyday use.
+
+### Added
+- **New home** with a bottom bar: Start · Health · Tools · More. The red 112 button stays on every screen.
+- **Emergency tiles** on Start: CPR, choking, severe bleeding, unconscious.
+- **"What's wrong?" triage**: big yes/no questions that open the right card, with "Not sure? Call 112" always visible.
+- **Natural & self-care**: 16 cards (headache, cold, cough, sore throat, fever, nausea, diarrhoea, constipation, heartburn, sleep, stress, muscle pain, period pain, insect bites, sunburn, minor burns/grazes). Each starts with red flags and shows an A/B/C evidence badge per remedy.
+- **New tools**: breathing coach (box 4-4-4-4 and 4-7-8), compass, spirit level, burn cooling timer, SOS sound (Morse SOS and siren), supplies calculator.
+- **My numbers** and **family emergency plan**, stored only on the device and excluded from backups.
+- **Share the family plan as an image** (only the filled-in fields), through the Android share sheet.
+- **When to call 112 is pinned** at the top of every card that starts with it (tap to read it all); the steps start right away with what to do next.
+- F-Droid metadata (`fastlane/`), Dutch README and contributing guide.
+- Shortcuts from the burns card to the cooling timer and from the stress and sleep cards to the breathing coach.
+
+### Fixed
+- Dark mode: titles and the disclaimer were near-black on grey; the app now draws on a themed background.
+- The Preparedness category tile opened an empty list; it now opens Preparedness.
+
+
 ## v1.1.0 — 2026-11-14
 
 ### Added

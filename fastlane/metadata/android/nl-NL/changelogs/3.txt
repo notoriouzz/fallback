@@ -1,0 +1,8 @@
+v1.2.0: Fallback is nu een alles-in-één hulpmiddel.
+- Nieuw startscherm met Start, Gezondheid, Tools en Meer
+- Nood-tegels en "Wat is er aan de hand?"-vragen
+- 16 natuurlijke zelfzorgkaarten met bewijsbadges
+- Adem-coach, kompas, waterpas, koeltimer, SOS-geluid, voorraad-rekenhulp
+- Mijn nummers en een noodplan gezin dat je als afbeelding deelt
+- Wanneer je 112 belt staat vast bovenaan elke kaart
+- Donkere modus gerepareerd

@@ -5,6 +5,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.graphics.Color
 
 // Custom, fixed color scheme. Dynamic color (Material You) is intentionally off
@@ -31,6 +32,11 @@ private val LightColors = lightColorScheme(
     onError = Color(0xFFFFFFFF),
     errorContainer = Color(0xFFFFDAD6),
     onErrorContainer = Color(0xFF410002),
+    surfaceContainerLowest = Color(0xFFFFFFFF),
+    surfaceContainerLow = Color(0xFFF4F7F3),
+    surfaceContainer = Color(0xFFEEF2EE),
+    surfaceContainerHigh = Color(0xFFE8ECE8),
+    surfaceContainerHighest = Color(0xFFE1E6E1),
 )
 
 private val DarkColors = darkColorScheme(
@@ -55,6 +61,11 @@ private val DarkColors = darkColorScheme(
     onError = Color(0xFF690005),
     errorContainer = Color(0xFF93000A),
     onErrorContainer = Color(0xFFFFDAD6),
+    surfaceContainerLowest = Color(0xFF0C0F0E),
+    surfaceContainerLow = Color(0xFF191C1B),
+    surfaceContainer = Color(0xFF1D201F),
+    surfaceContainerHigh = Color(0xFF272B29),
+    surfaceContainerHighest = Color(0xFF323634),
 )
 
 @Composable
@@ -63,9 +74,11 @@ fun FallbackTheme(
     content: @Composable () -> Unit
 ) {
     val colorScheme = if (darkTheme) DarkColors else LightColors
-    MaterialTheme(
-        colorScheme = colorScheme,
-        typography = Typography,
-        content = content
-    )
+    CompositionLocalProvider(LocalDarkTheme provides darkTheme) {
+        MaterialTheme(
+            colorScheme = colorScheme,
+            typography = Typography,
+            content = content
+        )
+    }
 }

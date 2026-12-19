@@ -16,6 +16,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.compose.foundation.text.TextAutoSize
 import io.github.notoriouzz.fallback.R
 
 /** App top bar: optional back button, title, optional settings button and the always-visible 112 button. */
@@ -44,6 +46,8 @@ fun FallbackTopBar(
         Text(
             text = title,
             style = MaterialTheme.typography.titleLarge,
+            maxLines = 1,
+            autoSize = TextAutoSize.StepBased(minFontSize = 14.sp, maxFontSize = MaterialTheme.typography.titleLarge.fontSize),
             modifier = Modifier
                 .weight(1f)
                 .padding(horizontal = 8.dp)

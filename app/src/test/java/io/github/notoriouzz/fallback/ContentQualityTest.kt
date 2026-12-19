@@ -4,6 +4,7 @@ import kotlinx.serialization.json.Json
 import io.github.notoriouzz.fallback.content.Card
 import io.github.notoriouzz.fallback.content.CategoryFile
 import io.github.notoriouzz.fallback.content.PreparednessFile
+import io.github.notoriouzz.fallback.content.TriageFile
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -16,7 +17,7 @@ import java.io.File
 class ContentQualityTest {
 
     private val json = Json { ignoreUnknownKeys = true }
-    private val categories = listOf("first-aid", "children", "home", "outdoors", "survival", "disasters")
+    private val categories = listOf("first-aid", "children", "home", "outdoors", "survival", "disasters", "natural")
 
     private fun readCards(lang: String): List<Card> =
         categories.flatMap { category ->
@@ -88,5 +89,15 @@ class ContentQualityTest {
         readCards("nl").forEach { card ->
             assertTrue("${card.id} has no keywords", card.keywords.isNotEmpty())
         }
+    }
+
+    @Test
+    fun `triage questions point to existing cards and match across languages`() {
+        val triage = listOf("nl", "en").associateWith { lang ->
+            json.decodeFromString<TriageFile>(File("src/main/assets/content/$lang/triage.json").readText(Charsets.UTF_8)).questions
+        }
+        assertEquals(triage.getValue("nl").map { it.cardId }, triage.getValue("en").map { it.cardId })
+        val ids = readCards("nl").map { it.id }.toSet()
+        triage.getValue("nl").forEach { assertTrue("triage points to missing card ${it.cardId}", it.cardId in ids) }
     }
 }
