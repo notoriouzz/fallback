@@ -1,0 +1,2 @@
+v1.2.3: reproducible build for F-Droid.
+- The APK built by F-Droid now matches this release byte for byte

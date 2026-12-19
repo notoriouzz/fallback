@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.2.3 — 2026-12-19
+
+Reproducible build for F-Droid. No changes in the app itself.
+
+### Changed
+- `.gitattributes` keeps LF line endings on every platform, so the content files in the APK are the same when built on Windows or Linux.
+- The release APK no longer embeds the git revision (`vcsInfo`), which made rebuilds differ.
+
 ## v1.2.2 — 2026-12-19
 
 Build fixes for F-Droid. No changes in the app itself.

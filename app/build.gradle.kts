@@ -26,8 +26,8 @@ android {
         minSdk = 26
         targetSdk = 37
         // Literal values: F-Droid checkupdates reads them from this file.
-        versionCode = 5
-        versionName = "1.2.2"
+        versionCode = 6
+        versionName = "1.2.3"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -51,6 +51,8 @@ android {
             // R8 minification / resource shrinking. The default (unscoped)
             // optimization keeps cross-package subclass relationships intact.
             isShrinkResources = true
+            // No git revision in the APK: keeps F-Droid's rebuild byte-identical to ours.
+            vcsInfo.include = false
             optimization {
                 enable = true
             }

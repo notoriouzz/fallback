@@ -1,0 +1,7 @@
+# Always LF in the working copy, so builds on Windows match F-Droid (reproducible builds).
+* text=auto eol=lf
+*.bat text eol=crlf
+*.png binary
+*.webp binary
+*.jar binary
+*.pdf binary
