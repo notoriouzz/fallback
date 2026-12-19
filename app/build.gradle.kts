@@ -64,6 +64,11 @@ android {
     buildFeatures {
         compose = true
     }
+    // F-Droid / IzzyOnDroid reject the encrypted dependency-info block in the APK signature.
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
 }
 
 // Name the APK after the project and version (e.g. Fallback-v1.1.0.apk).
