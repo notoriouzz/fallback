@@ -17,14 +17,12 @@ jobs:
           distribution: temurin
           java-version: '21'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
+      # The ubuntu runner ships the Android SDK (ANDROID_HOME); setup-android failed on the removed 'tools' package.
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
 
       - name: Run unit tests
         run: ./gradlew test --no-daemon
 
-      - name: Build debug APK
-        run: ./gradlew assembleDebug --no-daemon
+      - name: Build debug APK and lint
+        run: ./gradlew assembleDebug lintDebug --no-daemon
