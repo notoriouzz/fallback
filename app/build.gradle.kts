@@ -15,8 +15,6 @@ if (keystorePropertiesFile.exists()) {
     keystorePropertiesFile.inputStream().use { keystoreProperties.load(it) }
 }
 
-val appVersionName = "1.2.1"
-
 android {
     namespace = "io.github.notoriouzz.fallback"
     compileSdk {
@@ -27,8 +25,9 @@ android {
         applicationId = "io.github.notoriouzz.fallback"
         minSdk = 26
         targetSdk = 37
-        versionCode = 4
-        versionName = appVersionName
+        // Literal values: F-Droid checkupdates reads them from this file.
+        versionCode = 5
+        versionName = "1.2.2"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -75,7 +74,7 @@ android {
 androidComponents {
     onVariants(selector().all()) { variant ->
         variant.outputs.forEach { output ->
-            output.outputFileName.set("Fallback-$appVersionName.apk")
+            output.outputFileName.set("Fallback-${android.defaultConfig.versionName}.apk")
         }
     }
 }

@@ -1,0 +1,3 @@
+v1.2.2: bouwfixes voor F-Droid.
+- Geen automatische Java-download meer tijdens het bouwen
+- Versienummer leesbaar voor de updatecontrole van F-Droid

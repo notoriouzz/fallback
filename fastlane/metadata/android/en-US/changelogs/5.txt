@@ -1,0 +1,3 @@
+v1.2.2: build fixes for F-Droid.
+- No automatic Java download during the build
+- Version number readable for F-Droid update checks

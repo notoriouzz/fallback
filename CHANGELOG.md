@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.2.2 — 2026-12-19
+
+Build fixes for F-Droid. No changes in the app itself.
+
+### Changed
+- Removed the foojay toolchain resolver and the daemon JVM download settings: F-Droid builds must not download a JDK.
+- `versionName` and `versionCode` are literal values in `app/build.gradle.kts`, so F-Droid's update check can read them.
+
 ## v1.2.1 — 2026-12-19
 
 Maintenance release, ready for F-Droid. No changes in the app itself.
