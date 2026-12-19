@@ -1,0 +1,2 @@
+v1.2.4: reproduceerbare build voor F-Droid.
+- De native bibliotheek van DataStore wordt ongewijzigd meegeleverd

@@ -1,0 +1,2 @@
+v1.2.4: reproducible build for F-Droid.
+- Native library from DataStore is packaged unchanged

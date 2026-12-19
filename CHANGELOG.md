@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.2.4 — 2026-12-19
+
+Reproducible build for F-Droid. No changes in the app itself.
+
+### Changed
+- DataStore's prebuilt native library (`libdatastore_shared_counter.so`) is packaged unstripped, because stripping it gives different bytes on Windows and Linux.
+
 ## v1.2.3 — 2026-12-19
 
 Reproducible build for F-Droid. No changes in the app itself.

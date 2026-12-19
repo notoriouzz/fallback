@@ -26,8 +26,8 @@ android {
         minSdk = 26
         targetSdk = 37
         // Literal values: F-Droid checkupdates reads them from this file.
-        versionCode = 6
-        versionName = "1.2.3"
+        versionCode = 7
+        versionName = "1.2.4"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -69,6 +69,13 @@ android {
     dependenciesInfo {
         includeInApk = false
         includeInBundle = false
+    }
+    // Ship DataStore's prebuilt .so files untouched: stripping them on Windows gives
+    // different bytes than on F-Droid's Linux build server (reproducible builds).
+    packaging {
+        jniLibs {
+            keepDebugSymbols += "**/libdatastore_shared_counter.so"
+        }
     }
 }
 
